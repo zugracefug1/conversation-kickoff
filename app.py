@@ -1,14 +1,14 @@
 # =============================================================================
 # 회화 킥오프 (Conversation Kickoff) - app.py
-# 버전: v1.1.0 (2026-12-19)
+# 버전: v1.2.0 (2026-12-19)
 #
 # 무엇을 하는 앱인가
-#   일상과 축구 경기 상황에서 실제로 쓰는 일본어·스페인어·중국어를 "경기"처럼
+#   일상과 축구 경기 상황에서 실제로 쓰는 일본어·스페인어·중국어·영어를 "경기"처럼
 #   대화로 배우는 휴대폰용 Streamlit 앱이에요.
 #
 # 현재 기능
 #   1) 홈
-#      - 배울 언어 고르기: 일본어 / 스페인어 / 중국어 (제목 바로 아래, 화면 너비만큼 큰 버튼)
+#      - 배울 언어 고르기: 일본어 / 스페인어 / 중국어 / 영어 (제목 바로 아래, 화면 너비만큼 큰 버튼)
 #      - 경기장 고르기: 축구 경기 / 일상 회화
 #      - 시즌 모드: 상황마다 3라운드. 이기면 다음 라운드가 열려요.
 #      - 오늘의 미션: 한 경기에서 3연속 콤보 만들기 (+30 XP, 하루 한 번)
@@ -21,24 +21,32 @@
 #      - 제한 시간 막대: 장면이 뜬 순간부터 남은 시간을 보여 줘요.
 #      - 원어민 음성 듣기: Google 음성(gTTS)을 고른 속도로 재생
 #      - 3지선다로 대답 고르기 (오답 보기는 같은 상황의 다른 표현에서 자동 선택)
-#      - 외쳐서 슈팅: 마이크로 정답을 따라 말하면 음성 인식으로
-#        발음 점수(슈팅 파워 0~100)를 매겨요. 80점 이상이면 +5 XP.
+#      - 현지 발음 한글 표기: 중국어는 성조 화살표(→ ↗ ↘↗ ↘ ·)와 한글·병음 칩,
+#        스페인어·영어는 강세 글자를 크게, 일본어는 약해지는 소리를 흐리게 (voice.py)
+#      - 내 발음 비교(따라 말하기): 녹음하면 원어민 음성과 비교해
+#        닮은 정도(%)와 소리·높낮이·빠르기 점수, 높낮이 그래프(원어민 실선, 나 점선),
+#        음절·단어별 피드백("끝을 더 올려요" 등)을 보여 줘요.
+#        원어민 듣기 / 내 녹음 / 번갈아 듣기. 80% 이상이면 슈팅 성공 +5 XP.
 #   3) 결과
 #      - 경기 결과, 정답 수, 슈팅 파워 평균, 얻은 XP
 #      - 표현 카드 팩 열기 (일반 / 레어 / 전설)
 #      - 다시 연습할 말 목록, 틀린 것만 다시, 다음 라운드
 #   4) 표현 카드 도감
-#      - 모은 카드와 잠긴 카드 보기, 카드 골라 다시 듣기
+#      - 모은 카드와 잠긴 카드 보기, 카드 골라 현지 발음 보기·듣기·내 발음 비교
 #
 # 진행 저장 방식
 #   서버에 저장하지 않고 주소창 주소(?s=...)에 진행 상황을 담아요.
 #   휴대폰에서 이 주소를 즐겨찾기하거나 홈 화면에 추가하면 이어서 할 수 있어요.
 #
 # 필요한 것
-#   requirements.txt: streamlit, gTTS, pykakasi, pypinyin, SpeechRecognition
+#   requirements.txt: streamlit, gTTS, pykakasi, pypinyin, SpeechRecognition, numpy, soundfile
 #   음성 합성·인식은 인터넷(Google)이 필요해요.
 #
 # 변경 이력
+#   v1.2.0 (2026-12-19) 내 발음 비교 기능(닮은 정도, 소리·높낮이·빠르기, 높낮이 그래프,
+#                       음절별 피드백, 번갈아 듣기)과 현지 발음 한글 표기(중국어 성조 화살표,
+#                       강세·약한 소리 표시) 추가. 영어 추가(축구·일상 각 12장면).
+#                       카드 도감에서도 발음 연습 가능. 확인받은 시안 5·6번 화면 반영.
 #   v1.1.0 (2026-12-19) 중국어 추가: 축구·일상 각 12장면, 글자 도움 한글 발음/병음/한자만,
 #                       중국어 음성(gTTS zh-CN)과 발음 점수(병음으로 비교).
 #                       언어 선택 버튼이 Streamlit 상단 바에 가려지던 문제 수정:
@@ -56,15 +64,17 @@ import difflib
 import io
 import json
 import random
+import re
 import time
 import unicodedata
 
 import streamlit as st
 import streamlit.components.v1 as components
 
+import voice
 from scenes import LANGS, RARITY, ROUNDS, SEASONS, all_cards, card_id
 
-APP_VERSION = "v1.1.0"
+APP_VERSION = "v1.2.0"
 
 st.set_page_config(page_title="회화 킥오프", page_icon="⚽", layout="centered")
 
@@ -202,7 +212,9 @@ def helper_line(lang, triple, help_mode, revealed=False):
     """상대 말이나 보기 아래에 보여 줄 도움 글자."""
     text, pron, mean = triple
     if revealed or help_mode == "한글 발음":
-        return f"{pron} · {mean}"
+        if lang == "zh":
+            return f"{voice.zh_hangul_plain(text)} · {mean}"
+        return f"{voice.pron_plain(pron)} · {mean}"
     if help_mode == "로마자":
         return f"{romaji(text)} · {mean}"
     if help_mode == "병음":
@@ -212,10 +224,22 @@ def helper_line(lang, triple, help_mode, revealed=False):
     return ""
 
 
+def notation_html(lang, triple, help_mode, revealed=False):
+    """현지 발음 한글 표기(성조·강세·약한 소리)를 그림으로 보여 줘요."""
+    text, pron, mean = triple
+    if revealed or help_mode == "한글 발음":
+        if lang == "zh":
+            return voice.zh_chips_html(text) + f"<div class='muted'>{mean}</div>"
+        return f"<div style='font-size:16px;font-weight:600'>{voice.pron_html(pron)}</div><div class='muted'>{mean}</div>"
+    line = helper_line(lang, triple, help_mode)
+    return f"<div style='font-size:14px'>{line}</div>" if line else ""
+
+
 def help_options():
     return {"ja": ["한글 발음", "로마자", "일본어만"],
             "es": ["한글 발음", "뜻만", "스페인어만"],
-            "zh": ["한글 발음", "병음", "한자만"]}[S.lang]
+            "zh": ["한글 발음", "병음", "한자만"],
+            "en": ["한글 발음", "뜻만", "영어만"]}[S.lang]
 
 
 # ----------------------------------------------------------------------------
@@ -461,6 +485,129 @@ def screen_home():
 
 
 # ----------------------------------------------------------------------------
+# 내 발음 비교 (녹음 → 원어민과 비교)
+# ----------------------------------------------------------------------------
+def segments_for(lang, triple):
+    text, pron, _ = triple
+    if lang == "zh":
+        return [h for h, *_ in voice.zh_syllables(text)] or [text]
+    if lang == "ja":
+        return [w for w in re.split(r"[\s,.!?…、。！？]+", voice.pron_plain(pron)) if w] or [pron]
+    return [w for w in re.split(r"[\s,.!?¡¿…]+", text) if w] or [text]
+
+
+def listen_both(native_mp3, mine_wav):
+    n64 = base64.b64encode(native_mp3).decode()
+    m64 = base64.b64encode(mine_wav).decode()
+    frame(
+        f"""
+<div style="display:flex;gap:6px;font-family:sans-serif">
+ <button id="n" style="flex:1;height:44px;border:1.5px solid #D5DBD6;border-radius:12px;background:#fff;font-weight:700">원어민 듣기</button>
+ <button id="m" style="flex:1;height:44px;border:1.5px solid #D5DBD6;border-radius:12px;background:#fff;font-weight:700">내 녹음</button>
+ <button id="b" style="flex:1;height:44px;border:0;border-radius:12px;background:{INK};color:#fff;font-weight:700">번갈아 듣기</button>
+</div>
+<audio id="an" src="data:audio/mpeg;base64,{n64}"></audio>
+<audio id="am" src="data:audio/wav;base64,{m64}"></audio>
+<script>
+const an=document.getElementById('an'), am=document.getElementById('am');
+function play(a){{an.pause();am.pause();a.currentTime=0;a.play();}}
+document.getElementById('n').onclick=()=>{{an.onended=null;play(an);}};
+document.getElementById('m').onclick=()=>{{an.onended=null;play(am);}};
+document.getElementById('b').onclick=()=>{{an.onended=()=>{{setTimeout(()=>play(am),400);}};play(an);}};
+</script>""",
+        height=52,
+    )
+
+
+def practice(triple, lang, key):
+    """정답을 따라 말하면 원어민과 비교해 점수와 그래프를 보여 줘요. 종합 점수를 돌려줘요."""
+    text = triple[0]
+    wav = st.audio_input("따라 말하기: 녹음하면 원어민과 비교해요", key=f"mic-{key}")
+    store = S.setdefault("compare", {})
+    if wav is not None:
+        data = wav.getvalue()
+        sig = f"{key}-{len(data)}-{hash(data[-2000:])}"
+        if store.get(key, {}).get("sig") != sig:
+            with st.spinner("원어민 발음과 비교하는 중…"):
+                segs = segments_for(lang, triple)
+                try:
+                    res = voice.compare(tts(text, lang), data, segs)
+                except Exception:
+                    res = None
+                try:
+                    heard = recognize(data, lang)
+                    sound = round(difflib.SequenceMatcher(None, norm(heard, lang), norm(text, lang)).ratio() * 100)
+                except Exception:
+                    heard, sound = None, None
+            store[key] = {"sig": sig, "res": res, "heard": heard, "sound": sound, "wav": data, "segs": segs}
+    cur = store.get(key)
+    if not cur:
+        return None
+    res, sound, heard = cur["res"], cur["sound"], cur["heard"]
+    if res is None and sound is None:
+        st.warning("목소리가 잘 안 잡혔어요. 조용한 곳에서 휴대폰 가까이 대고 다시 녹음해 보세요.")
+        return None
+    if res is not None and sound is not None:
+        total = round(0.4 * sound + 0.4 * res["pitch"] + 0.2 * res["speed"])
+    elif res is not None:
+        total = round(0.65 * res["pitch"] + 0.35 * res["speed"])
+    else:
+        total = sound
+
+    def bar(name, v):
+        if v is None:
+            return f"<span>{name}</span><span style='color:#8A968E'>측정 못 함</span><span></span>"
+        col = "#4ADE80" if v >= 75 else "#FDBA74"
+        return (f"<span>{name}</span><div style='height:6px;border-radius:99px;background:#2B3A31'>"
+                f"<div style='height:6px;border-radius:99px;background:{col};width:{v}%'></div></div><span>{v}</span>")
+    ring = GREEN if total >= 80 else ORANGE
+    st.markdown(
+        f"<div class='dark' style='display:flex;align-items:center;gap:14px'>"
+        f"<div style='width:68px;height:68px;flex-shrink:0;border-radius:50%;border:6px solid {ring};box-sizing:border-box;"
+        f"display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:800'>{total}</div>"
+        f"<div style='flex:1'><div style='font-size:15px;font-weight:700;margin-bottom:6px'>원어민과 {total}% 닮았어요"
+        f"{' · 슈팅 성공 +5 XP' if total >= 80 else ''}</div>"
+        f"<div style='display:grid;grid-template-columns:52px 1fr 30px;gap:4px 8px;align-items:center;font-size:12px;color:#D5DBD6'>"
+        f"{bar('소리', sound)}{bar('높낮이', res['pitch'] if res else None)}{bar('빠르기', res['speed'] if res else None)}</div></div></div>",
+        unsafe_allow_html=True,
+    )
+    if res is not None:
+        labels = cur["segs"] if len(cur["segs"]) <= 8 else [""] * len(cur["segs"])
+        st.markdown(
+            "<div class='card'><div style='display:flex;justify-content:space-between;font-size:13px'><b>목소리 높낮이</b>"
+            f"<span class='muted'><b style='color:{GREEN}'>━</b> 원어민 &nbsp;<b style='color:{ORANGE}'>┅</b> 나</span></div>"
+            + voice.graph_svg(res["nat"], res["mine"], labels) + "</div>",
+            unsafe_allow_html=True,
+        )
+        chips = "".join(
+            f"<div style='flex:1;min-width:64px;border-radius:10px;padding:6px 4px;text-align:center;"
+            f"background:{'#EEF7F1' if ok else '#FFF4EC'}'><div style='font-weight:700'>{name}</div>"
+            f"<div style='font-size:11px;font-weight:700;color:{GREEN if ok else RED}'>{tip}</div></div>"
+            for name, tip, ok in res["fb"]
+        )
+        st.markdown(f"<div style='display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px'>{chips}</div>",
+                    unsafe_allow_html=True)
+        bad = [f"'{n}' {t}" for n, t, ok in res["fb"] if not ok]
+        tips = []
+        if bad:
+            tips.append(", ".join(bad[:2]))
+        if res["ratio"] > 1.3:
+            tips.append("원어민보다 느려요. 조금 더 빠르게")
+        elif res["ratio"] < 0.75:
+            tips.append("원어민보다 빨라요. 조금 더 천천히")
+        if tips:
+            st.markdown(f"<div class='card' style='background:#FFF4EC;color:#9A3412'><b>{' · '.join(tips)}</b></div>",
+                        unsafe_allow_html=True)
+    if heard:
+        st.caption(f"알아들은 말: {heard}")
+    try:
+        listen_both(tts(text, lang), cur["wav"])
+    except Exception:
+        st.audio(cur["wav"])
+    return total
+
+
+# ----------------------------------------------------------------------------
 # 화면 2: 경기(대화 연습)
 # ----------------------------------------------------------------------------
 def screen_match():
@@ -492,10 +639,9 @@ def screen_match():
     st.markdown(f"<div class='card' style='border:1.5px dashed #D5DBD6'><b>상황</b> · {sit}</div>",
                 unsafe_allow_html=True)
     answered = m["answered"] is not None
-    sub = helper_line(lang, line, S.help, revealed=answered)
+    sub = notation_html(lang, line, S.help, revealed=answered)
     st.markdown(
-        f"<div class='card'><div class='muted'>{who}</div><div class='jp'>{line[0]}</div>"
-        f"<div style='color:{GREEN};font-size:14px'>{sub}</div></div>",
+        f"<div class='card'><div class='muted'>{who}</div><div class='jp'>{line[0]}</div>{sub}</div>",
         unsafe_allow_html=True,
     )
     player(line[0], lang, rate)
@@ -530,37 +676,18 @@ def screen_match():
         body = "이 장면은 결과 화면의 다시 연습할 말에 들어가요."
     st.markdown(
         f"<div class='card' style='background:{bg}'><div style='font-size:20px;font-weight:800;color:{color}'>{title}</div>"
-        f"<div>{body}</div><div style='margin-top:6px'>정답 <b>{ans[0]}</b> · {ans[1]} · {ans[2]}</div></div>",
+        f"<div>{body}</div><div style='margin-top:8px'>정답 <b class='jp' style='font-size:20px'>{ans[0]}</b></div>"
+        f"{notation_html(lang, ans, S.help, revealed=True)}</div>",
         unsafe_allow_html=True,
     )
+    st.caption(voice.LEGEND[lang])
     player(ans[0], lang, rate, label="정답 듣기")
 
-    shot_key = f"{m['i']}"
-    wav = st.audio_input("외쳐서 슈팅: 정답을 따라 말해 보세요", key=f"mic-{m['seed']}-{m['i']}")
-    if wav is not None and shot_key not in m["shots"]:
-        with st.spinner("슈팅 파워 재는 중…"):
-            try:
-                heard = recognize(wav.getvalue(), lang)
-                score = round(difflib.SequenceMatcher(None, norm(heard, lang), norm(ans[0], lang)).ratio() * 100)
-            except Exception:
-                heard, score = None, None
-        if score is not None:
-            m["shots"][shot_key] = (score, heard)
-            if score >= 80:
-                m["xp"] += 5
-        else:
-            st.warning("잘 안 들렸어요. 조금 더 크게, 휴대폰 가까이에서 다시 외쳐 보세요.")
-    if shot_key in m["shots"]:
-        score, heard = m["shots"][shot_key]
-        tip = "완벽한 슈팅! +5 XP" if score >= 80 else ("좋아요, 조금만 더 또렷하게" if score >= 50 else "정답 듣기를 한 번 더 듣고 따라 해 보세요")
-        st.markdown(
-            f"<div class='card'><div style='display:flex;justify-content:space-between'><b>슈팅 파워 {score}</b>"
-            f"<span class='muted'>{tip}</span></div>"
-            f"<div style='height:8px;border-radius:99px;background:#E2E7E3;margin-top:6px'>"
-            f"<div style='height:8px;border-radius:99px;background:{GREEN};width:{score}%'></div></div>"
-            f"<div class='muted' style='margin-top:6px'>들린 말: {heard}</div></div>",
-            unsafe_allow_html=True,
-        )
+    shot = practice(ans, lang, f"m-{m['seed']}-{m['i']}")
+    if shot is not None and str(m["i"]) not in m["shots"]:
+        m["shots"][str(m["i"])] = (shot, "")
+        if shot >= 80:
+            m["xp"] += 5
 
     last = m["i"] + 1 >= len(m["scenes"])
     st.button("경기 종료, 결과 보기" if last else "다음 장면", type="primary", on_click=next_scene)
@@ -620,7 +747,7 @@ def screen_result():
         for cid in m["got_cards"]:
             _, _, r, s = cid.split("-")
             sc = rounds[int(r)][1][int(s)]
-            html += card_html(cid, sc[3][0], sc[3][1], sc[3][2] + (" · NEW" if cid in m["new_cards"] else ""), sc[4])
+            html += card_html(cid, sc[3][0], voice.pron_plain(sc[3][1]) if lang != "zh" else voice.zh_hangul_plain(sc[3][0]), sc[3][2] + (" · NEW" if cid in m["new_cards"] else ""), sc[4])
         st.markdown(html + "</div>", unsafe_allow_html=True)
 
     wrong = [sc for sc, ok in zip(m["scenes"], m["results"]) if not ok]
@@ -630,7 +757,7 @@ def screen_result():
             for r, s in wrong:
                 a = rounds[r][1][s][3]
                 st.markdown(f"<span class='jp' style='font-size:18px'>{a[0]}</span> "
-                            f"<span class='muted'>{a[1]} · {a[2]}</span>", unsafe_allow_html=True)
+                            f"<span class='muted'>{voice.zh_hangul_plain(a[0]) if lang == 'zh' else voice.pron_plain(a[1])} · {a[2]}</span>", unsafe_allow_html=True)
                 player(a[0], lang, SPEEDS[S.speed])
 
     won = S.p["r"].get(f"{lang}-{topic}", 0)
@@ -664,12 +791,19 @@ def screen_cards():
     )
     html = "<div class='grid3'>"
     for c in cards:
-        html += card_html(*c, locked=not has_card(c[0]))
+        shown = voice.zh_hangul_plain(c[1]) if S.lang == "zh" else voice.pron_plain(c[2])
+        html += card_html(c[0], c[1], shown, c[3], c[4], locked=not has_card(c[0]))
     st.markdown(html + "</div>", unsafe_allow_html=True)
     if have:
-        pick = st.selectbox("카드 골라 다시 듣기", [f"{c[1]}  ({c[2]} · {c[3]})" for c in have])
-        text = have[[f"{c[1]}  ({c[2]} · {c[3]})" for c in have].index(pick)][1]
-        player(text, S.lang, SPEEDS[S.speed])
+        names = [f"{c[1]}  ({c[3]})" for c in have]
+        pick = st.selectbox("카드 골라 발음 연습하기", names)
+        c = have[names.index(pick)]
+        triple = (c[1], c[2], c[3])
+        st.markdown(f"<div class='card'><div class='jp'>{c[1]}</div>{notation_html(S.lang, triple, '한글 발음', True)}</div>",
+                    unsafe_allow_html=True)
+        st.caption(voice.LEGEND[S.lang])
+        player(c[1], S.lang, SPEEDS[S.speed])
+        practice(triple, S.lang, f"card-{c[0]}")
     st.button("경기 뛰고 카드 더 모으기", type="primary", on_click=go, args=("home",))
 
 
