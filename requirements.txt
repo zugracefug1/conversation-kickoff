@@ -1,4 +1,5 @@
 streamlit>=1.40
 gTTS>=2.5
 pykakasi>=2.3
+pypinyin>=0.50
 SpeechRecognition>=3.10

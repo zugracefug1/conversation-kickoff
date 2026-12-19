@@ -1,19 +1,19 @@
 # =============================================================================
 # 회화 킥오프 (Conversation Kickoff) - app.py
-# 버전: v1.0.0 (2026-12-19)
+# 버전: v1.1.0 (2026-12-19)
 #
 # 무엇을 하는 앱인가
-#   일상과 축구 경기 상황에서 실제로 쓰는 일본어·스페인어를 "경기"처럼
+#   일상과 축구 경기 상황에서 실제로 쓰는 일본어·스페인어·중국어를 "경기"처럼
 #   대화로 배우는 휴대폰용 Streamlit 앱이에요.
 #
 # 현재 기능
 #   1) 홈
-#      - 언어 고르기: 일본어 / 스페인어
+#      - 배울 언어 고르기: 일본어 / 스페인어 / 중국어 (제목 바로 아래, 화면 너비만큼 큰 버튼)
 #      - 경기장 고르기: 축구 경기 / 일상 회화
 #      - 시즌 모드: 상황마다 3라운드. 이기면 다음 라운드가 열려요.
 #      - 오늘의 미션: 한 경기에서 3연속 콤보 만들기 (+30 XP, 하루 한 번)
 #      - 난이도 조절: 원어민 말 속도(0.7x / 1.0x / 1.2x),
-#        글자 도움(한글 발음 / 로마자·뜻만 / 원문만), 대답 제한 시간(10 / 6 / 4초)
+#        글자 도움(한글 발음 / 로마자·병음·뜻만 / 원문만), 대답 제한 시간(10 / 6 / 4초)
 #      - 레벨, XP, 연속 출석일 표시
 #   2) 경기(대화 연습)
 #      - 점수판: 정답이면 골, 오답이면 실점, 늦으면 슛이 막혀요.
@@ -35,10 +35,16 @@
 #   휴대폰에서 이 주소를 즐겨찾기하거나 홈 화면에 추가하면 이어서 할 수 있어요.
 #
 # 필요한 것
-#   requirements.txt: streamlit, gTTS, pykakasi, SpeechRecognition
+#   requirements.txt: streamlit, gTTS, pykakasi, pypinyin, SpeechRecognition
 #   음성 합성·인식은 인터넷(Google)이 필요해요.
 #
 # 변경 이력
+#   v1.1.0 (2026-12-19) 중국어 추가: 축구·일상 각 12장면, 글자 도움 한글 발음/병음/한자만,
+#                       중국어 음성(gTTS zh-CN)과 발음 점수(병음으로 비교).
+#                       언어 선택 버튼이 Streamlit 상단 바에 가려지던 문제 수정:
+#                       제목 아래 줄로 옮기고 '배울 언어' 이름표와 함께 화면 너비로 크게 표시,
+#                       화면 위쪽 여백을 늘림. 선택된 버튼 색을 앱 초록색으로 통일
+#                       (.streamlit/config.toml 추가). 선택 버튼 높이 44px 이상.
 #   v1.0.0 (2026-12-19) 첫 버전. 확인받은 시안(홈·경기·결과·카드 도감)대로 제작.
 #                       시안의 제한 시간 10/5/3초는 듣는 시간까지 포함해
 #                       10/6/4초로 조정.
@@ -58,7 +64,7 @@ import streamlit.components.v1 as components
 
 from scenes import LANGS, RARITY, ROUNDS, SEASONS, all_cards, card_id
 
-APP_VERSION = "v1.0.0"
+APP_VERSION = "v1.1.0"
 
 st.set_page_config(page_title="회화 킥오프", page_icon="⚽", layout="centered")
 
@@ -71,7 +77,8 @@ RED = "#C2410C"
 st.markdown(
     f"""
 <style>
-.block-container {{max-width: 480px; padding-top: 1.2rem; padding-bottom: 3rem;}}
+.block-container {{max-width: 480px; padding-top: 4rem; padding-bottom: 3rem;}}
+div[data-testid="stButtonGroup"] button {{min-height: 44px; font-size: 15px;}}
 html, body, [class*="css"] {{font-family: 'Noto Sans KR', 'Noto Sans JP', sans-serif;}}
 div.stButton > button {{width: 100%; min-height: 52px; border-radius: 14px; font-size: 16px; font-weight: 700;}}
 div.stButton > button[kind="primary"] {{background: {GREEN}; border-color: {GREEN};}}
@@ -169,6 +176,15 @@ def romaji(text):
         return ""
 
 
+def pinyin(text, tones=True):
+    try:
+        from pypinyin import Style, lazy_pinyin
+        out = lazy_pinyin(text, style=Style.TONE if tones else Style.NORMAL, errors="ignore")
+        return " ".join(x for x in out if x.strip())
+    except Exception:
+        return ""
+
+
 def norm(text, lang):
     if lang == "ja":
         try:
@@ -176,6 +192,8 @@ def norm(text, lang):
         except Exception:
             pass
         return "".join(ch for ch in text if unicodedata.category(ch)[0] in "LN")
+    if lang == "zh":
+        return pinyin(text, tones=False).replace(" ", "")
     text = unicodedata.normalize("NFD", text.lower())
     return "".join(ch for ch in text if ch.isalnum())
 
@@ -187,13 +205,17 @@ def helper_line(lang, triple, help_mode, revealed=False):
         return f"{pron} · {mean}"
     if help_mode == "로마자":
         return f"{romaji(text)} · {mean}"
+    if help_mode == "병음":
+        return f"{pinyin(text)} · {mean}"
     if help_mode == "뜻만":
         return mean
     return ""
 
 
 def help_options():
-    return ["한글 발음", "로마자", "일본어만"] if S.lang == "ja" else ["한글 발음", "뜻만", "스페인어만"]
+    return {"ja": ["한글 발음", "로마자", "일본어만"],
+            "es": ["한글 발음", "뜻만", "스페인어만"],
+            "zh": ["한글 발음", "병음", "한자만"]}[S.lang]
 
 
 # ----------------------------------------------------------------------------
@@ -364,20 +386,17 @@ def go(screen):
 def screen_home():
     p = S.p
     level, in_level = p["x"] // 200 + 1, p["x"] % 200
-    c1, c2 = st.columns([3, 2])
-    with c1:
-        st.markdown(f"<div class='muted'>연속 {p['k']}일째 · 레벨 {level} ({in_level}/200 XP)</div>"
-                    f"<div class='big'>회화 킥오프</div>", unsafe_allow_html=True)
-    with c2:
-        lang = st.segmented_control("언어", ["일본어", "스페인어"],
-                                    default="일본어" if S.lang == "ja" else "스페인어",
-                                    label_visibility="collapsed", key="lang_pick")
-        if lang:
-            new = "ja" if lang == "일본어" else "es"
-            if new != S.lang:
-                S.lang = new
-                S.help = "한글 발음"
-                st.rerun()
+    st.markdown(f"<div class='muted'>연속 {p['k']}일째 · 레벨 {level} ({in_level}/200 XP)</div>"
+                f"<div class='big'>회화 킥오프</div>", unsafe_allow_html=True)
+    names = {v["name"]: k for k, v in LANGS.items()}
+    lang = st.segmented_control("배울 언어", list(names), default=LANGS[S.lang]["name"],
+                                key="lang_pick", width="stretch")
+    if lang:
+        new = names[lang]
+        if new != S.lang:
+            S.lang = new
+            S.help = "한글 발음"
+            st.rerun()
 
     topic = st.segmented_control("오늘의 경기장", list(TOPICS),
                                  default=[t for t, v in TOPICS.items() if v == S.topic][0], key="topic_pick")
