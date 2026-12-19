@@ -1,0 +1,2914 @@
+{
+ "lang": "en",
+ "stage": 2,
+ "weeks": [
+  {
+   "w": 1,
+   "theme": "동아리 고르기",
+   "scenes": [
+    {
+     "title": "동아리 신청서",
+     "sit": "동아리 신청 마감 전날, 잭이 어느 동아리에 들지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Which club are you going to join?",
+       "p": "[위]치 [클]럽 아 유 [고]잉 투 [조]인?",
+       "m": "너 어느 동아리 들 거야?"
+      },
+      {
+       "s": "me",
+       "t": "I'm thinking about the soccer club.",
+       "p": "아임 [씽]킹 어바웃 더 [사]커 [클]럽.",
+       "m": "축구 동아리 생각 중이야.",
+       "x": [
+        [
+         "I went to the library yesterday.",
+         "아이 [웬]트 투 더 [라]이브러리 [예]스터데이.",
+         "어제 도서관에 갔어."
+        ],
+        [
+         "My bus comes at eight.",
+         "마이 [버]스 [컴]즈 앳 [에]잇.",
+         "내 버스는 8시에 와."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Me too! Let's sign up together.",
+       "p": "[미] [투]! 렛츠 [사]인 [업] 터[게]더.",
+       "m": "나도! 같이 신청하자."
+      }
+     ]
+    },
+    {
+     "title": "연극 동아리 부스",
+     "sit": "동아리 박람회에서 엠마가 연극 동아리를 권해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Do you want to join the drama club?",
+       "p": "두 유 [원]투 [조]인 더 [드]라마 [클]럽?",
+       "m": "연극 동아리 들어올래?"
+      },
+      {
+       "s": "me",
+       "t": "Sorry, I'm not good at acting.",
+       "p": "[쏘]리, 아임 [낫] [굿] 앳 [액]팅.",
+       "m": "미안, 나 연기를 잘 못해.",
+       "x": [
+        [
+         "Sure, I'll have a sandwich.",
+         "[슈]어, 아일 [해]버 [샌]드위치.",
+         "좋아, 샌드위치 먹을게."
+        ],
+        [
+         "No, I live near the station.",
+         "[노]우, 아이 [리]브 [니]어 더 [스]테이션.",
+         "아니, 나 역 근처에 살아."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "That's okay. We also need people for the stage.",
+       "p": "[댓]츠 오[케]이. 위 [올]소 [니]드 [피]플 포 더 [스]테이지.",
+       "m": "괜찮아. 무대 만드는 사람도 필요해."
+      },
+      {
+       "s": "me",
+       "t": "Maybe. Can I think about it?",
+       "p": "[메]이비. 캔 아이 [씽]커바웃 잇?",
+       "m": "글쎄. 생각해 봐도 돼?",
+       "x": [
+        [
+         "Maybe. My shoes are too small.",
+         "[메]이비. 마이 [슈]즈 아 [투] [스]몰.",
+         "글쎄. 내 신발이 너무 작아."
+        ],
+        [
+         "Yes, it was very cold yesterday.",
+         "[예]스, 잇 워즈 [베]리 [콜]드 [예]스터데이.",
+         "응, 어제 정말 추웠어."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "코딩 동아리 시간",
+     "sit": "선생님이 코딩 동아리를 소개해 주세요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "선생님",
+       "t": "The coding club meets on Wednesdays.",
+       "p": "더 [코]딩 [클]럽 [밋]츠 온 [웬]즈데이즈.",
+       "m": "코딩 동아리는 수요일마다 모여요."
+      },
+      {
+       "s": "me",
+       "t": "What time does it start?",
+       "p": "[왓] [타]임 더짓 [스]타트?",
+       "m": "몇 시에 시작해요?",
+       "x": [
+        [
+         "What did you eat for lunch?",
+         "[왓] 디쥬 [잇] 포 [런]치?",
+         "점심 뭐 드셨어요?"
+        ],
+        [
+         "Where is your brother?",
+         "[웨]어리즈 유어 [브]라더?",
+         "형은 어디 있어요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "선생님",
+       "t": "Right after school, at four.",
+       "p": "[라]잇 [애]프터 [스]쿨, 앳 [포].",
+       "m": "수업 끝나고 바로, 4시에요."
+      }
+     ]
+    },
+    {
+     "title": "축구냐 농구냐",
+     "sit": "잭이 두 동아리 중 하나만 고를 수 있다고 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Soccer or basketball? You can't do both.",
+       "p": "[사]커 오어 [배]스킷볼? 유 [캔]트 두 [보]쓰.",
+       "m": "축구야 농구야? 둘 다는 못 해."
+      },
+      {
+       "s": "me",
+       "t": "Soccer, for sure. It's my favorite sport.",
+       "p": "[사]커, 포 [슈]어. 잇츠 마이 [페]이버릿 [스]포트.",
+       "m": "당연히 축구지. 제일 좋아하는 운동이야.",
+       "x": [
+        [
+         "I have two brothers and a sister.",
+         "아이 [해]브 [투] [브]라더즈 앤 어 [씨]스터.",
+         "난 형제 둘이랑 누나 한 명 있어."
+        ],
+        [
+         "The test was really easy.",
+         "더 [테]스트 워즈 [리]얼리 [이]지.",
+         "시험 진짜 쉬웠어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "I knew it! See you at practice.",
+       "p": "아이 [뉴] 잇! [씨] 유 앳 [프]랙티스.",
+       "m": "그럴 줄 알았어! 연습 때 보자."
+      }
+     ]
+    },
+    {
+     "title": "e스포츠 동아리",
+     "sit": "엠마가 올해 새로 생긴 동아리 이야기를 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "There's an e-sports club this year!",
+       "p": "데어즈 언 [이][스]포츠 [클]럽 디스 [이]어!",
+       "m": "올해 e스포츠 동아리가 생겼어!"
+      },
+      {
+       "s": "me",
+       "t": "Really? Do they play PUBG?",
+       "p": "[리]얼리? 두 데이 [플]레이 [펍]지?",
+       "m": "진짜? 거기서 배그도 해?",
+       "x": [
+        [
+         "Really? Is it your birthday today?",
+         "[리]얼리? 이즈잇 유어 [버]쓰데이 투[데]이?",
+         "진짜? 오늘 네 생일이야?"
+        ],
+        [
+         "Really? Did you lose your phone?",
+         "[리]얼리? 디쥬 [루]즈 유어 [폰]?",
+         "진짜? 너 폰 잃어버렸어?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Yes, and they have a team match every Friday.",
+       "p": "[예]스, 앤 데이 [해]버 [팀] [매]치 [에]브리 [프]라이데이.",
+       "m": "응, 금요일마다 팀 경기도 해."
+      },
+      {
+       "s": "me",
+       "t": "Cool! I want to try it.",
+       "p": "[쿨]! 아이 [원]투 [트]라이 잇.",
+       "m": "멋지다! 나 해 보고 싶어.",
+       "x": [
+        [
+         "Okay, I'll close the window.",
+         "오[케]이, 아일 [클]로즈 더 [윈]도우.",
+         "알았어, 창문 닫을게."
+        ],
+        [
+         "Oh no, I missed the bus.",
+         "[오] [노]우, 아이 [미]스트 더 [버]스.",
+         "아 이런, 버스 놓쳤어."
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 2,
+   "theme": "어제 한 일 말하기",
+   "scenes": [
+    {
+     "title": "어제 뭐 했어?",
+     "sit": "아침에 교문 앞에서 잭을 만났어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "What did you do yesterday?",
+       "p": "[왓] 디쥬 [두] [예]스터데이?",
+       "m": "어제 뭐 했어?"
+      },
+      {
+       "s": "me",
+       "t": "I played soccer after school.",
+       "p": "아이 [플]레이드 [사]커 [애]프터 [스]쿨.",
+       "m": "학교 끝나고 축구했어.",
+       "x": [
+        [
+         "I'm going to play soccer tomorrow.",
+         "아임 [고]잉 투 [플]레이 [사]커 투[마]로우.",
+         "내일 축구할 거야."
+        ],
+        [
+         "I don't like soccer shoes.",
+         "아이 [돈]트 [라]익 [사]커 [슈]즈.",
+         "난 축구화 안 좋아해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Nice! Did you score?",
+       "p": "[나]이스! 디쥬 [스]코어?",
+       "m": "좋네! 골 넣었어?"
+      },
+      {
+       "s": "me",
+       "t": "Yes, I scored two goals!",
+       "p": "[예]스, 아이 [스]코어드 [투] [골]즈!",
+       "m": "응, 두 골 넣었어!",
+       "x": [
+        [
+         "Yes, I ate two hamburgers!",
+         "[예]스, 아이 [에]잇 [투] [햄]버거즈!",
+         "응, 햄버거 두 개 먹었어!"
+        ],
+        [
+         "Yes, I have two cousins!",
+         "[예]스, 아이 [해]브 [투] [커]즌즈!",
+         "응, 사촌이 둘 있어!"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "경기 봤어?",
+     "sit": "쉬는 시간에 엠마가 어젯밤 경기 이야기를 꺼내요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Did you watch the Arsenal game last night?",
+       "p": "디쥬 [워]치 디 [아]스널 [게]임 [래]스트 [나]잇?",
+       "m": "어젯밤 아스날 경기 봤어?"
+      },
+      {
+       "s": "me",
+       "t": "No, I went to bed early.",
+       "p": "[노]우, 아이 [웬]트 투 [베]드 [얼]리.",
+       "m": "아니, 일찍 잤어.",
+       "x": [
+        [
+         "No, I don't have a pencil.",
+         "[노]우, 아이 [돈]트 [해]버 [펜]슬.",
+         "아니, 연필 없어."
+        ],
+        [
+         "Yes, it's on the table.",
+         "[예]스, 잇츠 온 더 [테]이블.",
+         "응, 탁자 위에 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Oh, you missed a great game! Saka was amazing.",
+       "p": "오, 유 [미]스트 어 [그]레잇 [게]임! [사]카 워즈 어[메]이징.",
+       "m": "아, 대박 경기 놓쳤네! 사카가 엄청났어."
+      }
+     ]
+    },
+    {
+     "title": "숙제 했어?",
+     "sit": "수업 전에 선생님이 숙제를 물어보세요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "선생님",
+       "t": "Did you finish your homework?",
+       "p": "디쥬 [피]니쉬 유어 [홈]워크?",
+       "m": "숙제 다 했어요?"
+      },
+      {
+       "s": "me",
+       "t": "Yes, I did it last night.",
+       "p": "[예]스, 아이 [디]딧 [래]스트 [나]잇.",
+       "m": "네, 어젯밤에 했어요.",
+       "x": [
+        [
+         "Yes, I'm going to the park.",
+         "[예]스, 아임 [고]잉 투 더 [파]크.",
+         "네, 공원에 갈 거예요."
+        ],
+        [
+         "Yes, my sister is twelve.",
+         "[예]스, 마이 [씨]스터 이즈 [트]웰브.",
+         "네, 제 여동생은 열두 살이에요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "선생님",
+       "t": "Good job. Please hand it in.",
+       "p": "굿 [잡]. [플]리즈 [핸]딧 [인].",
+       "m": "잘했어요. 제출하세요."
+      }
+     ]
+    },
+    {
+     "title": "늦잠",
+     "sit": "잭이 왜 이렇게 피곤해 보이냐고 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "You look tired. What happened?",
+       "p": "유 [룩] [타]이어드. [왓] [해]펀드?",
+       "m": "너 피곤해 보여. 무슨 일 있었어?"
+      },
+      {
+       "s": "me",
+       "t": "I played games until midnight.",
+       "p": "아이 [플]레이드 [게]임즈 언틸 [미]드나잇.",
+       "m": "자정까지 게임했어.",
+       "x": [
+        [
+         "I like this song a lot.",
+         "아이 [라]익 디스 [쏭] 어 [랏].",
+         "나 이 노래 진짜 좋아해."
+        ],
+        [
+         "I'm going to buy new shoes.",
+         "아임 [고]잉 투 [바]이 [뉴] [슈]즈.",
+         "새 신발 살 거야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Again? You need more sleep, man.",
+       "p": "어[겐]? 유 [니]드 [모]어 [슬]립, [맨].",
+       "m": "또? 너 잠 좀 더 자야 해."
+      }
+     ]
+    },
+    {
+     "title": "주말 훈련 이야기",
+     "sit": "월요일 훈련 전에 감독님이 주말에 뭐 했는지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "How was your weekend?",
+       "p": "[하]우 워즈 유어 [위]켄드?",
+       "m": "주말 어땠니?"
+      },
+      {
+       "s": "me",
+       "t": "It was great. I went to the beach with my family.",
+       "p": "잇 워즈 [그]레잇. 아이 [웬]트 투 더 [비]치 위드 마이 [패]밀리.",
+       "m": "좋았어요. 가족이랑 바다에 갔어요.",
+       "x": [
+        [
+         "It's great. I'm going to the beach next week.",
+         "잇츠 [그]레잇. 아임 [고]잉 투 더 [비]치 [넥]스트 [위]크.",
+         "좋아요. 다음 주에 바다 가요."
+        ],
+        [
+         "It was cheap. I bought it at the mall.",
+         "잇 워즈 [칩]. 아이 [밧]잇 앳 더 [몰].",
+         "쌌어요. 쇼핑몰에서 샀어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "Sounds fun. Did you run on the sand?",
+       "p": "[사]운즈 [펀]. 디쥬 [런] 온 더 [샌]드?",
+       "m": "재밌었겠다. 모래 위에서 뛰었어?"
+      },
+      {
+       "s": "me",
+       "t": "Yes, a little. It was hard!",
+       "p": "[예]스, 어 [리]를. 잇 워즈 [하]드!",
+       "m": "네, 조금요. 힘들었어요!",
+       "x": [
+        [
+         "Yes, a little. It's on Sunday!",
+         "[예]스, 어 [리]를. 잇츠 온 [썬]데이!",
+         "네, 조금요. 일요일에 있어요!"
+        ],
+        [
+         "Yes, a little. It's my phone!",
+         "[예]스, 어 [리]를. 잇츠 마이 [폰]!",
+         "네, 조금요. 그거 제 폰이에요!"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 3,
+   "theme": "주말 계획",
+   "scenes": [
+    {
+     "title": "토요일에 뭐 해?",
+     "sit": "금요일 하교길에 잭이 주말 계획을 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "What are you doing this weekend?",
+       "p": "[왓] 아 유 [두]잉 디스 [위]켄드?",
+       "m": "이번 주말에 뭐 해?"
+      },
+      {
+       "s": "me",
+       "t": "I'm going to watch El Clasico on Saturday.",
+       "p": "아임 [고]잉 투 [워]치 엘 [클]라시코 온 [쌔]러데이.",
+       "m": "토요일에 엘 클라시코 볼 거야.",
+       "x": [
+        [
+         "I watched a movie last Saturday.",
+         "아이 [워]치트 어 [무]비 [래]스트 [쌔]러데이.",
+         "지난 토요일에 영화 봤어."
+        ],
+        [
+         "I'm in the second grade.",
+         "아임 인 더 [쎄]컨드 [그]레이드.",
+         "난 2학년이야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Real Madrid or Barcelona?",
+       "p": "[리]얼 머[드]리드 오어 바[셀]로나?",
+       "m": "레알이야 바르사야?"
+      },
+      {
+       "s": "me",
+       "t": "Real Madrid, of course!",
+       "p": "[리]얼 머[드]리드, 어브 [코]스!",
+       "m": "당연히 레알이지!",
+       "x": [
+        [
+         "At seven, of course!",
+         "앳 [쎄]븐, 어브 [코]스!",
+         "당연히 7시지!"
+        ],
+        [
+         "With my mom, of course!",
+         "위드 마이 [맘], 어브 [코]스!",
+         "당연히 엄마랑이지!"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "일요일 축구 약속",
+     "sit": "엠마가 일요일에 공원에서 축구하자고 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "We're playing soccer in the park on Sunday. Want to come?",
+       "p": "위어 [플]레잉 [사]커 인 더 [파]크 온 [썬]데이. [원]투 [컴]?",
+       "m": "일요일에 공원에서 축구해. 올래?"
+      },
+      {
+       "s": "me",
+       "t": "Sure! What time are you meeting?",
+       "p": "[슈]어! [왓] [타]임 아 유 [미]팅?",
+       "m": "좋아! 몇 시에 모여?",
+       "x": [
+        [
+         "Sure! What did you buy?",
+         "[슈]어! [왓] 디쥬 [바]이?",
+         "좋아! 뭐 샀어?"
+        ],
+        [
+         "Sure! Where's the bathroom?",
+         "[슈]어! [웨]어즈 더 [배]쓰룸?",
+         "좋아! 화장실 어디야?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "At ten. Bring some water.",
+       "p": "앳 [텐]. [브]링 썸 [워]러.",
+       "m": "10시. 물 좀 챙겨 와."
+      }
+     ]
+    },
+    {
+     "title": "바쁜 주말",
+     "sit": "잭이 토요일 오후에 시간 되냐고 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Are you free on Saturday afternoon?",
+       "p": "아 유 [프]리 온 [쌔]러데이 애프터[눈]?",
+       "m": "토요일 오후에 시간 돼?"
+      },
+      {
+       "s": "me",
+       "t": "Sorry, I'm visiting my grandma.",
+       "p": "[쏘]리, 아임 [비]지팅 마이 [그]랜마.",
+       "m": "미안, 할머니 댁에 가.",
+       "x": [
+        [
+         "Sorry, I visited her last year.",
+         "[쏘]리, 아이 [비]지티드 허 [래]스트 [이]어.",
+         "미안, 작년에 거기 갔었어."
+        ],
+        [
+         "Sorry, I'm fourteen years old.",
+         "[쏘]리, 아임 포[틴] [이]어즈 [올]드.",
+         "미안, 난 열네 살이야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "No problem. How about Sunday?",
+       "p": "[노] [프]라블럼. [하]우 어바웃 [썬]데이?",
+       "m": "괜찮아. 일요일은 어때?"
+      },
+      {
+       "s": "me",
+       "t": "Sunday is good for me.",
+       "p": "[썬]데이 이즈 [굿] 포 [미].",
+       "m": "일요일 좋아.",
+       "x": [
+        [
+         "Sunday was very rainy.",
+         "[썬]데이 워즈 [베]리 [레]이니.",
+         "일요일에 비 엄청 왔어."
+        ],
+        [
+         "Sunday is my uncle's name.",
+         "[썬]데이 이즈 마이 [엉]클즈 [네]임.",
+         "일요일은 우리 삼촌 이름이야."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "엄마와 주말 계획",
+     "sit": "엄마가 주말에 숙제는 언제 할 거냐고 물으세요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엄마",
+       "t": "When are you going to do your homework?",
+       "p": "[웬] 아 유 [고]잉 투 [두] 유어 [홈]워크?",
+       "m": "숙제 언제 할 거니?"
+      },
+      {
+       "s": "me",
+       "t": "On Saturday morning, before practice.",
+       "p": "온 [쌔]러데이 [모]닝, 비[포] [프]랙티스.",
+       "m": "토요일 아침에, 훈련 전에요.",
+       "x": [
+        [
+         "On the bus, with my friends.",
+         "온 더 [버]스, 위드 마이 [프]렌즈.",
+         "버스에서, 친구들이랑요."
+        ],
+        [
+         "Last night, after dinner.",
+         "[래]스트 [나]잇, [애]프터 [디]너.",
+         "어젯밤에, 저녁 먹고요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엄마",
+       "t": "Good. Then you can play games in the evening.",
+       "p": "[굿]. [덴] 유 캔 [플]레이 [게]임즈 인 디 [이]브닝.",
+       "m": "좋아. 그럼 저녁엔 게임해도 돼."
+      }
+     ]
+    },
+    {
+     "title": "배그 스쿼드 약속",
+     "sit": "엠마가 주말 밤에 같이 배그 하자고 메시지를 보내요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Do you want to play PUBG on Saturday night?",
+       "p": "두 유 [원]투 [플]레이 [펍]지 온 [쌔]러데이 [나]잇?",
+       "m": "토요일 밤에 배그 할래?"
+      },
+      {
+       "s": "me",
+       "t": "Yes! I'll be online at eight.",
+       "p": "[예]스! 아일 비 온[라]인 앳 [에]잇.",
+       "m": "응! 8시에 접속할게.",
+       "x": [
+        [
+         "Yes! I was at home at eight.",
+         "[예]스! 아이 워즈 앳 [홈] 앳 [에]잇.",
+         "응! 8시에 집에 있었어."
+        ],
+        [
+         "Yes! I have eight pencils.",
+         "[예]스! 아이 [해]브 [에]잇 [펜]슬즈.",
+         "응! 연필 8자루 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Great. I'll invite Jack too.",
+       "p": "[그]레잇. 아일 인[바]잇 [잭] [투].",
+       "m": "좋아. 잭도 초대할게."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 4,
+   "theme": "친구 집에 놀러 가기",
+   "scenes": [
+    {
+     "title": "현관에서",
+     "sit": "잭의 집에 처음 놀러 갔어요. 잭의 엄마가 문을 열어 주세요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭의 엄마",
+       "t": "Hi! You must be Jack's friend. Come in!",
+       "p": "[하]이! 유 [머]스트 비 [잭]스 [프]렌드. [컴] [인]!",
+       "m": "안녕! 잭 친구구나. 들어오렴!"
+      },
+      {
+       "s": "me",
+       "t": "Thank you. Nice to meet you.",
+       "p": "[땡]큐. [나]이스 투 [밋]츄.",
+       "m": "감사합니다. 만나서 반가워요.",
+       "x": [
+        [
+         "Thank you. See you tomorrow.",
+         "[땡]큐. [씨] 유 투[마]로우.",
+         "감사합니다. 내일 봬요."
+        ],
+        [
+         "Thank you. I'm very hungry.",
+         "[땡]큐. 아임 [베]리 [헝]그리.",
+         "감사합니다. 저 엄청 배고파요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭의 엄마",
+       "t": "Please take off your shoes here.",
+       "p": "[플]리즈 [테]이커프 유어 [슈]즈 [히]어.",
+       "m": "신발은 여기서 벗어 주렴."
+      },
+      {
+       "s": "me",
+       "t": "Sure. Where can I put my bag?",
+       "p": "[슈]어. [웨]어 캔 아이 [풋] 마이 [백]?",
+       "m": "네. 가방은 어디에 둘까요?",
+       "x": [
+        [
+         "Sure. When is the next bus?",
+         "[슈]어. [웬] 이즈 더 [넥]스트 [버]스?",
+         "네. 다음 버스는 언제 와요?"
+        ],
+        [
+         "Sure. What's your favorite team?",
+         "[슈]어. [왓]츄어 [페]이버릿 [팀]?",
+         "네. 제일 좋아하는 팀이 어디예요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "잭의 방",
+     "sit": "잭이 자기 방을 보여 줘요. 벽에 유니폼이 걸려 있어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "This is my room. Check out my jersey!",
+       "p": "[디]스 이즈 마이 [룸]. [체]카웃 마이 [저]지!",
+       "m": "여기가 내 방이야. 내 유니폼 봐!"
+      },
+      {
+       "s": "me",
+       "t": "Wow, an Arsenal jersey! Is it signed?",
+       "p": "[와]우, 언 [아]스널 [저]지! 이즈잇 [사]인드?",
+       "m": "와, 아스날 유니폼! 사인 받은 거야?",
+       "x": [
+        [
+         "Wow, a new bike! Is it fast?",
+         "[와]우, 어 [뉴] [바]익! 이즈잇 [패]스트?",
+         "와, 새 자전거! 빨라?"
+        ],
+        [
+         "Wow, a big cake! Is it chocolate?",
+         "[와]우, 어 [빅] [케]익! 이즈잇 [초]콜릿?",
+         "와, 큰 케이크! 초콜릿이야?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "No, I bought it online. But I love it.",
+       "p": "[노]우, 아이 [밧]잇 온[라]인. 벗 아이 [러]브 잇.",
+       "m": "아니, 인터넷에서 샀어. 그래도 엄청 좋아."
+      }
+     ]
+    },
+    {
+     "title": "간식 먹을래?",
+     "sit": "잭의 엄마가 간식을 가져다주세요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭의 엄마",
+       "t": "Would you like some juice or milk?",
+       "p": "우쥬 [라]익 썸 [주]스 오어 [밀]크?",
+       "m": "주스 줄까, 우유 줄까?"
+      },
+      {
+       "s": "me",
+       "t": "Juice, please. Thank you.",
+       "p": "[주]스, [플]리즈. [땡]큐.",
+       "m": "주스 주세요. 감사합니다.",
+       "x": [
+        [
+         "Yes, I'm in the soccer club.",
+         "[예]스, 아임 인 더 [사]커 [클]럽.",
+         "네, 저 축구 동아리예요."
+        ],
+        [
+         "No, I didn't see it.",
+         "[노]우, 아이 [디]든트 [씨] 잇.",
+         "아뇨, 못 봤어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭의 엄마",
+       "t": "Here you go. There are cookies too.",
+       "p": "[히]어 유 [고]우. 데어라 [쿠]키즈 [투].",
+       "m": "여기 있어. 쿠키도 있단다."
+      }
+     ]
+    },
+    {
+     "title": "같이 게임하자",
+     "sit": "잭이 콘솔을 켜고 축구 게임을 하자고 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Let's play a soccer game. Which team do you want?",
+       "p": "렛츠 [플]레이 어 [사]커 [게]임. [위]치 [팀] 두 유 [원]트?",
+       "m": "축구 게임 하자. 어느 팀 할래?"
+      },
+      {
+       "s": "me",
+       "t": "I'll take Manchester City.",
+       "p": "아일 [테]익 [맨]체스터 [씨]티.",
+       "m": "난 맨시티 할게.",
+       "x": [
+        [
+         "I'll take the bus home.",
+         "아일 [테]익 더 [버]스 [홈].",
+         "난 버스 타고 집에 갈게."
+        ],
+        [
+         "I took a shower this morning.",
+         "아이 [툭] 어 [샤]워 디스 [모]닝.",
+         "오늘 아침에 샤워했어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Okay. Then I'm Liverpool. Let's go!",
+       "p": "오[케]이. [덴] 아임 [리]버풀. 렛츠 [고]우!",
+       "m": "좋아. 그럼 난 리버풀. 가자!"
+      }
+     ]
+    },
+    {
+     "title": "집에 갈 시간",
+     "sit": "저녁이 되어 집에 가야 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭의 엄마",
+       "t": "Oh, it's already six o'clock.",
+       "p": "오, 잇츠 올[레]디 [씩]스 어[클]락.",
+       "m": "어머, 벌써 6시네."
+      },
+      {
+       "s": "me",
+       "t": "I have to go home now. Thanks for having me.",
+       "p": "아이 [해]브 투 [고]우 [홈] [나]우. [땡]스 포 [해]빙 미.",
+       "m": "이제 집에 가야 해요. 초대해 주셔서 감사합니다.",
+       "x": [
+        [
+         "I have to go to bed now. Good night.",
+         "아이 [해]브 투 [고]우 투 [베]드 [나]우. 굿 [나]잇.",
+         "이제 자야 해요. 안녕히 주무세요."
+        ],
+        [
+         "I have a new phone now. It's red.",
+         "아이 [해]버 [뉴] [폰] [나]우. 잇츠 [레]드.",
+         "저 이제 새 폰 있어요. 빨간색이에요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭의 엄마",
+       "t": "You're welcome. Come again anytime!",
+       "p": "유어 [웰]컴. [컴] 어[겐] [에]니타임!",
+       "m": "천만에. 언제든 또 오렴!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 5,
+   "theme": "선수 소개하기: 벨링엄",
+   "scenes": [
+    {
+     "title": "좋아하는 미드필더",
+     "sit": "쉬는 시간에 엠마가 좋아하는 선수를 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Who's your favorite midfielder?",
+       "p": "[후]즈 유어 [페]이버릿 [미]드필더?",
+       "m": "제일 좋아하는 미드필더가 누구야?"
+      },
+      {
+       "s": "me",
+       "t": "Jude Bellingham. He's from England.",
+       "p": "[주]드 [벨]링엄. 히즈 프럼 [잉]글런드.",
+       "m": "주드 벨링엄. 잉글랜드 선수야.",
+       "x": [
+        [
+         "Jude Bellingham. He's in my class.",
+         "[주]드 [벨]링엄. 히즈 인 마이 [클]래스.",
+         "주드 벨링엄. 우리 반이야."
+        ],
+        [
+         "At the station. It's near my house.",
+         "앳 더 [스]테이션. 잇츠 [니]어 마이 [하]우스.",
+         "역에서. 우리 집 근처야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Oh, I saw him play for England at the World Cup!",
+       "p": "오, 아이 [쏘] 힘 [플]레이 포 [잉]글런드 앳 더 [월]드 [컵]!",
+       "m": "아, 월드컵에서 잉글랜드 대표로 뛰는 거 봤어!"
+      },
+      {
+       "s": "me",
+       "t": "Yes, and he's still really young.",
+       "p": "[예]스, 앤 히즈 [스]틸 [리]얼리 [영].",
+       "m": "응, 그리고 아직 엄청 어려.",
+       "x": [
+        [
+         "Yes, and he's my English teacher.",
+         "[예]스, 앤 히즈 마이 [잉]글리쉬 [티]처.",
+         "응, 그리고 우리 영어 선생님이야."
+        ],
+        [
+         "Yes, and I bought a new bag.",
+         "[예]스, 앤 아이 [밧] 어 [뉴] [백].",
+         "응, 그리고 나 새 가방 샀어."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "무엇이 특별해?",
+     "sit": "잭이 벨링엄이 왜 좋은지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "What's so special about Bellingham?",
+       "p": "[왓]츠 [쏘] [스]페셜 어바웃 [벨]링엄?",
+       "m": "벨링엄이 뭐가 그렇게 특별해?"
+      },
+      {
+       "s": "me",
+       "t": "He runs everywhere and scores a lot of goals.",
+       "p": "히 [런]즈 [에]브리웨어 앤 [스]코어저 [랏] 어브 [골]즈.",
+       "m": "어디든 뛰어다니고 골도 엄청 넣어.",
+       "x": [
+        [
+         "He lives in a big city near the sea.",
+         "히 [리]브즈 이너 [빅] [씨]티 [니]어 더 [씨].",
+         "바닷가 근처 큰 도시에 살아."
+        ],
+        [
+         "He doesn't like cold weather.",
+         "히 [더]즌트 [라]익 [콜]드 [웨]더.",
+         "그는 추운 날씨를 안 좋아해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "A midfielder who scores like a striker. Cool!",
+       "p": "어 [미]드필더 후 [스]코어즈 [라]이커 [스]트라이커. [쿨]!",
+       "m": "공격수처럼 골 넣는 미드필더라. 멋지다!"
+      }
+     ]
+    },
+    {
+     "title": "세리머니 따라 하기",
+     "sit": "골을 넣고 두 팔을 활짝 벌렸더니 잭이 웃어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Why are you standing like that?",
+       "p": "[와]이 아 유 [스]탠딩 [라]익 [댓]?",
+       "m": "너 왜 그렇게 서 있어?"
+      },
+      {
+       "s": "me",
+       "t": "It's Bellingham's celebration! Arms wide open!",
+       "p": "잇츠 [벨]링엄즈 셀러[브]레이션! [암]즈 [와]이드 [오]픈!",
+       "m": "벨링엄 세리머니야! 팔 쫙 벌리기!",
+       "x": [
+        [
+         "It's my grandma's house! It's very old!",
+         "잇츠 마이 [그]랜마즈 [하]우스! 잇츠 [베]리 [올]드!",
+         "우리 할머니 집이야! 엄청 오래됐어!"
+        ],
+        [
+         "It's raining a lot! Close the door!",
+         "잇츠 [레]이닝 어 [랏]! [클]로즈 더 [도]어!",
+         "비 엄청 와! 문 닫아!"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Ha! Do it again when you score next time.",
+       "p": "[하]! [두] 잇 어[겐] 웬 유 [스]코어 [넥]스트 [타]임.",
+       "m": "하! 다음에 골 넣으면 또 해."
+      }
+     ]
+    },
+    {
+     "title": "영어 시간 발표",
+     "sit": "영어 시간에 좋아하는 선수를 소개해요. 선생님이 질문하세요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "선생님",
+       "t": "Where did Bellingham play before Real Madrid?",
+       "p": "[웨]어 디드 [벨]링엄 [플]레이 비[포] [리]얼 머[드]리드?",
+       "m": "벨링엄은 레알 마드리드 전에 어디서 뛰었어요?"
+      },
+      {
+       "s": "me",
+       "t": "He played in Germany, for Dortmund.",
+       "p": "히 [플]레이드 인 [저]머니, 포 [도]트문트.",
+       "m": "독일 도르트문트에서 뛰었어요.",
+       "x": [
+        [
+         "He played the piano at the party.",
+         "히 [플]레이드 더 피[애]노 앳 더 [파]티.",
+         "파티에서 피아노를 쳤어요."
+        ],
+        [
+         "He's going to visit Korea next year.",
+         "히즈 [고]잉 투 [비]짓 코[리]아 [넥]스트 [이]어.",
+         "내년에 한국에 올 거예요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "선생님",
+       "t": "Interesting. Was he young then?",
+       "p": "[인]터레스팅. 워즈 히 [영] [덴]?",
+       "m": "흥미롭네요. 그때 어렸어요?"
+      },
+      {
+       "s": "me",
+       "t": "Yes, he was still a teenager.",
+       "p": "[예]스, 히 워즈 [스]틸 어 [틴]에이저.",
+       "m": "네, 아직 10대였어요.",
+       "x": [
+        [
+         "Yes, he was at the bus stop.",
+         "[예]스, 히 워즈 앳 더 [버]스 [스]탑.",
+         "네, 버스 정류장에 있었어요."
+        ],
+        [
+         "Yes, he was very hungry.",
+         "[예]스, 히 워즈 [베]리 [헝]그리.",
+         "네, 엄청 배고팠어요."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "벨링엄처럼",
+     "sit": "훈련 중 감독님이 롤모델을 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "Which player do you want to play like?",
+       "p": "[위]치 [플]레이어 두 유 [원]투 [플]레이 [라]익?",
+       "m": "어떤 선수처럼 뛰고 싶니?"
+      },
+      {
+       "s": "me",
+       "t": "Bellingham. I want to arrive in the box like him.",
+       "p": "[벨]링엄. 아이 [원]투 어[라]이브 인 더 [박]스 [라]익 힘.",
+       "m": "벨링엄이요. 그 선수처럼 박스 안으로 들어가고 싶어요.",
+       "x": [
+        [
+         "Bellingham. I want to eat pizza like him.",
+         "[벨]링엄. 아이 [원]투 [잇] [핏]자 [라]익 힘.",
+         "벨링엄이요. 그 선수처럼 피자 먹고 싶어요."
+        ],
+        [
+         "Bellingham. I saw him on the bus.",
+         "[벨]링엄. 아이 [쏘] 힘 온 더 [버]스.",
+         "벨링엄이요. 버스에서 봤어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "Good. Then work on your timing and your headers.",
+       "p": "[굿]. [덴] [워]콘 유어 [타]이밍 앤 유어 [헤]더즈.",
+       "m": "좋아. 그럼 타이밍이랑 헤딩을 연습해."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 6,
+   "theme": "선수 소개하기: 비르츠",
+   "scenes": [
+    {
+     "title": "비르츠 알아?",
+     "sit": "잭이 독일 선수 이야기를 꺼내요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Do you know Florian Wirtz?",
+       "p": "두 유 [노]우 [플]로리안 [비]르츠?",
+       "m": "플로리안 비르츠 알아?"
+      },
+      {
+       "s": "me",
+       "t": "Of course! He's my favorite German player.",
+       "p": "어브 [코]스! 히즈 마이 [페]이버릿 [저]먼 [플]레이어.",
+       "m": "당연하지! 제일 좋아하는 독일 선수야.",
+       "x": [
+        [
+         "Of course! I'm going to the dentist.",
+         "어브 [코]스! 아임 [고]잉 투 더 [덴]티스트.",
+         "당연하지! 나 치과 가."
+        ],
+        [
+         "Of course! It was my sister's bike.",
+         "어브 [코]스! 잇 워즈 마이 [씨]스터즈 [바]익.",
+         "당연하지! 그거 누나 자전거였어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Really? I only know his name.",
+       "p": "[리]얼리? 아이 [온]리 [노]우 히즈 [네]임.",
+       "m": "진짜? 난 이름만 알아."
+      }
+     ]
+    },
+    {
+     "title": "왜 비르츠가 좋아?",
+     "sit": "엠마가 비르츠의 어떤 점이 좋은지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Why do you like Wirtz so much?",
+       "p": "[와]이 두 유 [라]익 [비]르츠 [쏘] [머]치?",
+       "m": "비르츠가 왜 그렇게 좋아?"
+      },
+      {
+       "s": "me",
+       "t": "His passing is amazing. He sees everything.",
+       "p": "히즈 [패]싱 이즈 어[메]이징. 히 [씨]즈 [에]브리띵.",
+       "m": "패스가 대박이야. 다 보고 있어.",
+       "x": [
+        [
+         "His house is big. It has a garden.",
+         "히즈 [하]우스 이즈 [빅]. 잇 [해]저 [가]든.",
+         "그 사람 집이 커. 정원도 있어."
+        ],
+        [
+         "My bag is heavy. I have three books.",
+         "마이 [백] 이즈 [헤]비. 아이 [해]브 [쓰]리 [북]스.",
+         "내 가방 무거워. 책이 세 권 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "So he's like a playmaker?",
+       "p": "[쏘] 히즈 [라]이커 [플]레이메이커?",
+       "m": "그러니까 플레이메이커 같은 거야?"
+      },
+      {
+       "s": "me",
+       "t": "Exactly. He makes chances for his teammates.",
+       "p": "이그[잭]리. 히 [메]익스 [챈]시즈 포 히즈 [팀]메이츠.",
+       "m": "맞아. 팀 동료들한테 찬스를 만들어 줘.",
+       "x": [
+        [
+         "Exactly. He goes to bed at ten.",
+         "이그[잭]리. 히 [고]우즈 투 [베]드 앳 [텐].",
+         "맞아. 그 사람 10시에 자."
+        ],
+        [
+         "Exactly. He has a little brother.",
+         "이그[잭]리. 히 [해]저 [리]를 [브]라더.",
+         "맞아. 남동생이 한 명 있어."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "레버쿠젠 시절",
+     "sit": "잭이 축구 영상을 보다가 물어봐요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Wasn't he at Leverkusen before?",
+       "p": "[워]즌트 히 앳 [레]버쿠젠 비[포]?",
+       "m": "걔 전에 레버쿠젠에 있지 않았어?"
+      },
+      {
+       "s": "me",
+       "t": "Yes! Leverkusen won the league without losing a game.",
+       "p": "[예]스! [레]버쿠젠 [원] 더 [리]그 위다웃 [루]징 어 [게]임.",
+       "m": "응! 레버쿠젠이 한 번도 안 지고 리그 우승했어.",
+       "x": [
+        [
+         "Yes! Leverkusen is a kind of cake.",
+         "[예]스! [레]버쿠젠 이저 [카]인더브 [케]익.",
+         "응! 레버쿠젠은 케이크 종류야."
+        ],
+        [
+         "Yes! I lost my phone at the game.",
+         "[예]스! 아이 [로]스트 마이 [폰] 앳 더 [게]임.",
+         "응! 경기장에서 폰 잃어버렸어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Wow. And Wirtz was the key player?",
+       "p": "[와]우. 앤 [비]르츠 워즈 더 [키] [플]레이어?",
+       "m": "와. 그리고 비르츠가 핵심 선수였고?"
+      },
+      {
+       "s": "me",
+       "t": "Yes, he was the brain of the team.",
+       "p": "[예]스, 히 워즈 더 [브]레인 어브 더 [팀].",
+       "m": "응, 팀의 두뇌였어.",
+       "x": [
+        [
+         "Yes, he was late for school.",
+         "[예]스, 히 워즈 [레]잇 포 [스]쿨.",
+         "응, 학교에 지각했어."
+        ],
+        [
+         "Yes, he was at the hospital.",
+         "[예]스, 히 워즈 앳 더 [하]스피털.",
+         "응, 병원에 있었어."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "고개 들기 훈련",
+     "sit": "감독님이 공 받기 전에 주변을 보라고 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "Look around before you get the ball. Like Wirtz!",
+       "p": "[룩] 어[라]운드 비[포] 유 [겟] 더 [볼]. [라]익 [비]르츠!",
+       "m": "공 받기 전에 주변을 봐. 비르츠처럼!"
+      },
+      {
+       "s": "me",
+       "t": "So I can see my teammates first?",
+       "p": "[쏘] 아이 캔 [씨] 마이 [팀]메이츠 [퍼]스트?",
+       "m": "팀 동료들을 먼저 볼 수 있게요?",
+       "x": [
+        [
+         "So I can buy a new jersey?",
+         "[쏘] 아이 캔 [바]이 어 [뉴] [저]지?",
+         "새 유니폼 살 수 있게요?"
+        ],
+        [
+         "So I can sleep in class?",
+         "[쏘] 아이 캔 [슬]립 인 [클]래스?",
+         "수업 시간에 잘 수 있게요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "Exactly. Check your shoulder, then pass.",
+       "p": "이그[잭]리. [체]큐어 [숄]더, [덴] [패]스.",
+       "m": "바로 그거야. 어깨 너머 확인하고 패스해."
+      }
+     ]
+    },
+    {
+     "title": "벨링엄이냐 비르츠냐",
+     "sit": "엠마가 어려운 질문을 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Bellingham or Wirtz? Who's better?",
+       "p": "[벨]링엄 오어 [비]르츠? [후]즈 [베]러?",
+       "m": "벨링엄이야 비르츠야? 누가 더 잘해?"
+      },
+      {
+       "s": "me",
+       "t": "I can't choose. I like them both.",
+       "p": "아이 [캔]트 [추]즈. 아이 [라]익 뎀 [보]쓰.",
+       "m": "못 고르겠어. 둘 다 좋아.",
+       "x": [
+        [
+         "I can't swim. The water is cold.",
+         "아이 [캔]트 [스]윔. 더 [워]러 이즈 [콜]드.",
+         "나 수영 못 해. 물이 차가워."
+        ],
+        [
+         "I didn't go. It was too far.",
+         "아이 [디]든트 [고]우. 잇 워즈 [투] [파].",
+         "나 안 갔어. 너무 멀었어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Ha, that's a safe answer!",
+       "p": "[하], [댓]츠 어 [세]이프 [앤]서!",
+       "m": "하, 무난한 대답이네!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 7,
+   "theme": "레전드 이야기: 메시와 아자르",
+   "scenes": [
+    {
+     "title": "2022 월드컵 결승",
+     "sit": "잭이 월드컵 이야기를 꺼내요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Do you remember the 2022 World Cup final?",
+       "p": "두 유 리[멤]버 더 [투]싸우전 [트]웬티[투] [월]드 [컵] [파]이널?",
+       "m": "2022 월드컵 결승 기억나?"
+      },
+      {
+       "s": "me",
+       "t": "Of course! Messi finally won the World Cup.",
+       "p": "어브 [코]스! [메]시 [파]이널리 [원] 더 [월]드 [컵].",
+       "m": "당연하지! 메시가 드디어 월드컵 우승했잖아.",
+       "x": [
+        [
+         "Of course! I finally found my keys.",
+         "어브 [코]스! 아이 [파]이널리 [파]운드 마이 [키]즈.",
+         "당연하지! 드디어 열쇠 찾았어."
+        ],
+        [
+         "Of course! My mom is a nurse.",
+         "어브 [코]스! 마이 [맘] 이저 [너]스.",
+         "당연하지! 우리 엄마 간호사야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "That game was crazy. I watched it with my dad.",
+       "p": "[댓] [게]임 워즈 [크]레이지. 아이 [워]치딧 위드 마이 [대]드.",
+       "m": "그 경기 미쳤었지. 아빠랑 같이 봤어."
+      }
+     ]
+    },
+    {
+     "title": "바르사의 전설",
+     "sit": "엠마가 메시의 바르셀로나 시절을 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Messi played for Barcelona for a long time, right?",
+       "p": "[메]시 [플]레이드 포 바[셀]로나 포러 [롱] [타]임, [라]잇?",
+       "m": "메시는 바르셀로나에서 오래 뛰었지?"
+      },
+      {
+       "s": "me",
+       "t": "Yes, he grew up there. He's a Barça legend.",
+       "p": "[예]스, 히 [그]루 [업] [데]어. 히저 [바]르사 [레]전드.",
+       "m": "응, 거기서 자랐어. 바르사의 전설이야.",
+       "x": [
+        [
+         "Yes, he cooks dinner every day.",
+         "[예]스, 히 [쿡]스 [디]너 [에]브리 [데]이.",
+         "응, 매일 저녁을 요리해."
+        ],
+        [
+         "Yes, he was in the library.",
+         "[예]스, 히 워즈 인 더 [라]이브러리.",
+         "응, 도서관에 있었어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "I saw his old goals on YouTube. So good!",
+       "p": "아이 [쏘] 히즈 [올]드 [골]즈 온 [유]튜브. [쏘] [굿]!",
+       "m": "유튜브에서 옛날 골 봤어. 진짜 대단해!"
+      }
+     ]
+    },
+    {
+     "title": "아자르가 누구야?",
+     "sit": "잭이 아빠가 좋아하는 선수를 물어봐요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Who's Eden Hazard? My dad loves him.",
+       "p": "[후]즈 [이]든 [아]자르? 마이 [대]드 [러]브즈 힘.",
+       "m": "에덴 아자르가 누구야? 우리 아빠가 엄청 좋아해."
+      },
+      {
+       "s": "me",
+       "t": "He was an amazing dribbler at Chelsea.",
+       "p": "히 워즈 언 어[메]이징 [드]리블러 앳 [첼]시.",
+       "m": "첼시에서 드리블이 엄청났던 선수야.",
+       "x": [
+        [
+         "He was my math teacher last year.",
+         "히 워즈 마이 [매]쓰 [티]처 [래]스트 [이]어.",
+         "작년 우리 수학 선생님이었어."
+        ],
+        [
+         "He was at the beach with his family.",
+         "히 워즈 앳 더 [비]치 위드 히즈 [패]밀리.",
+         "가족이랑 바다에 있었어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Does he still play?",
+       "p": "[더]즈 히 [스]틸 [플]레이?",
+       "m": "아직 뛰어?"
+      },
+      {
+       "s": "me",
+       "t": "No, he retired in 2023.",
+       "p": "[노]우, 히 리[타]이어드 인 [투]싸우전 [트]웬티[쓰]리.",
+       "m": "아니, 2023년에 은퇴했어.",
+       "x": [
+        [
+         "No, he lives in a small house.",
+         "[노]우, 히 [리]브즈 이너 [스]몰 [하]우스.",
+         "아니, 작은 집에 살아."
+        ],
+        [
+         "No, he doesn't like pizza.",
+         "[노]우, 히 [더]즌트 [라]익 [핏]자.",
+         "아니, 피자 안 좋아해."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "아자르식 드리블",
+     "sit": "감독님이 오늘 드리블이 달라졌다고 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "Your dribbling looks different today.",
+       "p": "유어 [드]리블링 [룩]스 [디]프런트 투[데]이.",
+       "m": "오늘 드리블이 달라 보이는데."
+      },
+      {
+       "s": "me",
+       "t": "I watched Hazard's videos last night.",
+       "p": "아이 [워]치트 [아]자르즈 [비]디오즈 [래]스트 [나]잇.",
+       "m": "어젯밤에 아자르 영상 봤어요.",
+       "x": [
+        [
+         "I'm going to the dentist tomorrow.",
+         "아임 [고]잉 투 더 [덴]티스트 투[마]로우.",
+         "내일 치과 가요."
+        ],
+        [
+         "I had rice and soup for dinner.",
+         "아이 [해]드 [라]이스 앤 [숩] 포 [디]너.",
+         "저녁으로 밥이랑 국 먹었어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "Good. Keep the ball close, like he did.",
+       "p": "[굿]. [킵] 더 [볼] [클]로스, [라]익 히 [디]드.",
+       "m": "좋아. 그 선수처럼 공을 몸에 붙여."
+      }
+     ]
+    },
+    {
+     "title": "메시냐 아자르냐",
+     "sit": "엠마가 두 레전드 중 누가 더 좋은지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Messi or Hazard? Who's your favorite?",
+       "p": "[메]시 오어 [아]자르? [후]즈 유어 [페]이버릿?",
+       "m": "메시야 아자르야? 누가 제일 좋아?"
+      },
+      {
+       "s": "me",
+       "t": "Messi, but I loved Hazard's dribbling too.",
+       "p": "[메]시, 벗 아이 [러]브드 [아]자르즈 [드]리블링 [투].",
+       "m": "메시. 근데 아자르 드리블도 엄청 좋아했어.",
+       "x": [
+        [
+         "Messi, but I don't have his phone number.",
+         "[메]시, 벗 아이 [돈]트 [해]브 히즈 [폰] [넘]버.",
+         "메시. 근데 그 사람 전화번호는 없어."
+        ],
+        [
+         "Hazard, because it's very cold today.",
+         "[아]자르, 비[코]즈 잇츠 [베]리 [콜]드 투[데]이.",
+         "아자르. 오늘 엄청 추워서."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Same here. They were both so fun to watch.",
+       "p": "[쎄]임 [히]어. 데이 워 [보]쓰 [쏘] [펀] 투 [워]치.",
+       "m": "나도. 둘 다 보는 재미가 엄청났지."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 8,
+   "theme": "포지션 설명하기",
+   "scenes": [
+    {
+     "title": "너 포지션 뭐야?",
+     "sit": "새로 들어온 잭이 포지션을 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "What position do you play?",
+       "p": "[왓] 퍼[지]션 두 유 [플]레이?",
+       "m": "너 포지션 뭐야?"
+      },
+      {
+       "s": "me",
+       "t": "I'm a midfielder. I usually play in the center.",
+       "p": "아이머 [미]드필더. 아이 [유]주얼리 [플]레이 인 더 [쎈]터.",
+       "m": "미드필더야. 보통 가운데에서 뛰어.",
+       "x": [
+        [
+         "I'm a student. I usually take the bus.",
+         "아이머 [스]튜던트. 아이 [유]주얼리 [테]익 더 [버]스.",
+         "학생이야. 보통 버스 타."
+        ],
+        [
+         "I'm hungry. I usually eat at six.",
+         "아임 [헝]그리. 아이 [유]주얼리 [잇] 앳 [씩]스.",
+         "배고파. 보통 6시에 먹어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Cool. I'm a winger. I like to run fast.",
+       "p": "[쿨]. 아이머 [윙]어. 아이 [라]익 투 [런] [패]스트.",
+       "m": "멋지다. 난 윙어야. 빨리 달리는 거 좋아해."
+      }
+     ]
+    },
+    {
+     "title": "수비수는 뭐 해?",
+     "sit": "축구를 잘 모르는 엠마가 물어봐요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "What does a defender do?",
+       "p": "[왓] 더즈 어 디[펜]더 [두]?",
+       "m": "수비수는 뭐 해?"
+      },
+      {
+       "s": "me",
+       "t": "A defender stops the other team from scoring.",
+       "p": "어 디[펜]더 [스]탑스 디 [아]더 [팀] 프럼 [스]코어링.",
+       "m": "수비수는 상대 팀이 골 못 넣게 막아.",
+       "x": [
+        [
+         "A defender buys snacks at the store.",
+         "어 디[펜]더 [바]이즈 [스]낵스 앳 더 [스]토어.",
+         "수비수는 가게에서 간식을 사."
+        ],
+        [
+         "A defender is my best friend's dog.",
+         "어 디[펜]더 이즈 마이 [베]스트 [프]렌즈 [도]그.",
+         "수비수는 우리 절친네 강아지야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "And the goalkeeper uses hands, right?",
+       "p": "앤 더 [골]키퍼 [유]지즈 [핸]즈, [라]잇?",
+       "m": "그리고 골키퍼는 손 쓰는 거지?"
+      },
+      {
+       "s": "me",
+       "t": "Right, but only in the penalty box.",
+       "p": "[라]잇, 벗 [온]리 인 더 [페]널티 [박]스.",
+       "m": "맞아, 근데 페널티 박스 안에서만.",
+       "x": [
+        [
+         "Right, but only on Tuesdays.",
+         "[라]잇, 벗 [온]리 온 [튜]즈데이즈.",
+         "맞아, 근데 화요일에만."
+        ],
+        [
+         "Right, but only with my sister.",
+         "[라]잇, 벗 [온]리 위드 마이 [씨]스터.",
+         "맞아, 근데 누나랑만."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "왼쪽 윙으로",
+     "sit": "경기 전에 감독님이 포지션을 알려 주세요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "Today you're playing on the left wing.",
+       "p": "투[데]이 유어 [플]레잉 온 더 [레]프트 [윙].",
+       "m": "오늘 너는 왼쪽 윙이야."
+      },
+      {
+       "s": "me",
+       "t": "Okay. Should I stay wide?",
+       "p": "오[케]이. [슈]다이 [스]테이 [와]이드?",
+       "m": "알겠습니다. 측면에 넓게 서 있을까요?",
+       "x": [
+        [
+         "Okay. Should I buy some milk?",
+         "오[케]이. [슈]다이 [바]이 썸 [밀]크?",
+         "알겠습니다. 우유 좀 살까요?"
+        ],
+        [
+         "Okay. Should I wash the dishes?",
+         "오[케]이. [슈]다이 [워]쉬 더 [디]쉬즈?",
+         "알겠습니다. 설거지할까요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "Yes. Stay wide and cross the ball.",
+       "p": "[예]스. [스]테이 [와]이드 앤 [크]로스 더 [볼].",
+       "m": "그래. 넓게 서 있다가 크로스 올려."
+      }
+     ]
+    },
+    {
+     "title": "오늘은 골키퍼?",
+     "sit": "골키퍼가 아파서 잭이 부탁해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Our goalkeeper is sick. Can you play in goal?",
+       "p": "아워 [골]키퍼 이즈 [씩]. 캔 유 [플]레이 인 [골]?",
+       "m": "우리 골키퍼가 아파. 네가 골키퍼 할 수 있어?"
+      },
+      {
+       "s": "me",
+       "t": "I can try, but I'm not very tall.",
+       "p": "아이 캔 [트]라이, 벗 아임 [낫] [베]리 [톨].",
+       "m": "해 볼 수는 있는데, 키가 별로 안 커.",
+       "x": [
+        [
+         "I can swim, but the pool is closed.",
+         "아이 캔 [스]윔, 벗 더 [풀] 이즈 [클]로즈드.",
+         "수영은 할 줄 아는데, 수영장 문 닫았어."
+        ],
+        [
+         "I can cook, but I don't have eggs.",
+         "아이 캔 [쿡], 벗 아이 [돈]트 [해]브 [에]그즈.",
+         "요리는 할 줄 아는데, 달걀이 없어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "That's okay. Just stay brave!",
+       "p": "[댓]츠 오[케]이. [저]스트 [스]테이 [브]레이브!",
+       "m": "괜찮아. 그냥 겁먹지만 마!"
+      }
+     ]
+    },
+    {
+     "title": "공격수 해 볼래?",
+     "sit": "감독님이 새 포지션을 제안해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "Do you want to try playing striker?",
+       "p": "두 유 [원]투 [트]라이 [플]레잉 [스]트라이커?",
+       "m": "공격수 한번 해 볼래?"
+      },
+      {
+       "s": "me",
+       "t": "Yes! I want to score more goals.",
+       "p": "[예]스! 아이 [원]투 [스]코어 [모]어 [골]즈.",
+       "m": "네! 골 더 많이 넣고 싶어요.",
+       "x": [
+        [
+         "Yes! I want to read more books.",
+         "[예]스! 아이 [원]투 [리]드 [모]어 [북]스.",
+         "네! 책 더 많이 읽고 싶어요."
+        ],
+        [
+         "Yes! I went to the mall yesterday.",
+         "[예]스! 아이 [웬]트 투 더 [몰] [예]스터데이.",
+         "네! 어제 쇼핑몰 갔어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "감독",
+       "t": "Then stay near the box and be ready.",
+       "p": "[덴] [스]테이 [니]어 더 [박]스 앤 비 [레]디.",
+       "m": "그럼 박스 근처에 있다가 준비하고 있어."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 9,
+   "theme": "배틀그라운드 작전 짜기(어디 내릴까)",
+   "scenes": [
+    {
+     "title": "어디 내릴까?",
+     "sit": "배그 비행기가 떴어요. 잭이 어디 내릴지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Where should we land?",
+       "p": "[웨]어 슈드 위 [랜]드?",
+       "m": "어디 내릴까?"
+      },
+      {
+       "s": "me",
+       "t": "Let's land at Pochinki.",
+       "p": "렛츠 [랜]드 앳 포[친]키.",
+       "m": "포친키에 내리자.",
+       "x": [
+        [
+         "Let's eat at the food court.",
+         "렛츠 [잇] 앳 더 [푸]드 [코]트.",
+         "푸드코트에서 먹자."
+        ],
+        [
+         "Let's meet at the library.",
+         "렛츠 [밋] 앳 더 [라]이브러리.",
+         "도서관에서 만나자."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Too many players go there. How about the school?",
+       "p": "[투] [메]니 [플]레이어즈 [고]우 [데]어. [하]우 어바웃 더 [스]쿨?",
+       "m": "거긴 사람 너무 많이 가. 학교는 어때?"
+      },
+      {
+       "s": "me",
+       "t": "Okay, the school is fine.",
+       "p": "오[케]이, 더 [스]쿨 이즈 [파]인.",
+       "m": "좋아, 학교 괜찮아.",
+       "x": [
+        [
+         "Okay, my school bag is blue.",
+         "오[케]이, 마이 [스]쿨 [백] 이즈 [블]루.",
+         "좋아, 내 책가방은 파란색이야."
+        ],
+        [
+         "Okay, the school was closed yesterday.",
+         "오[케]이, 더 [스]쿨 워즈 [클]로즈드 [예]스터데이.",
+         "좋아, 학교 어제 쉬었어."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "지금 뛰어!",
+     "sit": "엠마가 비행기에서 언제 뛰어내릴지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "The plane is going north. When do we jump?",
+       "p": "더 [플]레인 이즈 [고]잉 [노]쓰. [웬] 두 위 [점]프?",
+       "m": "비행기가 북쪽으로 가. 언제 뛰어?"
+      },
+      {
+       "s": "me",
+       "t": "Let's jump now! The military base is close.",
+       "p": "렛츠 [점]프 [나]우! 더 [밀]리테리 [베]이스 이즈 [클]로스.",
+       "m": "지금 뛰자! 군사기지가 가까워.",
+       "x": [
+        [
+         "Let's eat now! The pizza is hot.",
+         "렛츠 [잇] [나]우! 더 [핏]자 이즈 [핫].",
+         "지금 먹자! 피자 뜨거워."
+        ],
+        [
+         "Let's go home! The movie is over.",
+         "렛츠 [고]우 [홈]! 더 [무]비 이즈 [오]버.",
+         "집에 가자! 영화 끝났어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Okay, follow me. Open your parachute early.",
+       "p": "오[케]이, [팔]로우 미. [오]픈 유어 [패]러슈트 [얼]리.",
+       "m": "좋아, 나 따라와. 낙하산 일찍 펴."
+      }
+     ]
+    },
+    {
+     "title": "조용한 곳부터",
+     "sit": "잭이 처음에는 안전하게 시작하고 싶어 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "I want a quiet place first. We need loot.",
+       "p": "아이 [원]트 어 [콰]이엇 [플]레이스 [퍼]스트. 위 [니]드 [룻].",
+       "m": "처음엔 조용한 데가 좋아. 템이 필요해."
+      },
+      {
+       "s": "me",
+       "t": "Then let's go to that small village.",
+       "p": "[덴] 렛츠 [고]우 투 [댓] [스]몰 [빌]리지.",
+       "m": "그럼 저 작은 마을로 가자.",
+       "x": [
+        [
+         "Then let's buy a gift for Mom.",
+         "[덴] 렛츠 [바]이 어 [기]프트 포 [맘].",
+         "그럼 엄마 선물 사자."
+        ],
+        [
+         "Then let's take a photo together.",
+         "[덴] 렛츠 [테]이커 [포]토 투[게]더.",
+         "그럼 같이 사진 찍자."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Good idea. Let's get gear safely.",
+       "p": "[굿] 아이[디]어. 렛츠 [겟] [기]어 [세]이플리.",
+       "m": "좋은 생각. 안전하게 장비 챙기자."
+      }
+     ]
+    },
+    {
+     "title": "차 찾기",
+     "sit": "자기장이 멀리 잡혔어요. 엠마가 이동 방법을 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "The circle is far away. Should we find a car?",
+       "p": "더 [써]클 이즈 [파]러웨이. [슈]드 위 [파]인더 [카]?",
+       "m": "자기장이 멀어. 차 찾을까?"
+      },
+      {
+       "s": "me",
+       "t": "Yes, I saw a car near the bridge.",
+       "p": "[예]스, 아이 [쏘] 어 [카] [니]어 더 [브]리지.",
+       "m": "응, 다리 근처에서 차 봤어.",
+       "x": [
+        [
+         "Yes, I have a cat at home.",
+         "[예]스, 아이 [해]버 [캣] 앳 [홈].",
+         "응, 집에 고양이 있어."
+        ],
+        [
+         "Yes, I like my new shoes.",
+         "[예]스, 아이 [라]익 마이 [뉴] [슈]즈.",
+         "응, 새 신발 마음에 들어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Nice! You drive, I'll watch the map.",
+       "p": "[나]이스! 유 [드]라이브, 아일 [워]치 더 [맵].",
+       "m": "좋아! 네가 운전해, 난 지도 볼게."
+      }
+     ]
+    },
+    {
+     "title": "다음 판 작전",
+     "sit": "한 판이 끝나고 잭이 지난 판을 돌아봐요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "We landed in a bad spot last time.",
+       "p": "위 [랜]디드 이너 [배]드 [스]팟 [래]스트 [타]임.",
+       "m": "지난번에 안 좋은 데 내렸어."
+      },
+      {
+       "s": "me",
+       "t": "Yeah. Let's try a different place this time.",
+       "p": "[예]아. 렛츠 [트]라이 어 [디]프런트 [플]레이스 디스 [타]임.",
+       "m": "그러게. 이번엔 다른 데 가 보자.",
+       "x": [
+        [
+         "Yeah. I'm going to the doctor this time.",
+         "[예]아. 아임 [고]잉 투 더 [닥]터 디스 [타]임.",
+         "그러게. 이번엔 병원 갈 거야."
+        ],
+        [
+         "Yeah. My brother is taller this time.",
+         "[예]아. 마이 [브]라더 이즈 [톨]러 디스 [타]임.",
+         "그러게. 이번엔 형이 더 커."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Okay, you pick the spot. I'll follow you.",
+       "p": "오[케]이, 유 [픽] 더 [스]팟. 아일 [팔]로우 유.",
+       "m": "좋아, 네가 골라. 내가 따라갈게."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 10,
+   "theme": "배틀그라운드 아이템 나누기",
+   "scenes": [
+    {
+     "title": "구급상자 나눠 주기",
+     "sit": "배그 중 잭이 구급상자가 필요하대요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "I need a first aid kit. Do you have one?",
+       "p": "아이 [니]더 [퍼]스트 [에]이드 [킷]. 두 유 [해]브 [원]?",
+       "m": "구급상자 필요해. 너 있어?"
+      },
+      {
+       "s": "me",
+       "t": "Yes, I have two. Here, take one.",
+       "p": "[예]스, 아이 [해]브 [투]. [히]어, [테]익 [원].",
+       "m": "응, 두 개 있어. 여기, 하나 가져.",
+       "x": [
+        [
+         "Yes, I have two. They're my cousins.",
+         "[예]스, 아이 [해]브 [투]. 데어 마이 [커]즌즈.",
+         "응, 둘 있어. 내 사촌들이야."
+        ],
+        [
+         "Yes, I went there. It was fun.",
+         "[예]스, 아이 [웬]트 [데]어. 잇 워즈 [펀].",
+         "응, 거기 갔었어. 재밌었어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Thanks, I owe you one!",
+       "p": "[땡]스, 아이 [오]우 유 [원]!",
+       "m": "고마워, 하나 빚졌다!"
+      }
+     ]
+    },
+    {
+     "title": "총알 나누기",
+     "sit": "엠마가 무슨 탄이 필요한지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "What kind of ammo do you need?",
+       "p": "[왓] [카]인더브 [애]모 두 유 [니]드?",
+       "m": "무슨 탄 필요해?"
+      },
+      {
+       "s": "me",
+       "t": "I need ammo for my rifle. I only have twenty.",
+       "p": "아이 [니]드 [애]모 포 마이 [라]이플. 아이 [온]리 [해]브 [트]웬티.",
+       "m": "소총 탄이 필요해. 20발밖에 없어.",
+       "x": [
+        [
+         "I need a new pencil case. Mine is broken.",
+         "아이 [니]더 [뉴] [펜]슬 [케]이스. [마]인 이즈 [브]로큰.",
+         "새 필통이 필요해. 내 건 망가졌어."
+        ],
+        [
+         "I need to call my dad. He's waiting.",
+         "아이 [니]투 [콜] 마이 [대]드. 히즈 [웨]이팅.",
+         "아빠한테 전화해야 해. 기다리셔."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "I have extra. I'll drop some for you.",
+       "p": "아이 [해]브 [엑]스트라. 아일 [드]랍 썸 포 유.",
+       "m": "나 남는 거 있어. 좀 떨궈 줄게."
+      }
+     ]
+    },
+    {
+     "title": "3레벨 헬멧",
+     "sit": "잭이 좋은 헬멧을 찾았어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "I found a level three helmet!",
+       "p": "아이 [파]운더 [레]블 [쓰]리 [헬]밋!",
+       "m": "3레벨 헬멧 찾았어!"
+      },
+      {
+       "s": "me",
+       "t": "Nice! You should wear it.",
+       "p": "[나]이스! 유 [슈]드 [웨]어릿.",
+       "m": "좋다! 네가 써.",
+       "x": [
+        [
+         "Nice! You should go to bed.",
+         "[나]이스! 유 [슈]드 [고]우 투 [베]드.",
+         "좋다! 너 자러 가야겠다."
+        ],
+        [
+         "Nice! You should call your mom.",
+         "[나]이스! 유 [슈]드 [콜] 유어 [맘].",
+         "좋다! 엄마한테 전화해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "No, you take it. You're in front.",
+       "p": "[노]우, 유 [테]이킷. 유어 인 [프]런트.",
+       "m": "아냐, 네가 가져. 네가 앞에 있잖아."
+      },
+      {
+       "s": "me",
+       "t": "Really? Thanks a lot, Jack!",
+       "p": "[리]얼리? [땡]써 [랏], [잭]!",
+       "m": "진짜? 정말 고마워, 잭!",
+       "x": [
+        [
+         "Really? It's on the second floor!",
+         "[리]얼리? 잇츠 온 더 [쎄]컨드 [플]로어!",
+         "진짜? 그거 2층에 있어!"
+        ],
+        [
+         "Really? I'm fourteen, Jack!",
+         "[리]얼리? 아임 포[틴], [잭]!",
+         "진짜? 나 열네 살이야, 잭!"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "스코프 필요해?",
+     "sit": "엠마가 스코프를 두 개 주웠어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "I have two scopes. Do you need one?",
+       "p": "아이 [해]브 [투] [스]코프스. 두 유 [니]드 [원]?",
+       "m": "나 스코프 두 개 있어. 하나 필요해?"
+      },
+      {
+       "s": "me",
+       "t": "Yes, the 4x scope, please.",
+       "p": "[예]스, 더 [포]엑스 [스]코프, [플]리즈.",
+       "m": "응, 4배율 스코프 줘.",
+       "x": [
+        [
+         "Yes, the chicken soup, please.",
+         "[예]스, 더 [치]킨 [숩], [플]리즈.",
+         "응, 치킨 수프 주세요."
+        ],
+        [
+         "Yes, the window seat, please.",
+         "[예]스, 더 [윈]도우 [씻], [플]리즈.",
+         "응, 창가 자리 주세요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Here you go. I'll keep the red dot.",
+       "p": "[히]어 유 [고]우. 아일 [킵] 더 [레]드 [닷].",
+       "m": "여기. 난 레드닷 쓸게."
+      }
+     ]
+    },
+    {
+     "title": "에너지 드링크",
+     "sit": "잭의 체력이 얼마 안 남았어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "I'm low on health. What should I do?",
+       "p": "아임 [로]우 온 [헬]쓰. [왓] 슈다이 [두]?",
+       "m": "나 체력 얼마 없어. 어떡하지?"
+      },
+      {
+       "s": "me",
+       "t": "Drink an energy drink. I'll watch your back.",
+       "p": "[드]링컨 [에]너지 [드]링크. 아일 [워]치 유어 [백].",
+       "m": "에너지 드링크 마셔. 내가 뒤 봐줄게.",
+       "x": [
+        [
+         "Drink some milk. It's good for your bones.",
+         "[드]링크 썸 [밀]크. 잇츠 [굿] 포 유어 [본]즈.",
+         "우유 마셔. 뼈에 좋아."
+        ],
+        [
+         "Take your umbrella. It's raining outside.",
+         "[테]이큐어 엄[브]렐라. 잇츠 [레]이닝 아웃[사]이드.",
+         "우산 챙겨. 밖에 비 와."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Good idea. Thanks for covering me!",
+       "p": "[굿] 아이[디]어. [땡]스 포 [커]버링 미!",
+       "m": "좋은 생각. 엄호해 줘서 고마워!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 11,
+   "theme": "대중교통 타기",
+   "scenes": [
+    {
+     "title": "경기장 가는 버스",
+     "sit": "버스를 타면서 기사님께 확인해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "버스 기사",
+       "t": "Where are you going?",
+       "p": "[웨]어 아 유 [고]잉?",
+       "m": "어디 가니?"
+      },
+      {
+       "s": "me",
+       "t": "To the city stadium. Is this the right bus?",
+       "p": "투 더 [씨]티 [스]테이디엄. 이즈 디스 더 [라]잇 [버]스?",
+       "m": "시립 경기장이요. 이 버스 맞아요?",
+       "x": [
+        [
+         "To the city stadium. I played there last week.",
+         "투 더 [씨]티 [스]테이디엄. 아이 [플]레이드 [데]어 [래]스트 [위]크.",
+         "시립 경기장이요. 지난주에 거기서 뛰었어요."
+        ],
+        [
+         "To my room. I'm very tired.",
+         "투 마이 [룸]. 아임 [베]리 [타]이어드.",
+         "제 방으로요. 너무 피곤해요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "버스 기사",
+       "t": "Yes, it is. Tap your card here.",
+       "p": "[예]스, 잇 [이]즈. [탭] 유어 [카]드 [히]어.",
+       "m": "응, 맞아. 카드 여기 찍으렴."
+      },
+      {
+       "s": "me",
+       "t": "Okay. Thank you very much.",
+       "p": "오[케]이. [땡]큐 [베]리 [머]치.",
+       "m": "네. 정말 감사합니다.",
+       "x": [
+        [
+         "Okay. I'm in the second grade.",
+         "오[케]이. 아임 인 더 [쎄]컨드 [그]레이드.",
+         "네. 저 2학년이에요."
+        ],
+        [
+         "Okay. My favorite color is red.",
+         "오[케]이. 마이 [페]이버릿 [컬]러 이즈 [레]드.",
+         "네. 제가 좋아하는 색은 빨강이에요."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "지하철 갈아타기",
+     "sit": "엠마와 지하철을 타고 시내에 가요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "We have to change trains at the next station.",
+       "p": "위 [해]브 투 [체]인지 [트]레인즈 앳 더 [넥]스트 [스]테이션.",
+       "m": "다음 역에서 갈아타야 해."
+      },
+      {
+       "s": "me",
+       "t": "Okay. Which line do we take?",
+       "p": "오[케]이. [위]치 [라]인 두 위 [테]익?",
+       "m": "알았어. 몇 호선 타?",
+       "x": [
+        [
+         "Okay. Which shoes do you like?",
+         "오[케]이. [위]치 [슈]즈 두 유 [라]익?",
+         "알았어. 어떤 신발이 좋아?"
+        ],
+        [
+         "Okay. What did you eat today?",
+         "오[케]이. [왓] 디쥬 [잇] 투[데]이?",
+         "알았어. 오늘 뭐 먹었어?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "The green line. Just follow me.",
+       "p": "더 [그]린 [라]인. [저]스트 [팔]로우 미.",
+       "m": "초록색 노선. 나만 따라와."
+      }
+     ]
+    },
+    {
+     "title": "여기서 내려?",
+     "sit": "잭과 버스를 타고 가다가 정류장을 확인해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Is this our stop?",
+       "p": "이즈 디스 아워 [스]탑?",
+       "m": "여기서 내려?"
+      },
+      {
+       "s": "me",
+       "t": "No, it's the next one.",
+       "p": "[노]우, 잇츠 더 [넥]스트 [원].",
+       "m": "아니, 다음 정류장이야.",
+       "x": [
+        [
+         "No, it's my brother's.",
+         "[노]우, 잇츠 마이 [브]라더즈.",
+         "아니, 그거 우리 형 거야."
+        ],
+        [
+         "No, it was on Monday.",
+         "[노]우, 잇 워즈 온 [먼]데이.",
+         "아니, 그건 월요일이었어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Okay. I'll press the button.",
+       "p": "오[케]이. 아일 [프]레스 더 [버]튼.",
+       "m": "알았어. 내가 벨 누를게."
+      }
+     ]
+    },
+    {
+     "title": "교통카드 충전",
+     "sit": "역 안내소에서 교통카드를 충전해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "역무원",
+       "t": "Hello. Can I help you?",
+       "p": "헬[로]우. 캔 아이 [헬]퓨?",
+       "m": "안녕하세요. 도와드릴까요?"
+      },
+      {
+       "s": "me",
+       "t": "Yes. I'd like to top up my card.",
+       "p": "[예]스. 아이드 [라]익 투 [탑] [업] 마이 [카]드.",
+       "m": "네. 카드 충전하고 싶어요.",
+       "x": [
+        [
+         "Yes. I'd like a cheeseburger.",
+         "[예]스. 아이드 [라]이커 [치]즈버거.",
+         "네. 치즈버거 주세요."
+        ],
+        [
+         "Yes. I lost my soccer ball yesterday.",
+         "[예]스. 아이 [로]스트 마이 [사]커 [볼] [예]스터데이.",
+         "네. 어제 축구공 잃어버렸어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "역무원",
+       "t": "Sure. How much would you like to add?",
+       "p": "[슈]어. [하]우 [머]치 우쥬 [라]익 투 [애]드?",
+       "m": "네. 얼마 충전해 드릴까요?"
+      },
+      {
+       "s": "me",
+       "t": "Ten thousand won, please.",
+       "p": "[텐] [싸]우즌 [원], [플]리즈.",
+       "m": "만 원이요.",
+       "x": [
+        [
+         "Ten minutes ago, please.",
+         "[텐] [미]닛츠 어[고]우, [플]리즈.",
+         "10분 전에요."
+        ],
+        [
+         "On the tenth floor, please.",
+         "온 더 [텐]쓰 [플]로어, [플]리즈.",
+         "10층이요."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "버스 놓쳤다",
+     "sit": "정류장에 뛰어왔는데 버스가 막 떠났어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Oh no, the bus just left!",
+       "p": "[오] [노]우, 더 [버]스 [저]스트 [레]프트!",
+       "m": "아 이런, 버스 방금 떠났어!"
+      },
+      {
+       "s": "me",
+       "t": "Don't worry. The next one comes in five minutes.",
+       "p": "[돈]트 [워]리. 더 [넥]스트 [원] [컴]즈 인 [파]이브 [미]닛츠.",
+       "m": "걱정 마. 다음 거 5분 뒤에 와.",
+       "x": [
+        [
+         "Don't worry. My dog is five years old.",
+         "[돈]트 [워]리. 마이 [도]그 이즈 [파]이브 [이]어즈 [올]드.",
+         "걱정 마. 우리 개는 다섯 살이야."
+        ],
+        [
+         "Don't worry. I finished my homework.",
+         "[돈]트 [워]리. 아이 [피]니쉬트 마이 [홈]워크.",
+         "걱정 마. 나 숙제 끝냈어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Phew. Then we won't be late for practice.",
+       "p": "[퓨]. [덴] 위 [원]트 비 [레]잇 포 [프]랙티스.",
+       "m": "휴. 그럼 훈련에 안 늦겠다."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 12,
+   "theme": "병원과 약국",
+   "scenes": [
+    {
+     "title": "병원 접수",
+     "sit": "병원 접수처에서 어디가 아픈지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "접수원",
+       "t": "Hello. What's the problem today?",
+       "p": "헬[로]우. [왓]츠 더 [프]라블럼 투[데]이?",
+       "m": "안녕하세요. 오늘 어디가 불편하세요?"
+      },
+      {
+       "s": "me",
+       "t": "I have a fever and a sore throat.",
+       "p": "아이 [해]버 [피]버 앤 어 [쏘]어 [쓰]롯.",
+       "m": "열이 나고 목이 아파요.",
+       "x": [
+        [
+         "I have a test and a soccer game.",
+         "아이 [해]버 [테]스트 앤 어 [사]커 [게]임.",
+         "시험이랑 축구 경기가 있어요."
+        ],
+        [
+         "I have a cat and a small dog.",
+         "아이 [해]버 [캣] 앤 어 [스]몰 [도]그.",
+         "고양이랑 작은 개가 있어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "접수원",
+       "t": "Okay. Please have a seat and wait.",
+       "p": "오[케]이. [플]리즈 [해]버 [씻] 앤 [웨]잇.",
+       "m": "네. 앉아서 기다려 주세요."
+      }
+     ]
+    },
+    {
+     "title": "진료실",
+     "sit": "의사 선생님이 언제부터 아팠는지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "의사",
+       "t": "When did it start?",
+       "p": "[웬] 디딧 [스]타트?",
+       "m": "언제부터 그랬어요?"
+      },
+      {
+       "s": "me",
+       "t": "Yesterday evening, after practice.",
+       "p": "[예]스터데이 [이]브닝, [애]프터 [프]랙티스.",
+       "m": "어제 저녁에, 훈련 끝나고요.",
+       "x": [
+        [
+         "Next Saturday, at the stadium.",
+         "[넥]스트 [쌔]러데이, 앳 더 [스]테이디엄.",
+         "다음 주 토요일에, 경기장에서요."
+        ],
+        [
+         "Every Friday, with my friends.",
+         "[에]브리 [프]라이데이, 위드 마이 [프]렌즈.",
+         "매주 금요일에, 친구들이랑요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "의사",
+       "t": "Let me check your throat. Open your mouth and say \"ah.\"",
+       "p": "[렛] 미 [체]큐어 [쓰]롯. [오]픈 유어 [마]우쓰 앤 [쎄]이 [아].",
+       "m": "목 좀 볼게요. 입 벌리고 \"아\" 해 보세요."
+      }
+     ]
+    },
+    {
+     "title": "발목 부상",
+     "sit": "경기 중 발목을 삐어서 병원에 왔어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "의사",
+       "t": "How did you hurt your ankle?",
+       "p": "[하]우 디쥬 [허]트 유어 [앵]클?",
+       "m": "발목은 어쩌다 다쳤어요?"
+      },
+      {
+       "s": "me",
+       "t": "I twisted it during a soccer game.",
+       "p": "아이 [트]위스티딧 [듀]링 어 [사]커 [게]임.",
+       "m": "축구 경기 중에 삐었어요.",
+       "x": [
+        [
+         "I bought it at a sports store.",
+         "아이 [밧]잇 앳 어 [스]포츠 [스]토어.",
+         "스포츠 매장에서 샀어요."
+        ],
+        [
+         "I watched it on my phone.",
+         "아이 [워]치딧 온 마이 [폰].",
+         "폰으로 봤어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "의사",
+       "t": "Put ice on it and rest for a week.",
+       "p": "[풋] [아]이스 온 잇 앤 [레]스트 포러 [위]크.",
+       "m": "얼음찜질하고 일주일 쉬어요."
+      },
+      {
+       "s": "me",
+       "t": "Can I play again next week?",
+       "p": "캔 아이 [플]레이 어[겐] [넥]스트 [위]크?",
+       "m": "다음 주에 다시 뛰어도 돼요?",
+       "x": [
+        [
+         "Can I have a glass of water?",
+         "캔 아이 [해]버 [글]래스 어브 [워]러?",
+         "물 한 잔 주실 수 있어요?"
+        ],
+        [
+         "Can I sit next to the window?",
+         "캔 아이 [씻] [넥]스트 투 더 [윈]도우?",
+         "창가에 앉아도 돼요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "약국에서",
+     "sit": "약사님이 약 먹는 법을 알려 주세요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "약사",
+       "t": "Here's your medicine. Take it three times a day.",
+       "p": "[히]어즈 유어 [메]디슨. [테]이킷 [쓰]리 [타]임즈 어 [데]이.",
+       "m": "약 여기 있어요. 하루 세 번 드세요."
+      },
+      {
+       "s": "me",
+       "t": "Before or after meals?",
+       "p": "비[포] 오어 [애]프터 [밀]즈?",
+       "m": "식전이요, 식후요?",
+       "x": [
+        [
+         "Red or blue jersey?",
+         "[레]드 오어 [블]루 [저]지?",
+         "빨간 유니폼이요, 파란 유니폼이요?"
+        ],
+        [
+         "Bus or subway today?",
+         "[버]스 오어 [썹]웨이 투[데]이?",
+         "오늘은 버스요, 지하철이요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "약사",
+       "t": "After meals, please. And drink lots of water.",
+       "p": "[애]프터 [밀]즈, [플]리즈. 앤 [드]링크 [랏]츠 어브 [워]러.",
+       "m": "식후에 드세요. 물도 많이 마시고요."
+      }
+     ]
+    },
+    {
+     "title": "괜찮아?",
+     "sit": "하루 결석하고 학교에 왔더니 엠마가 걱정해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "You weren't at school yesterday. Are you okay?",
+       "p": "유 [원]트 앳 [스]쿨 [예]스터데이. 아 유 오[케]이?",
+       "m": "어제 학교 안 왔잖아. 괜찮아?"
+      },
+      {
+       "s": "me",
+       "t": "I had a bad cold, but I'm better now.",
+       "p": "아이 [해]더 [배]드 [콜]드, 벗 아임 [베]러 [나]우.",
+       "m": "감기가 심했는데, 이제 좀 나아.",
+       "x": [
+        [
+         "I had a great time at the beach.",
+         "아이 [해]더 [그]레잇 [타]임 앳 더 [비]치.",
+         "바닷가에서 정말 재밌었어."
+        ],
+        [
+         "I have a new game on my phone.",
+         "아이 [해]버 [뉴] [게]임 온 마이 [폰].",
+         "폰에 새 게임 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Good to hear. Here are the notes from class.",
+       "p": "[굿] 투 [히]어. [히]어라 더 [노]웃츠 프럼 [클]래스.",
+       "m": "다행이다. 여기 수업 필기야."
+      },
+      {
+       "s": "me",
+       "t": "Thanks, Emma. You're the best.",
+       "p": "[땡]스, [에]마. 유어 더 [베]스트.",
+       "m": "고마워, 엠마. 네가 최고야.",
+       "x": [
+        [
+         "Sorry, Emma. I'm not hungry.",
+         "[쏘]리, [에]마. 아임 [낫] [헝]그리.",
+         "미안, 엠마. 나 배 안 고파."
+        ],
+        [
+         "Hi, Emma. Nice to meet you.",
+         "[하]이, [에]마. [나]이스 투 [밋]츄.",
+         "안녕, 엠마. 만나서 반가워."
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 13,
+   "theme": "시험 걱정 말하기",
+   "scenes": [
+    {
+     "title": "수학 시험 언제야?",
+     "sit": "잭이 다음 시험 날짜를 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "When is the math test?",
+       "p": "[웬] 이즈 더 [매]쓰 [테]스트?",
+       "m": "수학 시험 언제야?"
+      },
+      {
+       "s": "me",
+       "t": "Next Monday. I'm so worried.",
+       "p": "[넥]스트 [먼]데이. 아임 [쏘] [워]리드.",
+       "m": "다음 주 월요일. 엄청 걱정돼.",
+       "x": [
+        [
+         "Last Monday. It was so easy.",
+         "[래]스트 [먼]데이. 잇 워즈 [쏘] [이]지.",
+         "지난 월요일. 엄청 쉬웠어."
+        ],
+        [
+         "In my bag. It's so heavy.",
+         "인 마이 [백]. 잇츠 [쏘] [헤]비.",
+         "내 가방 안에. 엄청 무거워."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Me too. Let's study together after school.",
+       "p": "[미] [투]. 렛츠 [스]터디 투[게]더 [애]프터 [스]쿨.",
+       "m": "나도. 방과 후에 같이 공부하자."
+      }
+     ]
+    },
+    {
+     "title": "제일 어려운 과목",
+     "sit": "엠마가 어떤 과목이 제일 어려운지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "Which subject is the hardest for you?",
+       "p": "[위]치 [써]브젝트 이즈 더 [하]디스트 포 유?",
+       "m": "너한테 제일 어려운 과목이 뭐야?"
+      },
+      {
+       "s": "me",
+       "t": "Science. There's so much to remember.",
+       "p": "[싸]이언스. 데어즈 [쏘] [머]치 투 리[멤]버.",
+       "m": "과학. 외울 게 너무 많아.",
+       "x": [
+        [
+         "Science. My teacher has a red car.",
+         "[싸]이언스. 마이 [티]처 [해]저 [레]드 [카].",
+         "과학. 우리 선생님 빨간 차 있어."
+        ],
+        [
+         "Lunch. The pizza was really good.",
+         "[런]치. 더 [핏]자 워즈 [리]얼리 [굿].",
+         "점심. 피자 진짜 맛있었어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엠마",
+       "t": "I can help you. I like science.",
+       "p": "아이 캔 [헬]퓨. 아이 [라]익 [싸]이언스.",
+       "m": "내가 도와줄게. 나 과학 좋아해."
+      },
+      {
+       "s": "me",
+       "t": "Really? That would be great!",
+       "p": "[리]얼리? [댓] 우드 비 [그]레잇!",
+       "m": "진짜? 그럼 정말 좋지!",
+       "x": [
+        [
+         "Really? That was my bus!",
+         "[리]얼리? [댓] 워즈 마이 [버]스!",
+         "진짜? 그거 내 버스였어!"
+        ],
+        [
+         "Really? That's my grandpa!",
+         "[리]얼리? [댓]츠 마이 [그]랜파!",
+         "진짜? 그분 우리 할아버지야!"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "선생님의 격려",
+     "sit": "영어 시험 전날, 선생님이 말을 거세요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "선생님",
+       "t": "You look worried. Is something wrong?",
+       "p": "유 [룩] [워]리드. 이즈 [썸]띵 [롱]?",
+       "m": "걱정 있어 보이네요. 무슨 일 있어요?"
+      },
+      {
+       "s": "me",
+       "t": "I'm nervous about the English test.",
+       "p": "아임 [너]버스 어바웃 디 [잉]글리쉬 [테]스트.",
+       "m": "영어 시험 때문에 긴장돼요.",
+       "x": [
+        [
+         "I'm excited about the summer vacation.",
+         "아임 익[싸]이티드 어바웃 더 [써]머 베[케]이션.",
+         "여름방학이 너무 기대돼요."
+        ],
+        [
+         "I'm happy about my new shoes.",
+         "아임 [해]피 어바웃 마이 [뉴] [슈]즈.",
+         "새 신발 생겨서 좋아요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "선생님",
+       "t": "Just review the new words. You'll do fine.",
+       "p": "[저]스트 리[뷰] 더 [뉴] [워]즈. 율 두 [파]인.",
+       "m": "새 단어만 복습해요. 잘할 거예요."
+      }
+     ]
+    },
+    {
+     "title": "늦은 밤 공부",
+     "sit": "밤늦게 공부하는데 엄마가 들어오세요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엄마",
+       "t": "You're still up? Are you okay?",
+       "p": "유어 [스]틸 [업]? 아 유 오[케]이?",
+       "m": "아직 안 자니? 괜찮아?"
+      },
+      {
+       "s": "me",
+       "t": "I'm worried about tomorrow's test.",
+       "p": "아임 [워]리드 어바웃 투[마]로우즈 [테]스트.",
+       "m": "내일 시험이 걱정돼요.",
+       "x": [
+        [
+         "I'm going to the park tomorrow.",
+         "아임 [고]잉 투 더 [파]크 투[마]로우.",
+         "내일 공원 갈 거예요."
+        ],
+        [
+         "I watched a funny video today.",
+         "아이 [워]치트 어 [퍼]니 [비]디오 투[데]이.",
+         "오늘 웃긴 영상 봤어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엄마",
+       "t": "Get some sleep. Sleep helps your brain too.",
+       "p": "[겟] 썸 [슬]립. [슬]립 [헬]프스 유어 [브]레인 [투].",
+       "m": "좀 자. 잠도 머리에 도움이 돼."
+      }
+     ]
+    },
+    {
+     "title": "시험 끝!",
+     "sit": "마지막 시험이 끝나고 잭이 신났어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "The tests are finally over!",
+       "p": "더 [테]스츠 아 [파]이널리 [오]버!",
+       "m": "드디어 시험 끝났다!"
+      },
+      {
+       "s": "me",
+       "t": "Yes! Let's play soccer this afternoon.",
+       "p": "[예]스! 렛츠 [플]레이 [사]커 디스 애프터[눈].",
+       "m": "좋아! 오늘 오후에 축구하자.",
+       "x": [
+        [
+         "Yes! My sister is in the sixth grade.",
+         "[예]스! 마이 [씨]스터 이즈 인 더 [씩]스쓰 [그]레이드.",
+         "응! 내 여동생은 6학년이야."
+        ],
+        [
+         "Yes! The test is next week.",
+         "[예]스! 더 [테]스트 이즈 [넥]스트 [위]크.",
+         "응! 시험은 다음 주야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "잭",
+       "t": "Deal! No more studying today.",
+       "p": "[딜]! [노]우 [모]어 [스]터딩 투[데]이.",
+       "m": "콜! 오늘은 공부 끝."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

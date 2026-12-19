@@ -5,3 +5,4 @@ pypinyin>=0.50
 SpeechRecognition>=3.10
 numpy
 soundfile>=0.12
+requests

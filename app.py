@@ -1,12 +1,23 @@
 # =============================================================================
 # 회화 킥오프 (Conversation Kickoff) - app.py
-# 버전: v1.2.0 (2026-12-19)
+# 버전: v1.3.0 (2026-12-19)
 #
 # 무엇을 하는 앱인가
 #   일상과 축구 경기 상황에서 실제로 쓰는 일본어·스페인어·중국어·영어를 "경기"처럼
 #   대화로 배우는 휴대폰용 Streamlit 앱이에요.
 #
 # 현재 기능
+#   0) 사용자 고르기 (storage.py)
+#      - 앱을 열면 누가 공부할지 고르고, 최대 6명까지 사람마다 언어·진도·XP·연속 출석·카드를 따로 관리
+#      - 사용자 추가, 이름 바꾸기, 지우기(동의 체크 후)
+#   1-A) 3년 과정 (course.py, curriculum/)
+#      - 6단계 × 26주 × 주 5장면 = 언어마다 780장면의 여러 번 주고받는 대화
+#        유스팀(중학교) → 2군 → 1군 데뷔(해외 축구 직관 여행) → 주전(고등학교) → 주장(대학 입학) → 해외 리그(대학 생활)
+#      - 로드맵: 지금 단계·주차, 전체 진도, 단계별 목표 수준(일·중 B1, 영·스 B2)
+#      - 긴 대화: 상대 말 듣기 → 이어지는 내 대답 고르기 → 말로 따라 하기(발음 비교)
+#      - 단계 끝 승급 시험(10문제 중 7개 이상 통과해야 다음 단계)
+#      - 지난 주제 골라 다시 하기
+#   1-B) 킥오프 연습(예전 홈): 시즌 3라운드 경기 모드
 #   1) 홈
 #      - 배울 언어 고르기: 일본어 / 스페인어 / 중국어 / 영어 (제목 바로 아래, 화면 너비만큼 큰 버튼)
 #      - 경기장 고르기: 축구 경기 / 일상 회화
@@ -35,14 +46,17 @@
 #      - 모은 카드와 잠긴 카드 보기, 카드 골라 현지 발음 보기·듣기·내 발음 비교
 #
 # 진행 저장 방식
-#   서버에 저장하지 않고 주소창 주소(?s=...)에 진행 상황을 담아요.
-#   휴대폰에서 이 주소를 즐겨찾기하거나 홈 화면에 추가하면 이어서 할 수 있어요.
+#   사용자별 진도를 진도 전용 GitHub 저장소의 profiles.json에 저장해요 (storage.py).
+#   Streamlit 비밀 설정 [github] token, repo 가 필요해요. 없으면 화면을 연 동안만 기억해요.
 #
 # 필요한 것
-#   requirements.txt: streamlit, gTTS, pykakasi, pypinyin, SpeechRecognition, numpy, soundfile
+#   requirements.txt: streamlit, gTTS, pykakasi, pypinyin, SpeechRecognition, numpy, soundfile, requests
 #   음성 합성·인식은 인터넷(Google)이 필요해요.
 #
 # 변경 이력
+#   v1.3.0 (2026-12-19) 3년 과정(로드맵·긴 대화·승급 시험)과 4개 언어 대화 자료 추가,
+#                       사용자 고르기와 사용자별 진도 저장(GitHub) 추가. 주소창 저장은 사용하지 않음.
+#                       홈에 '3년 과정 / 킥오프 연습' 전환 추가.
 #   v1.2.0 (2026-12-19) 내 발음 비교 기능(닮은 정도, 소리·높낮이·빠르기, 높낮이 그래프,
 #                       음절별 피드백, 번갈아 듣기)과 현지 발음 한글 표기(중국어 성조 화살표,
 #                       강세·약한 소리 표시) 추가. 영어 추가(축구·일상 각 12장면).
@@ -71,10 +85,12 @@ import unicodedata
 import streamlit as st
 import streamlit.components.v1 as components
 
+import course
+import storage
 import voice
 from scenes import LANGS, RARITY, ROUNDS, SEASONS, all_cards, card_id
 
-APP_VERSION = "v1.2.0"
+APP_VERSION = "v1.3.0"
 
 st.set_page_config(page_title="회화 킥오프", page_icon="⚽", layout="centered")
 
@@ -117,7 +133,7 @@ TOPICS = {"축구 경기": "soccer", "일상 회화": "daily"}
 # 진행 저장 (주소창 ?s=...)
 # ----------------------------------------------------------------------------
 def load_progress():
-    p = {"x": 0, "c": {}, "r": {}, "k": 0, "d": "", "m": ""}
+    p = {"x": 0, "c": {}, "r": {}, "k": 0, "d": "", "m": "", "cp": {}, "pt": {}}
     raw = st.query_params.get("s")
     if raw:
         try:
@@ -130,8 +146,22 @@ def load_progress():
 
 
 def save_progress():
-    raw = json.dumps(S.p, separators=(",", ":")).encode()
-    st.query_params["s"] = base64.urlsafe_b64encode(raw).decode().rstrip("=")
+    """지금 사용자의 진도를 사용자 목록에 넣고 저장해요 (GitHub 또는 이 화면)."""
+    uid = S.get("uid")
+    if not uid or "pdata" not in S:
+        return
+    for pr in S.pdata.get("profiles", []):
+        if pr["id"] == uid:
+            pr["p"], pr["lang"], pr["t"] = S.p, S.lang, time.time()
+    sha = storage.save(S.pdata, S.get("psha"))
+    if sha is None:
+        st.toast("진도를 저장하지 못했어요. 인터넷 연결을 확인해 주세요.")
+    else:
+        S.psha = sha if sha != "local" else None
+
+
+def blank_progress():
+    return {"x": 0, "c": {}, "r": {}, "k": 0, "d": "", "m": "", "cp": {}, "pt": {}}
 
 
 def today():
@@ -139,8 +169,8 @@ def today():
 
 
 if "p" not in S:
-    S.p = load_progress()
-    S.screen = "home"
+    S.p = blank_progress()
+    S.screen = "profiles"
     S.lang = "ja"
     S.topic = "soccer"
     S.speed = "보통 1.0x"
@@ -410,8 +440,9 @@ def go(screen):
 def screen_home():
     p = S.p
     level, in_level = p["x"] // 200 + 1, p["x"] % 200
-    st.markdown(f"<div class='muted'>연속 {p['k']}일째 · 레벨 {level} ({in_level}/200 XP)</div>"
+    st.markdown(f"<div class='muted'>{S.get('uname', '')} · 연속 {p['k']}일째 · 레벨 {level} ({in_level}/200 XP)</div>"
                 f"<div class='big'>회화 킥오프</div>", unsafe_allow_html=True)
+    st.button("사용자 바꾸기", on_click=go, args=("profiles",), key="switch_user")
     names = {v["name"]: k for k, v in LANGS.items()}
     lang = st.segmented_control("배울 언어", list(names), default=LANGS[S.lang]["name"],
                                 key="lang_pick", width="stretch")
@@ -420,7 +451,16 @@ def screen_home():
         if new != S.lang:
             S.lang = new
             S.help = "한글 발음"
+            save_progress()
             st.rerun()
+
+    mode = st.segmented_control("연습 방식", ["3년 과정", "킥오프 연습"], default=S.get("mode", "3년 과정"),
+                                key="mode_pick", width="stretch", label_visibility="collapsed")
+    if mode and mode != S.get("mode"):
+        S.mode = mode
+    if S.get("mode", "3년 과정") == "3년 과정":
+        course_home()
+        return
 
     topic = st.segmented_control("오늘의 경기장", list(TOPICS),
                                  default=[t for t, v in TOPICS.items() if v == S.topic][0], key="topic_pick")
@@ -481,7 +521,7 @@ def screen_home():
         pick = st.selectbox("다시 뛸 라운드", [f"{i + 1}R · {n}" for i, (n, _) in enumerate(rounds)])
         i = int(pick.split("R")[0]) - 1
         st.button("이 라운드 다시 뛰기", on_click=start_match, args=([(i, s) for s in range(len(rounds[i][1]))], True))
-    st.caption(f"진행 상황은 이 주소에 담겨요. 주소를 즐겨찾기하면 이어서 할 수 있어요. · {APP_VERSION}")
+    st.caption(f"진도는 사용자별로 저장돼요. · {APP_VERSION}")
 
 
 # ----------------------------------------------------------------------------
@@ -807,7 +847,379 @@ def screen_cards():
     st.button("경기 뛰고 카드 더 모으기", type="primary", on_click=go, args=("home",))
 
 
+
+# ----------------------------------------------------------------------------
+# 3년 과정: 로드맵, 긴 대화, 승급 시험
+# ----------------------------------------------------------------------------
+def cp():
+    return int(S.p.setdefault("cp", {}).get(S.lang, 0))
+
+
+def passed():
+    return int(S.p.setdefault("pt", {}).get(S.lang, 0))
+
+
+def settings_box():
+    with st.expander("난이도와 글자 도움"):
+        sp = st.segmented_control("원어민 말 속도", list(SPEEDS), default=S.speed, key="c_speed")
+        if sp:
+            S.speed = sp
+        opts = help_options()
+        hp = st.segmented_control("글자 도움", opts, default=S.help if S.help in opts else opts[0], key=f"c_help_{S.lang}")
+        if hp:
+            S.help = hp
+
+
+def start_scene(idx):
+    S.dlg = {"lang": S.lang, "idx": idx, "pos": 0, "ans": {}, "right": 0, "asked": 0, "seed": random.randint(0, 10**6)}
+    S.screen = "dialogue"
+
+
+def start_exam(stage):
+    S.exam = {"lang": S.lang, "stage": stage, "i": 0, "ok": 0, "ans": None, "seed": random.randint(0, 10**6)}
+    S.screen = "exam"
+
+
+def course_home():
+    lang = S.lang
+    done, ok_stage = cp(), passed()
+    syl = course.syllabus()
+    lv = course.LEVELS[lang]
+    finished = done // course.PER_STAGE  # 장면을 다 끝낸 단계 수
+    need_exam = done > 0 and done % course.PER_STAGE == 0 and ok_stage < finished
+    cur_stage = finished if need_exam else min(course.STAGES, finished + 1)
+    if done >= course.TOTAL and ok_stage >= course.STAGES:
+        status = "3년 과정 완주! 아무 주나 다시 연습할 수 있어요"
+    elif need_exam:
+        status = f"{cur_stage}단계 장면을 다 끝냈어요. 승급 시험을 보면 다음 단계가 열려요"
+    else:
+        _, wk, k = course.locate(done)
+        status = f"{cur_stage}단계 {syl[cur_stage - 1]['name']} · {wk}주차 {k + 1}번째 장면"
+    pct = round(done / course.TOTAL * 100, 1)
+    st.markdown(
+        f"<div class='dark'><div style='display:flex;justify-content:space-between'><b>{status}</b></div>"
+        f"<div style='height:6px;border-radius:99px;background:#2B3A31;margin:8px 0'>"
+        f"<div style='height:6px;border-radius:99px;background:#4ADE80;width:{pct}%'></div></div>"
+        f"<div style='font-size:13px;color:#D5DBD6'>전체 {done} / {course.TOTAL}장면 · 3년 뒤 목표 {lv[-1]} · 하루 10분</div></div>",
+        unsafe_allow_html=True,
+    )
+    if need_exam:
+        st.button(f"{cur_stage}단계 승급 시험 보기 (10문제, 7개 이상 통과)", type="primary",
+                  on_click=start_exam, args=(cur_stage,))
+    elif done < course.TOTAL:
+        theme, sc = course.scene(lang, done)
+        if sc:
+            st.button(f"오늘의 10분 시작 · {sc.get('title', '')}", type="primary", on_click=start_scene, args=(done,))
+            st.caption(f"이번 주 주제: {theme}")
+        else:
+            st.info("이 장면 자료를 준비하고 있어요. 조금 뒤에 다시 열어 주세요.")
+
+    cards = ""
+    for i, stg in enumerate(syl):
+        n = i + 1
+        if n < cur_stage or (n == cur_stage and ok_stage >= n):
+            bg, fg, cls = INK, "#FFFFFF", "#FFFFFF"
+        elif n == cur_stage:
+            bg, fg, cls = GREEN, "#FFFFFF", "#EEF7F1"
+        else:
+            bg, fg, cls = "#D5DBD6", MUTED, "#F0F2F0"
+        border = GREEN if n == cur_stage else "#E2E7E3"
+        cards += (
+            f"<div style='display:flex;gap:12px;align-items:center;border:2px solid {border};background:{cls};"
+            f"border-radius:16px;padding:10px 12px;margin-bottom:8px'>"
+            f"<div style='width:42px;height:42px;flex-shrink:0;border-radius:12px;background:{bg};color:{fg};display:flex;"
+            f"flex-direction:column;align-items:center;justify-content:center;font-size:11px;font-weight:700;line-height:1.2'>"
+            f"<span style='font-size:15px'>{n}</span>{lv[i]}</div>"
+            f"<div style='flex:1'><div style='display:flex;justify-content:space-between'><b>{stg['name']}</b>"
+            f"<span class='muted'>{course.STAGE_WHEN[i]}</span></div>"
+            f"<div style='font-size:13px'>{course.STAGE_CAN[i]} · {stg['life']}</div></div></div>"
+        )
+    st.markdown(cards, unsafe_allow_html=True)
+
+    with st.expander("주제 목록 보고 지난 장면 다시 하기"):
+        open_stage = min(course.STAGES, max(1, ok_stage + 1))
+        stg_pick = st.selectbox("단계", [f"{i + 1}단계 {s['name']}" for i, s in enumerate(syl)][:open_stage], key="rv_stage")
+        sn = int(stg_pick.split("단계")[0])
+        weeks = syl[sn - 1]["weeks"]
+        wk_pick = st.selectbox("주", [f"{i + 1}주 · {t}" for i, t in enumerate(weeks)], key="rv_week")
+        wn = int(wk_pick.split("주")[0])
+        base = (sn - 1) * course.PER_STAGE + (wn - 1) * course.SCENES_PER_WEEK
+        if base > done:
+            st.caption("아직 열리지 않은 주예요. 순서대로 하면 열려요.")
+        else:
+            for k in range(course.SCENES_PER_WEEK):
+                _, sc = course.scene(lang, base + k)
+                if sc and base + k <= done:
+                    st.button(f"{k + 1}. {sc.get('title', '')}", key=f"rv-{sn}-{wn}-{k}",
+                              on_click=start_scene, args=(base + k,))
+    settings_box()
+    st.caption(f"진도는 사용자별로 저장돼요. · {APP_VERSION}")
+
+
+def bubble(turn, lang, mine=False):
+    who = "나" if mine else turn.get("who", "")
+    triple = (turn["t"], turn.get("p", ""), turn["m"])
+    sub = notation_html(lang, triple, S.help, revealed=mine)
+    bg, align, rad = ("#EEF7F1", "flex-end", "14px 4px 14px 14px") if mine else ("#FFFFFF", "flex-start", "4px 14px 14px 14px")
+    st.markdown(
+        f"<div style='display:flex;justify-content:{align};margin-bottom:6px'>"
+        f"<div style='max-width:92%;background:{bg};border-radius:{rad};padding:8px 12px'>"
+        f"<div class='muted'>{who}</div><div class='jp' style='font-size:19px'>{turn['t']}</div>{sub}</div></div>",
+        unsafe_allow_html=True,
+    )
+
+
+def pick_turn(i, ok):
+    d = S.dlg
+    if d["pos"] in d["ans"]:
+        return
+    d["ans"][d["pos"]] = (i, ok)
+    d["asked"] += 1
+    if ok:
+        d["right"] += 1
+
+
+def advance():
+    S.dlg["pos"] += 1
+
+
+def finish_scene():
+    d = S.dlg
+    lang, idx = d["lang"], d["idx"]
+    xp = 5 + d["right"] * 5
+    S.p["x"] += xp
+    cpd = S.p.setdefault("cp", {})
+    if idx == cpd.get(lang, 0):
+        cpd[lang] = idx + 1
+    today_s = str(today())
+    if S.p["d"] != today_s:
+        S.p["k"] = S.p["k"] + 1 if S.p["d"] == str(today() - datetime.timedelta(days=1)) else 1
+        S.p["d"] = today_s
+    save_progress()
+    d["xp"] = xp
+    d["done"] = True
+
+
+def screen_dialogue():
+    d = S.dlg
+    lang, idx = d["lang"], d["idx"]
+    theme, sc = course.scene(lang, idx)
+    if not sc:
+        S.screen = "home"
+        st.rerun()
+    stage, wk, k = course.locate(idx)
+    turns = sc["turns"]
+    st.markdown(
+        f"<div class='muted'>{stage}단계 · {wk}주차 {k + 1}/5 · {theme}</div>"
+        f"<div class='big' style='font-size:20px'>{sc.get('title', '')}</div>",
+        unsafe_allow_html=True,
+    )
+    st.markdown(f"<div class='card' style='border:1.5px dashed #D5DBD6'><b>상황</b> · {sc.get('sit', '')}</div>",
+                unsafe_allow_html=True)
+    rate = SPEEDS[S.speed]
+    for i, t in enumerate(turns[: d["pos"] + 1]):
+        if t["s"] == "them":
+            bubble(t, lang)
+            if i == d["pos"]:
+                player(t["t"], lang, rate)
+        else:
+            if i < d["pos"] or i in d["ans"]:
+                bubble(t, lang, mine=True)
+                if i in d["ans"] and not d["ans"][i][1]:
+                    st.markdown(f"<div class='muted' style='color:{RED};text-align:right'>고른 답은 흐름에 안 맞았어요. 정답은 위 문장이에요.</div>",
+                                unsafe_allow_html=True)
+            if i == d["pos"] and i not in d["ans"]:
+                st.markdown("**내 차례** · 이어지는 말을 골라요")
+                opts = [((t["t"], t.get("p", ""), t["m"]), True)] + [((x[0], x[1], x[2]), False) for x in t.get("x", [])]
+                random.Random(f"{d['seed']}-{i}").shuffle(opts)
+                for j, (o, ok) in enumerate(opts):
+                    lab = f"{'ABC'[j]}. {o[0]}"
+                    h = helper_line(lang, o, S.help)
+                    if h and S.help != "한글 발음":
+                        lab += f"   ({h})"
+                    elif S.help == "한글 발음":
+                        lab += f"   ({o[2]})"
+                    st.button(lab, key=f"d{idx}-{i}-{j}", on_click=pick_turn, args=(j, ok))
+            elif i == d["pos"]:
+                player(t["t"], lang, rate, label="정답 듣기")
+                with st.expander("말로 따라 해 보기 (내 발음 비교)"):
+                    practice((t["t"], t.get("p", ""), t["m"]), lang, f"c-{lang}-{idx}-{i}")
+    cur = turns[d["pos"]]
+    waiting = cur["s"] == "me" and d["pos"] not in d["ans"]
+    if d.get("done"):
+        st.success(f"장면 완료! 정답 {d['right']}/{d['asked']} · +{d['xp']} XP")
+        c1, c2 = st.columns(2)
+        nxt = cp()
+        with c1:
+            st.button("로드맵으로", on_click=go, args=("home",))
+        with c2:
+            if nxt < course.TOTAL and course.locate(nxt)[0] <= passed() + 1 and course.scene(lang, nxt)[1]:
+                st.button("다음 장면", type="primary", on_click=start_scene, args=(nxt,))
+    elif not waiting:
+        if d["pos"] + 1 < len(turns):
+            st.button("다음 말", type="primary", on_click=advance)
+        else:
+            st.button("장면 끝내기", type="primary", on_click=finish_scene)
+    if not d.get("done"):
+        settings_box()
+        st.button("그만두고 로드맵으로", on_click=go, args=("home",))
+
+
+def exam_answer(ok):
+    e = S.exam
+    if e["ans"] is None:
+        e["ans"] = ok
+        if ok:
+            e["ok"] += 1
+
+
+def exam_next():
+    S.exam["i"] += 1
+    S.exam["ans"] = None
+
+
+def screen_exam():
+    e = S.exam
+    lang, stage = e["lang"], e["stage"]
+    qs = course.exam_questions(lang, stage, 10, e["seed"])
+    if not qs:
+        S.screen = "home"
+        st.rerun()
+    if e["i"] >= len(qs):
+        need = max(1, round(len(qs) * 0.7))
+        if e["ok"] >= need:
+            if S.p.setdefault("pt", {}).get(lang, 0) < stage:
+                S.p["pt"][lang] = stage
+                S.p["x"] += 100
+                save_progress()
+            nxt = course.syllabus()[stage]["name"] if stage < course.STAGES else None
+            st.balloons()
+            st.success(f"승급 시험 통과! {e['ok']}/{len(qs)}" + (f" · {stage + 1}단계 {nxt}로 올라가요 (+100 XP)" if nxt else " · 3년 과정을 모두 마쳤어요"))
+        else:
+            st.warning(f"{e['ok']}/{len(qs)}개 맞았어요. {need}개 이상이면 통과예요. 지난 주제를 복습하고 다시 도전해 봐요.")
+            st.button("다시 도전", on_click=start_exam, args=(stage,))
+        st.button("로드맵으로", type="primary", on_click=go, args=("home",))
+        return
+    sit, prev, t = qs[e["i"]]
+    st.markdown(f"<div class='muted'>{stage}단계 승급 시험 · {e['i'] + 1}/{len(qs)} · 맞힌 개수 {e['ok']}</div>"
+                f"<div class='card' style='border:1.5px dashed #D5DBD6'><b>상황</b> · {sit}</div>", unsafe_allow_html=True)
+    if prev:
+        bubble(prev, lang, mine=prev.get("s") == "me")
+        player(prev["t"], lang, SPEEDS[S.speed])
+    st.markdown("**이어지는 말을 골라요**")
+    opts = [((t["t"], t.get("p", ""), t["m"]), True)] + [((x[0], x[1], x[2]), False) for x in t.get("x", [])]
+    random.Random(f"{e['seed']}-{e['i']}").shuffle(opts)
+    for j, (o, ok) in enumerate(opts):
+        mark = ""
+        if e["ans"] is not None:
+            mark = " ✓" if ok else ""
+        st.button(f"{'ABC'[j]}. {o[0]}{mark}", key=f"x{e['i']}-{j}", on_click=exam_answer, args=(ok,),
+                  disabled=e["ans"] is not None)
+    if e["ans"] is not None:
+        if e["ans"]:
+            st.success("정답!")
+        else:
+            st.error(f"정답은 {t['t']} ({t['m']})")
+        st.button("다음 문제", type="primary", on_click=exam_next)
+
+
+# ----------------------------------------------------------------------------
+# 사용자 고르기 (사람마다 진도 따로)
+# ----------------------------------------------------------------------------
+def choose_user(pid):
+    for pr in S.pdata.get("profiles", []):
+        if pr["id"] == pid:
+            S.uid, S.uname = pid, pr["name"]
+            p = blank_progress()
+            p.update(pr.get("p") or {})
+            S.p = p
+            S.lang = pr.get("lang", "ja")
+            S.help = "한글 발음"
+            S.match = None
+            for k in ("dlg", "exam", "lang_pick", "compare"):
+                S.pop(k, None)
+            S.screen = "home"
+
+
+def profile_line(pr):
+    lang = pr.get("lang", "ja")
+    p = pr.get("p") or {}
+    done = int((p.get("cp") or {}).get(lang, 0))
+    if done == 0:
+        where = "아직 시작 전"
+    else:
+        stg, wk, _ = course.locate(min(done, course.TOTAL - 1))
+        where = f"{stg}단계 {wk}주차"
+    pct = round(done / course.TOTAL * 100)
+    return LANGS[lang]["name"], where, pct, int(p.get("k", 0))
+
+
+def screen_profiles():
+    if "pdata" not in S or st.session_state.get("_reload_profiles"):
+        data, sha = storage.load()
+        if data is None:
+            st.error("진도 저장소를 읽지 못했어요. 인터넷 연결이나 GitHub 토큰 설정을 확인해 주세요.")
+            st.button("다시 시도", on_click=lambda: S.update(_reload_profiles=True))
+            return
+        S.pdata, S.psha = data, sha
+        S._reload_profiles = False
+    st.markdown("<div class='muted'>회화 킥오프</div><div class='big' style='font-size:26px'>누가 공부할까요?</div>",
+                unsafe_allow_html=True)
+    if not storage.enabled():
+        st.warning("GitHub 저장 설정이 아직 없어서, 진도가 이 화면을 연 동안만 기억돼요.")
+    profs = S.pdata.get("profiles", [])
+    for pr in profs:
+        lang_name, where, pct, streak = profile_line(pr)
+        st.markdown(
+            f"<div class='card' style='display:flex;gap:12px;align-items:center;margin-bottom:4px'>"
+            f"<div style='width:52px;height:52px;flex-shrink:0;border-radius:50%;background:{pr.get('color', GREEN)};color:#fff;"
+            f"display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800'>{pr['name'][:1]}</div>"
+            f"<div style='flex:1'><b style='font-size:17px'>{pr['name']}</b>"
+            f"<div class='muted'>{lang_name} · {where} · 연속 {streak}일</div>"
+            f"<div style='height:6px;border-radius:99px;background:#E2E7E3;margin-top:4px'>"
+            f"<div style='height:6px;border-radius:99px;background:{GREEN};width:{pct}%'></div></div></div></div>",
+            unsafe_allow_html=True,
+        )
+        st.button(f"{pr['name']} 시작하기", key=f"pick-{pr['id']}", type="primary", on_click=choose_user, args=(pr["id"],))
+    if len(profs) < storage.MAX_USERS:
+        with st.form("add_user", clear_on_submit=True):
+            name = st.text_input("새 사용자 이름", max_chars=12, placeholder="예: 민수")
+            if st.form_submit_button(f"+ 사용자 추가 ({len(profs)}/{storage.MAX_USERS}명)") and name.strip():
+                if any(p["name"] == name.strip() for p in profs):
+                    st.warning("같은 이름이 이미 있어요.")
+                else:
+                    storage.new_profile(S.pdata, name.strip())
+                    sha = storage.save(S.pdata, S.get("psha"))
+                    if sha is None:
+                        st.error("저장하지 못했어요. 잠시 뒤 다시 해 주세요.")
+                    else:
+                        S.psha = sha if sha != "local" else None
+                        st.rerun()
+    if profs:
+        with st.expander("이름 바꾸기·사용자 지우기"):
+            names = [p["name"] for p in profs]
+            who = st.selectbox("사용자", names, key="mg_who")
+            pr = profs[names.index(who)]
+            newname = st.text_input("새 이름", value=pr["name"], max_chars=12, key=f"mg_name_{pr['id']}")
+            if st.button("이름 바꾸기", key="mg_rename") and newname.strip():
+                pr["name"], pr["t"] = newname.strip(), time.time()
+                S.psha = storage.save(S.pdata, S.get("psha")) or S.get("psha")
+                st.rerun()
+            sure = st.checkbox(f"{pr['name']}의 진도를 모두 지우는 데 동의해요", key=f"mg_sure_{pr['id']}")
+            if st.button("사용자 지우기", key="mg_del", disabled=not sure):
+                S.pdata["profiles"] = [p for p in profs if p["id"] != pr["id"]]
+                S.pdata.setdefault("deleted", []).append(pr["id"])
+                S.psha = storage.save(S.pdata, S.get("psha")) or S.get("psha")
+                st.rerun()
+    st.caption(APP_VERSION)
+
+
 # ----------------------------------------------------------------------------
 if S.screen in ("match", "result") and S.match is None:
     S.screen = "home"
-{"home": screen_home, "match": screen_match, "result": screen_result, "cards": screen_cards}[S.screen]()
+if (S.screen == "dialogue" and "dlg" not in S) or (S.screen == "exam" and "exam" not in S):
+    S.screen = "home"
+if S.screen != "profiles" and "uid" not in S:
+    S.screen = "profiles"
+{"profiles": screen_profiles, "home": screen_home, "match": screen_match, "result": screen_result, "cards": screen_cards,
+ "dialogue": screen_dialogue, "exam": screen_exam}[S.screen]()
