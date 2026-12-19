@@ -1,0 +1,4233 @@
+{
+ "lang": "es",
+ "stage": 5,
+ "weeks": [
+  {
+   "w": 14,
+   "theme": "교환학생 설명회",
+   "scenes": [
+    {
+     "title": "설명회 질문",
+     "sit": "국제처 교환학생 설명회에서 지원 조건을 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "국제처 직원",
+       "t": "Con el programa Erasmus pueden estudiar un semestre o un curso entero en otra universidad europea.",
+       "p": "꼰 엘 쁘로[그라]마 에[라스]무스 [뿌에]덴 에스뚜[디아르] 운 세[메스]뜨레 오 운 [꾸르]소 엔[떼]로 엔 [오]뜨라 우니베르시[다드] 에우로[뻬]아.",
+       "m": "에라스무스 프로그램으로 다른 유럽 대학에서 한 학기나 1년을 공부할 수 있어요."
+      },
+      {
+       "s": "me",
+       "t": "¿Qué nivel de inglés piden en las universidades donde las clases son en inglés?",
+       "p": "께 니[벨] 데 잉[글레스] [삐]덴 엔 라스 우니베르시[다]데스 [돈]데 라스 [끌라]세스 손 엔 잉[글레스]?",
+       "m": "영어로 수업하는 대학에서는 영어 수준을 어느 정도 요구하나요?",
+       "x": [
+        [
+         "¿Qué tipo de pan venden para hacer bocadillos de jamón?",
+         "께 [띠]뽀 데 빤 [벤]덴 [빠]라 아[세르] 보까[디]요스 데 하[몬]?",
+         "하몬 샌드위치 만들 때는 어떤 빵을 파나요?"
+        ],
+        [
+         "¿Qué número de zapatos usa el jugador más alto del equipo?",
+         "께 [누]메로 데 사[빠]또스 [우]사 엘 후가[도르] 마스 [알]또 델 에[끼]뽀?",
+         "팀에서 제일 키 큰 선수는 신발 몇 사이즈를 신나요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "국제처 직원",
+       "t": "Normalmente un B dos acreditado. Y la nota media también cuenta.",
+       "p": "노르말[멘]떼 운 베 도스 아끄레디[따]도. 이 라 [노]따 [메]디아 땀[비엔] [꾸엔]따.",
+       "m": "보통 B2 인증이 필요해요. 평균 학점도 반영돼요."
+      },
+      {
+       "s": "me",
+       "t": "¿Y se pueden convalidar las asignaturas que se cursan allí?",
+       "p": "이 세 [뿌에]덴 꼰발리[다르] 라스 아시그나[뚜]라스 께 세 [꾸르]산 아[이]?",
+       "m": "거기서 들은 과목은 학점 인정이 되나요?",
+       "x": [
+        [
+         "¿Y se pueden congelar las croquetas que sobran?",
+         "이 세 [뿌에]덴 꼰헬[라르] 라스 끄로[께]따스 께 [소]브란?",
+         "남은 크로켓은 냉동해도 되나요?"
+        ],
+        [
+         "¿Y se pueden lavar las zapatillas en la lavadora?",
+         "이 세 [뿌에]덴 라[바르] 라스 사빠[띠]야스 엔 라 라바[도]라?",
+         "운동화는 세탁기에 빨아도 되나요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "국제처 직원",
+       "t": "Sí, con un acuerdo de estudios firmado antes de irse.",
+       "p": "시, 꼰 운 아[꾸에르]도 데 에스[뚜]디오스 피르[마]도 [안]떼스 데 [이르]세.",
+       "m": "네, 떠나기 전에 학습 계약서에 서명하면요."
+      }
+     ]
+    },
+    {
+     "title": "어디로 갈까",
+     "sit": "루시아와 교환학생으로 가고 싶은 나라를 이야기해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Si pudieras ir de Erasmus a cualquier sitio, ¿adónde irías?",
+       "p": "시 뿌[디에]라스 이르 데 에[라스]무스 아 꾸알[끼에르] [시]띠오, 아[돈]데 이[리]아스?",
+       "m": "아무 데나 교환학생 갈 수 있다면 어디 갈래?"
+      },
+      {
+       "s": "me",
+       "t": "A Alemania. En la Bundesliga los estadios siempre están llenos y quiero vivir ese ambiente.",
+       "p": "아 알레[마]니아. 엔 라 분데스[리]가 로스 에스[따]디오스 [시엠]쁘레 에스[딴] [예]노스 이 [끼에]로 비[비르] [에]세 암[비엔]떼.",
+       "m": "독일. 분데스리가는 경기장이 늘 꽉 차서 그 분위기를 직접 느껴 보고 싶어.",
+       "x": [
+        [
+         "A la cama. Mañana me levanto a las seis y tengo mucho sueño.",
+         "아 라 [까]마. 마[냐]나 메 레[반]또 아 라스 세이스 이 [뗑]고 [무]초 [수에]뇨.",
+         "침대로. 내일 6시에 일어나야 하고 너무 졸려."
+        ],
+        [
+         "A la frutería. Necesito manzanas para la tarta de esta tarde.",
+         "아 라 프루떼[리]아. 네세[시]또 만[사]나스 [빠]라 라 [따르]따 데 [에스]따 [따르]데.",
+         "과일 가게로. 오늘 오후에 만들 파이에 넣을 사과가 필요해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Típico de ti. Yo iría a Italia, por la comida y el arte.",
+       "p": "[띠]삐꼬 데 띠. 요 이[리]아 아 이[딸]리아, 뽀르 라 꼬[미]다 이 엘 [아르]떼.",
+       "m": "너답다. 나는 이탈리아. 음식이랑 미술 때문에."
+      },
+      {
+       "s": "me",
+       "t": "También es buena opción. Lo malo es que no sé ni una palabra de alemán.",
+       "p": "땀[비엔] 에스 [부에]나 옵[시온]. 로 [말]로 에스 께 노 세 니 [우]나 빨[라]브라 데 알레[만].",
+       "m": "그것도 좋지. 문제는 내가 독일어를 한마디도 모른다는 거야.",
+       "x": [
+        [
+         "También es buen sitio para aparcar. Lo malo es que la grúa pasa muy a menudo.",
+         "땀[비엔] 에스 부엔 [시]띠오 [빠]라 아빠르[까르]. 로 [말]로 에스 께 라 [그루]아 [빠]사 무이 아 메[누]도.",
+         "거기도 주차하기 좋아. 문제는 견인차가 너무 자주 지나간다는 거야."
+        ],
+        [
+         "También es buen momento para pintar. Lo malo es que la pintura huele mucho.",
+         "땀[비엔] 에스 부엔 모[멘]또 [빠]라 삔[따르]. 로 [말]로 에스 께 라 삔[뚜]라 [우엘]레 [무]초.",
+         "지금도 칠하기 좋은 때야. 문제는 페인트 냄새가 심하다는 거야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Pues ya sabes: el año que viene, clases de idiomas.",
+       "p": "뿌에스 야 [사]베스: 엘 [아]뇨 께 [비에]네, [끌라]세스 데 이[디오]마스.",
+       "m": "그럼 알겠지. 내년엔 어학 수업이야."
+      }
+     ]
+    },
+    {
+     "title": "선배의 경험담",
+     "sit": "교환학생을 다녀온 선배에게 경험을 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "선배",
+       "t": "Yo estuve en Lisboa el año pasado. Fue la mejor experiencia de mi vida.",
+       "p": "요 에스[뚜]베 엔 리스[보]아 엘 [아]뇨 빠[사]도. 푸에 라 메[호르] 엑스뻬[리엔]시아 데 미 [비]다.",
+       "m": "나는 작년에 리스본에 있었어. 인생 최고의 경험이었어."
+      },
+      {
+       "s": "me",
+       "t": "¿Y qué fue lo más difícil al principio?",
+       "p": "이 께 푸에 로 마스 디[피]실 알 쁘린[시]삐오?",
+       "m": "처음에 제일 힘들었던 게 뭐였어?",
+       "x": [
+        [
+         "¿Y qué pediste de postre en mi cumpleaños?",
+         "이 께 뻬[디스]떼 데 [뽀스]뜨레 엔 미 꿈쁠레[아]뇨스?",
+         "내 생일 때 디저트로 뭐 시켰었지?"
+        ],
+        [
+         "¿Y de qué color es tu bici nueva?",
+         "이 데 께 꼴[로르] 에스 뚜 [비]시 [누에]바?",
+         "네 새 자전거는 무슨 색이야?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "선배",
+       "t": "Encontrar piso. Empieza a buscar con tiempo y no pagues nada sin ver la casa.",
+       "p": "엥꼰[뜨라르] [삐]소. 엠[삐에]사 아 부스[까르] 꼰 [띠엠]뽀 이 노 [빠]게스 [나]다 신 베르 라 [까]사.",
+       "m": "집 구하기. 미리 찾기 시작하고, 집 직접 보기 전엔 절대 돈 내지 마."
+      },
+      {
+       "s": "me",
+       "t": "Buen consejo. ¿Y pudiste seguir jugando al fútbol allí?",
+       "p": "부엔 꼰[세]호. 이 뿌[디스]떼 세[기르] 후[간]도 알 [풋]볼 아[이]?",
+       "m": "좋은 조언이다. 거기서도 축구 계속할 수 있었어?",
+       "x": [
+        [
+         "Buen consejo. ¿Y pudiste arreglar la lavadora tú?",
+         "부엔 꼰[세]호. 이 뿌[디스]떼 아레[글라르] 라 라바[도]라 뚜?",
+         "좋은 조언이다. 세탁기는 네가 고쳤어?"
+        ],
+        [
+         "Buen consejo. ¿Y pudiste comprar el billete de autobús?",
+         "부엔 꼰[세]호. 이 뿌[디스]떼 꼼[쁘라르] 엘 비[예]떼 데 아우또[부스]?",
+         "좋은 조언이다. 버스표는 샀어?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "선배",
+       "t": "Sí, en un equipo de estudiantes internacionales. Así hice amigos de veinte países.",
+       "p": "시, 엔 운 에[끼]뽀 데 에스뚜[디안]떼스 인떼르나시오[날]레스. 아[시] [이]세 아[미]고스 데 [베인]떼 빠[이]세스.",
+       "m": "응, 국제 학생 팀에서. 그렇게 20개국 친구들을 사귀었어."
+      }
+     ]
+    },
+    {
+     "title": "지원 마감 확인",
+     "sit": "국제처에 전화해서 지원 서류 마감일을 확인해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "국제처 직원",
+       "t": "Oficina de Relaciones Internacionales, dígame.",
+       "p": "오피[시]나 데 렐라[시오]네스 인떼르나시오[날]레스, [디]가메.",
+       "m": "국제처입니다. 말씀하세요."
+      },
+      {
+       "s": "me",
+       "t": "Hola, quería confirmar la fecha límite para entregar la solicitud de Erasmus.",
+       "p": "[올]라, 께[리]아 꼰피르[마르] 라 [페]차 [리]미떼 [빠]라 엔뜨레[가르] 라 솔리시[뚜드] 데 에[라스]무스.",
+       "m": "안녕하세요, 에라스무스 신청서 제출 마감일을 확인하고 싶어요.",
+       "x": [
+        [
+         "Hola, quería saber si tienen abrigos de talla grande.",
+         "[올]라, 께[리]아 사[베르] 시 [띠에]넨 아[브리]고스 데 [따]야 [그란]데.",
+         "안녕하세요, 큰 사이즈 코트가 있는지 알고 싶어요."
+        ],
+        [
+         "Hola, quería pedir dos raciones de croquetas para llevar.",
+         "[올]라, 께[리]아 뻬[디르] 도스 라[시오]네스 데 끄로[께]따스 [빠]라 예[바르].",
+         "안녕하세요, 크로켓 2인분 포장 주문하고 싶어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "국제처 직원",
+       "t": "Es el treinta de enero a las dos de la tarde. Todo se hace por la sede electrónica.",
+       "p": "에스 엘 [뜨레인]따 데 에[네]로 아 라스 도스 데 라 [따르]데. [또]도 세 [아]세 뽀르 라 [세]데 엘렉[뜨로]니까.",
+       "m": "1월 30일 오후 2시예요. 모두 온라인 행정 시스템으로 해요."
+      },
+      {
+       "s": "me",
+       "t": "¿Y la carta de motivación tiene que estar en español o en inglés?",
+       "p": "이 라 [까르]따 데 모띠바[시온] [띠에]네 께 에스[따르] 엔 에스빠[뇰] 오 엔 잉[글레스]?",
+       "m": "지원 동기서는 스페인어로 써야 하나요, 영어로 써야 하나요?",
+       "x": [
+        [
+         "¿Y la tarta de manzana tiene que llevar canela o vainilla?",
+         "이 라 [따르]따 데 만[사]나 [띠에]네 께 예[바르] 까[넬]라 오 바이[니]야?",
+         "사과 파이에는 계피를 넣어야 하나요, 바닐라를 넣어야 하나요?"
+        ],
+        [
+         "¿Y la camiseta del equipo tiene que lavarse del revés?",
+         "이 라 까미[세]따 델 에[끼]뽀 [띠에]네 께 라[바르]세 델 레[베스]?",
+         "팀 유니폼은 뒤집어서 빨아야 하나요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "국제처 직원",
+       "t": "En el idioma de la universidad de destino.",
+       "p": "엔 엘 이[디오]마 데 라 우니베르시[다드] 데 데스[띠]노.",
+       "m": "가려는 대학의 언어로요."
+      }
+     ]
+    },
+    {
+     "title": "엄마와 상의",
+     "sit": "엄마와 교환학생 계획을 이야기해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "엄마",
+       "t": "¿Un año fuera? ¿Y el fútbol? ¿Y el dinero?",
+       "p": "운 [아]뇨 [푸에]라? 이 엘 [풋]볼? 이 엘 디[네]로?",
+       "m": "1년이나 나가 있는다고? 축구는? 돈은?"
+      },
+      {
+       "s": "me",
+       "t": "He mirado las becas y cubren buena parte. Y allí también hay equipos universitarios.",
+       "p": "에 미[라]도 라스 [베]까스 이 [꾸]브렌 [부에]나 [빠르]떼. 이 아[이] 땀[비엔] 아이 에[끼]뽀스 우니베르시[따]리오스.",
+       "m": "장학금을 알아봤는데 꽤 많이 지원돼. 그리고 거기도 대학 팀이 있어.",
+       "x": [
+        [
+         "He mirado el horno y está sucio por dentro. Y allí también hay manchas de grasa.",
+         "에 미[라]도 엘 [오르]노 이 에스[따] [수]시오 뽀르 [덴]뜨로. 이 아[이] 땀[비엔] 아이 [만]차스 데 [그라]사.",
+         "오븐을 봤는데 안이 더러워. 그리고 거기도 기름때가 있어."
+        ],
+        [
+         "He mirado el cielo y va a llover. Y allí también hay nubes negras.",
+         "에 미[라]도 엘 [시엘]로 이 바 아 요[베르]. 이 아[이] 땀[비엔] 아이 [누]베스 [네]그라스.",
+         "하늘을 봤는데 비가 올 거야. 그리고 저기도 먹구름이 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엄마",
+       "t": "Me da un poco de pena, pero es una gran oportunidad.",
+       "p": "메 다 운 [뽀]꼬 데 [뻬]나, [뻬]로 에스 [우]나 그란 오뽀르뚜니[다드].",
+       "m": "좀 서운하긴 한데, 좋은 기회긴 하다."
+      },
+      {
+       "s": "me",
+       "t": "Sería en tercero, así que todavía hay tiempo para prepararlo bien.",
+       "p": "세[리]아 엔 떼르[세]로, 아[시] 께 또다[비]아 아이 [띠엠]뽀 [빠]라 쁘레빠[라르]로 비엔.",
+       "m": "3학년 때니까 아직 잘 준비할 시간이 있어.",
+       "x": [
+        [
+         "Sería en la playa, así que todavía queda crema solar en el armario.",
+         "세[리]아 엔 라 [쁠라]야, 아[시] 께 또다[비]아 [께]다 [끄레]마 솔[라르] 엔 엘 아르[마]리오.",
+         "바닷가니까 아직 옷장에 선크림이 남아 있어."
+        ],
+        [
+         "Sería con arroz, así que todavía queda caldo en la nevera.",
+         "세[리]아 꼰 아[로스], 아[시] 께 또다[비]아 [께]다 [깔]도 엔 라 네[베]라.",
+         "밥이랑 먹을 거니까 아직 냉장고에 육수가 남아 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "엄마",
+       "t": "Bueno, lo hablamos con tu padre esta noche.",
+       "p": "[부에]노, 로 아[블라]모스 꼰 뚜 [빠]드레 [에스]따 [노]체.",
+       "m": "그래, 오늘 밤에 아빠랑 같이 이야기하자."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 15,
+   "theme": "후배에게 축구 기술 가르치기",
+   "scenes": [
+    {
+     "title": "첫 터치",
+     "sit": "유소년 팀 후배에게 공 받는 법을 가르쳐요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "Siempre que recibo, el balón se me va lejos. ¿Qué hago mal?",
+       "p": "[시엠]쁘레 께 레[시]보, 엘 발[론] 세 메 바 [레]호스. 께 [아]고 말?",
+       "m": "공 받을 때마다 공이 멀리 튀어 나가요. 뭘 잘못하는 거예요?"
+      },
+      {
+       "s": "me",
+       "t": "Tienes el pie muy rígido. Amortigua el balón, como si fuera un huevo.",
+       "p": "[띠에]네스 엘 삐에 무이 [리]히도. 아모르[띠]구아 엘 발[론], [꼬]모 시 [푸에]라 운 [우에]보.",
+       "m": "발이 너무 굳어 있어. 공을 달걀이라고 생각하고 부드럽게 받아.",
+       "x": [
+        [
+         "Tienes el pelo muy largo. Córtatelo, que ya llega el verano.",
+         "[띠에]네스 엘 [뻴]로 무이 [라르]고. [꼬르]따뗄로, 께 야 [예]가 엘 베[라]노.",
+         "머리가 너무 길다. 잘라. 곧 여름이야."
+        ],
+        [
+         "Tienes la mochila muy llena. Vacíala, que pesa demasiado.",
+         "[띠에]네스 라 모[칠]라 무이 [예]나. 바[시]알라, 께 [뻬]사 데마[시아]도.",
+         "가방이 너무 꽉 찼다. 좀 비워. 너무 무거워."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "¿Y con qué parte del pie es mejor?",
+       "p": "이 꼰 께 [빠르]떼 델 삐에 에스 메[호르]?",
+       "m": "발 어느 부분으로 받는 게 좋아요?"
+      },
+      {
+       "s": "me",
+       "t": "Con el interior, y mejor con la pierna que está más lejos del rival.",
+       "p": "꼰 엘 인떼[리오르], 이 메[호르] 꼰 라 [삐에르]나 께 에스[따] 마스 [레]호스 델 리[발].",
+       "m": "발 안쪽으로. 그리고 상대 수비랑 먼 쪽 발로 받는 게 좋아.",
+       "x": [
+        [
+         "Con el tenedor, y mejor con el cuchillo que corta más.",
+         "꼰 엘 떼네[도르], 이 메[호르] 꼰 엘 꾸[치]요 께 [꼬르]따 마스.",
+         "포크로. 그리고 더 잘 드는 칼로 하는 게 좋아."
+        ],
+        [
+         "Con el autobús, y mejor con el que para más cerca.",
+         "꼰 엘 아우또[부스], 이 메[호르] 꼰 엘 께 [빠]라 마스 [세르]까.",
+         "버스로. 그리고 더 가까이 서는 버스가 좋아."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "Vale, lo intento. ¡Pásamela!",
+       "p": "[발]레, 로 인[뗀]또. [빠]사멜라!",
+       "m": "알겠어요, 해 볼게요. 패스 주세요!"
+      }
+     ]
+    },
+    {
+     "title": "고개 들기",
+     "sit": "공 받기 전에 주변을 보는 법을 가르쳐요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "Cuando recibo, no sé a quién pasarla. Me quedo en blanco.",
+       "p": "[꾸안]도 레[시]보, 노 세 아 끼엔 빠[사르]라. 메 [께]도 엔 [블랑]꼬.",
+       "m": "공을 받으면 누구한테 패스할지 모르겠어요. 머리가 하얘져요."
+      },
+      {
+       "s": "me",
+       "t": "Antes de recibir, mira por encima del hombro. Así ya sabes dónde están todos.",
+       "p": "[안]떼스 데 레시[비르], [미]라 뽀르 엔[시]마 델 [옴]브로. 아[시] 야 [사]베스 [돈]데 에스[딴] [또]도스.",
+       "m": "받기 전에 어깨 너머로 봐. 그러면 다들 어디 있는지 미리 알 수 있어.",
+       "x": [
+        [
+         "Antes de dormir, mira el móvil un rato. Así ya sabes qué tiempo hará.",
+         "[안]떼스 데 도르[미르], [미]라 엘 [모]빌 운 [라]또. 아[시] 야 [사]베스 께 [띠엠]뽀 아[라].",
+         "자기 전에 휴대폰 좀 봐. 그러면 날씨가 어떨지 미리 알 수 있어."
+        ],
+        [
+         "Antes de comer, lava bien la fruta. Así ya no tiene tierra.",
+         "[안]떼스 데 꼬[메르], [라]바 비엔 라 [프루]따. 아[시] 야 노 [띠에]네 [띠에]라.",
+         "먹기 전에 과일을 잘 씻어. 그러면 흙이 안 묻어 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "¿Como hace Pedri? Siempre parece que tiene ojos en la espalda.",
+       "p": "[꼬]모 [아]세 [뻬]드리? [시엠]쁘레 빠[레]세 께 [띠에]네 [오]호스 엔 라 에스[빨]다.",
+       "m": "페드리처럼요? 항상 등에 눈이 달린 것 같아요."
+      },
+      {
+       "s": "me",
+       "t": "Exacto. Los buenos centrocampistas miran antes de que les llegue el balón.",
+       "p": "엑[삭]또. 로스 [부에]노스 센뜨로깜[삐스]따스 [미]란 [안]떼스 데 께 레스 [예]게 엘 발[론].",
+       "m": "맞아. 좋은 미드필더는 공이 오기 전에 미리 봐.",
+       "x": [
+        [
+         "Exacto. Los buenos cocineros prueban la salsa antes de servirla.",
+         "엑[삭]또. 로스 [부에]노스 꼬시[네]로스 [쁘루에]반 라 [살]사 [안]떼스 데 세르[비르]라.",
+         "맞아. 좋은 요리사는 소스를 내기 전에 맛을 봐."
+        ],
+        [
+         "Exacto. Los buenos conductores miran los espejos antes de girar.",
+         "엑[삭]또. 로스 [부에]노스 꼰둑[또]레스 [미]란 로스 에스[뻬]호스 [안]떼스 데 히[라르].",
+         "맞아. 좋은 운전자는 회전하기 전에 거울을 봐."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "Entonces voy a practicarlo en cada rondo.",
+       "p": "엔[똔]세스 보이 아 쁘락띠[까르]로 엔 [까]다 [론]도.",
+       "m": "그럼 론도 할 때마다 연습할게요."
+      }
+     ]
+    },
+    {
+     "title": "슈팅 연습",
+     "sit": "슈팅이 자꾸 뜨는 후배에게 조언해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "Todos mis tiros se van por encima del larguero.",
+       "p": "[또]도스 미스 [띠]로스 세 반 뽀르 엔[시]마 델 라르[게]로.",
+       "m": "제 슈팅은 다 크로스바 위로 넘어가요."
+      },
+      {
+       "s": "me",
+       "t": "Inclina el cuerpo hacia delante y golpea el centro del balón con el empeine.",
+       "p": "잉[끌리]나 엘 [꾸에르]뽀 [아]시아 델[란]떼 이 골[뻬]아 엘 [센]뜨로 델 발[론] 꼰 엘 엠[뻬이]네.",
+       "m": "몸을 앞으로 숙이고 발등으로 공 가운데를 차.",
+       "x": [
+        [
+         "Inclina la cabeza hacia la ventana y mira si sigue lloviendo.",
+         "잉[끌리]나 라 까[베]사 [아]시아 라 벤[따]나 이 [미]라 시 [시]게 요[비엔]도.",
+         "고개를 창문 쪽으로 기울이고 아직 비가 오는지 봐."
+        ],
+        [
+         "Enciende la luz del pasillo y busca las llaves en el cajón.",
+         "엔[시엔]데 라 루스 델 빠[시]요 이 [부스]까 라스 [야]베스 엔 엘 까[혼].",
+         "복도 불 켜고 서랍에서 열쇠 찾아봐."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "¿Y el pie de apoyo? ¿Dónde lo pongo?",
+       "p": "이 엘 삐에 데 아[뽀]요? [돈]데 로 [뽕]고?",
+       "m": "디딤발은요? 어디에 둬요?"
+      },
+      {
+       "s": "me",
+       "t": "Al lado del balón, apuntando a la portería. Si lo dejas atrás, el tiro sale alto.",
+       "p": "알 [라]도 델 발[론], 아뿐[딴]도 아 라 뽀르떼[리]아. 시 로 [데]하스 아[뜨라스], 엘 [띠]로 [살]레 [알]또.",
+       "m": "공 옆에, 골대 쪽을 향하게. 뒤에 두면 공이 떠.",
+       "x": [
+        [
+         "Al lado del sofá, apuntando a la tele. Si lo dejas atrás, no se ve bien.",
+         "알 [라]도 델 소[파], 아뿐[딴]도 아 라 [뗄]레. 시 로 [데]하스 아[뜨라스], 노 세 베 비엔.",
+         "소파 옆에, TV 쪽을 향하게. 뒤에 두면 잘 안 보여."
+        ],
+        [
+         "Al lado del pan, apuntando a la puerta. Si lo dejas fuera, se pone duro.",
+         "알 [라]도 델 빤, 아뿐[딴]도 아 라 [뿌에르]따. 시 로 [데]하스 [푸에]라, 세 [뽀]네 [두]로.",
+         "빵 옆에, 문 쪽을 향하게. 밖에 두면 딱딱해져."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "¡Ha entrado! Y además, raso.",
+       "p": "아 엔[뜨라]도! 이 아데[마스], [라]소.",
+       "m": "들어갔다! 게다가 낮게 깔렸어요!"
+      }
+     ]
+    },
+    {
+     "title": "실수한 후배 격려",
+     "sit": "미니 게임에서 실수한 후배를 격려해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "He perdido el balón y nos han marcado. Es culpa mía.",
+       "p": "에 뻬르[디]도 엘 발[론] 이 노스 안 마르[까]도. 에스 [꿀]빠 [미]아.",
+       "m": "제가 공 뺏겨서 골 먹었어요. 제 잘못이에요."
+      },
+      {
+       "s": "me",
+       "t": "Todo el mundo falla. Lo importante es lo que haces en la siguiente jugada.",
+       "p": "[또]도 엘 [문]도 [파]야. 로 임뽀르[딴]떼 에스 로 께 [아]세스 엔 라 시[기엔]떼 후[가]다.",
+       "m": "누구나 실수해. 중요한 건 다음 플레이에서 뭘 하느냐야.",
+       "x": [
+        [
+         "Todo el mundo duerme. Lo importante es lo que cenas antes de acostarte.",
+         "[또]도 엘 [문]도 [두에르]메. 로 임뽀르[딴]떼 에스 로 께 [세]나스 [안]떼스 데 아꼬스[따르]떼.",
+         "누구나 잠을 자. 중요한 건 자기 전에 뭘 먹느냐야."
+        ],
+        [
+         "Todo el mundo cocina. Lo importante es lo que compras en el mercado.",
+         "[또]도 엘 [문]도 꼬[시]나. 로 임뽀르[딴]떼 에스 로 께 [꼼]쁘라스 엔 엘 메르[까]도.",
+         "누구나 요리해. 중요한 건 시장에서 뭘 사느냐야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "Pero los demás me miran mal.",
+       "p": "[뻬]로 로스 데[마스] 메 [미]란 말.",
+       "m": "그런데 다른 애들이 저를 안 좋게 봐요."
+      },
+      {
+       "s": "me",
+       "t": "Pues demuéstrales con trabajo que pueden confiar en ti. Presiona y recupera.",
+       "p": "뿌에스 데[무에스]뜨랄레스 꼰 뜨라[바]호 께 [뿌에]덴 꼰[피아르] 엔 띠. 쁘레[시오]나 이 레꾸[뻬]라.",
+       "m": "그럼 열심히 뛰어서 믿어도 된다는 걸 보여 줘. 압박해서 다시 뺏어 와.",
+       "x": [
+        [
+         "Pues demuéstrales con fotos que el hotel tiene piscina. Envíalas al grupo.",
+         "뿌에스 데[무에스]뜨랄레스 꼰 [포]또스 께 엘 오[뗄] [띠에]네 삐스[시]나. 엔[비]알라스 알 [그루]뽀.",
+         "그럼 호텔에 수영장 있다는 걸 사진으로 보여 줘. 단톡방에 보내."
+        ],
+        [
+         "Pues regálales una tarta de chocolate. Seguro que les encanta.",
+         "뿌에스 레[갈]랄레스 [우]나 [따르]따 데 초꼴[라]떼. 세[구]로 께 레스 엥[깐]따.",
+         "그럼 초콜릿 케이크를 선물해. 분명 좋아할 거야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "후배",
+       "t": "Vale. ¡A por ella!",
+       "p": "[발]레. 아 뽀르 [에]야!",
+       "m": "알겠어요. 가 보자!"
+      }
+     ]
+    },
+    {
+     "title": "유소년 코치에게 보고",
+     "sit": "훈련이 끝나고 유소년 코치에게 후배들 상황을 말해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "유소년 코치",
+       "t": "Gracias por echar una mano hoy. ¿Cómo has visto a los chavales?",
+       "p": "[그라]시아스 뽀르 에[차르] [우]나 [마]노 오이. [꼬]모 아스 [비스]또 아 로스 차[발]레스?",
+       "m": "오늘 도와줘서 고마워. 애들 어땠어?"
+      },
+      {
+       "s": "me",
+       "t": "Tienen muchas ganas. Les falta mirar antes de recibir, pero aprenden rápido.",
+       "p": "[띠에]넨 [무]차스 [가]나스. 레스 [팔]따 미[라르] [안]떼스 데 레시[비르], [뻬]로 아[쁘렌]덴 [라]삐도.",
+       "m": "의욕이 넘쳐요. 받기 전에 주변 보는 게 부족하지만 빨리 배워요.",
+       "x": [
+        [
+         "Tienen mucha hambre. Le falta sal a la sopa, pero el pan está bueno.",
+         "[띠에]넨 [무]차 [암]브레. 레 [팔]따 살 아 라 [소]빠, [뻬]로 엘 빤 에스[따] [부에]노.",
+         "엄청 배고파해요. 수프에 소금이 부족하지만 빵은 맛있어요."
+        ],
+        [
+         "Tienen mucho frío. Les falta una manta, pero la calefacción ya funciona.",
+         "[띠에]넨 [무]초 [프리]오. 레스 [팔]따 [우]나 [만]따, [뻬]로 라 깔레팍[시온] 야 푼[시오]나.",
+         "엄청 추워해요. 담요가 부족하지만 난방은 이제 돼요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "유소년 코치",
+       "t": "¿Te animarías a venir todos los jueves?",
+       "p": "떼 아니마[리]아스 아 베[니르] [또]도스 로스 [후에]베스?",
+       "m": "매주 목요일마다 와 볼 생각 있어?"
+      },
+      {
+       "s": "me",
+       "t": "Me encantaría. Además, enseñando también aprendo yo.",
+       "p": "메 엥깐따[리]아. 아데[마스], 엔세[냔]도 땀[비엔] 아[쁘렌]도 요.",
+       "m": "너무 좋아요. 게다가 가르치면서 저도 배워요.",
+       "x": [
+        [
+         "Me encantaría. Además, cocinando me relajo mucho.",
+         "메 엥깐따[리]아. 아데[마스], 꼬시[난]도 메 렐[라]호 [무]초.",
+         "너무 좋아요. 게다가 요리하면 마음이 편해져요."
+        ],
+        [
+         "Me encantaría. Además, nadando se me quita el dolor de espalda.",
+         "메 엥깐따[리]아. 아데[마스], 나[단]도 세 메 [끼]따 엘 돌[로르] 데 에스[빨]다.",
+         "너무 좋아요. 게다가 수영하면 허리 통증이 사라져요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "유소년 코치",
+       "t": "Pues trato hecho. Los chavales se van a alegrar.",
+       "p": "뿌에스 [뜨라]또 [에]초. 로스 차[발]레스 세 반 아 알레[그라르].",
+       "m": "그럼 결정이다. 애들이 좋아하겠다."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 16,
+   "theme": "배틀그라운드 대학 리그 팀 꾸리기",
+   "scenes": [
+    {
+     "title": "팀원 모집",
+     "sit": "마테오와 배그 대학 리그에 나갈 팀원을 모아요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Hay una liga universitaria de PUBG. Nos faltan dos para el squad.",
+       "p": "아이 [우]나 [리]가 우니베르시[따]리아 데 [뻡]지. 노스 [팔]딴 도스 [빠]라 엘 스[꽈드].",
+       "m": "배그 대학 리그가 있대. 스쿼드 하려면 두 명 부족해."
+      },
+      {
+       "s": "me",
+       "t": "Mi compañero de habitación es muy bueno de francotirador. Se lo pregunto.",
+       "p": "미 꼼빠[녜]로 데 아비따[시온] 에스 무이 [부에]노 데 프랑꼬띠라[도르]. 세 로 쁘레[군]또.",
+       "m": "내 룸메이트가 저격 진짜 잘해. 물어볼게.",
+       "x": [
+        [
+         "Mi compañero de habitación cocina muy bien la tortilla. Te la traigo.",
+         "미 꼼빠[녜]로 데 아비따[시온] 꼬[시]나 무이 비엔 라 또르[띠]야. 떼 라 [뜨라이]고.",
+         "내 룸메이트가 토르티야를 진짜 잘 만들어. 갖다줄게."
+        ],
+        [
+         "Mi compañero de habitación ronca muy fuerte. Me compro tapones.",
+         "미 꼼빠[녜]로 데 아비따[시온] [롱]까 무이 [푸에르]떼. 메 [꼼]쁘로 따[뽀]네스.",
+         "내 룸메이트가 코를 엄청 크게 골아. 귀마개 살래."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "¡Genial! ¿Y el cuarto? Necesitamos a alguien que haga de médico y apoyo.",
+       "p": "헤[니알]! 이 엘 [꾸아르]또? 네세시[따]모스 아 [알]기엔 께 [아]가 데 [메]디꼬 이 아[뽀]요.",
+       "m": "좋아! 네 번째는? 힐러랑 서포트 할 사람이 필요해."
+      },
+      {
+       "s": "me",
+       "t": "Pongamos un mensaje en el grupo de la facultad. Seguro que alguien se anima.",
+       "p": "뽕[가]모스 운 멘[사]헤 엔 엘 [그루]뽀 데 라 파꿀[따드]. 세[구]로 께 [알]기엔 세 아[니]마.",
+       "m": "단과대 단톡방에 글 올리자. 분명 누군가 하겠다고 할 거야.",
+       "x": [
+        [
+         "Pongamos una lavadora antes de cenar. Seguro que se seca mañana.",
+         "뽕[가]모스 [우]나 라바[도]라 [안]떼스 데 세[나르]. 세[구]로 께 세 [세]까 마[냐]나.",
+         "저녁 먹기 전에 빨래 돌리자. 분명 내일이면 마를 거야."
+        ],
+        [
+         "Pongamos la mesa en la terraza. Seguro que no llueve.",
+         "뽕[가]모스 라 [메]사 엔 라 떼[라]사. 세[구]로 께 노 [유에]베.",
+         "테라스에 상 차리자. 분명 비 안 올 거야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Lo escribo ahora: \"Se busca jugador o jugadora con buena comunicación\".",
+       "p": "로 에스[끄리]보 아[오]라: \"세 [부스]까 후가[도르] 오 후가[도]라 꼰 [부에]나 꼬무니까[시온]\".",
+       "m": "지금 쓸게. \"소통 잘하는 플레이어 구함.\""
+      }
+     ]
+    },
+    {
+     "title": "트라이아웃",
+     "sit": "지원한 학생과 연습 게임을 하고 이야기해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "지원자",
+       "t": "¿Qué tal lo he hecho? Llevaba tiempo sin jugar.",
+       "p": "께 딸 로 에 [에]초? 예[바]바 [띠엠]뽀 신 후[가르].",
+       "m": "나 어땠어? 한동안 게임 안 했거든."
+      },
+      {
+       "s": "me",
+       "t": "Muy bien. Has cantado todas las posiciones claras y a tiempo. Eso es lo que buscamos.",
+       "p": "무이 비엔. 아스 깐[따]도 [또]다스 라스 뽀시[시오]네스 [끌라]라스 이 아 [띠엠]뽀. [에]소 에스 로 께 부스[까]모스.",
+       "m": "아주 좋았어. 위치를 전부 정확하게, 제때 콜했어. 우리가 찾던 게 그거야.",
+       "x": [
+        [
+         "Muy bien. Has cocinado todas las verduras a tiempo. Eso es lo que buscábamos para la cena.",
+         "무이 비엔. 아스 꼬시[나]도 [또]다스 라스 베르[두]라스 아 [띠엠]뽀. [에]소 에스 로 께 부스[까]바모스 [빠]라 라 [세]나.",
+         "아주 좋았어. 채소를 전부 제때 익혔어. 저녁으로 우리가 찾던 게 그거야."
+        ],
+        [
+         "Muy bien. Has pintado todas las paredes del mismo color. Eso queda elegante.",
+         "무이 비엔. 아스 삔[따]도 [또]다스 라스 빠[레]데스 델 [미스]모 꼴[로르]. [에]소 [께]다 엘레[간]떼.",
+         "아주 좋았어. 벽을 전부 같은 색으로 칠했네. 고급스러워 보여."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "지원자",
+       "t": "Gracias. ¿Y cuándo entrenáis?",
+       "p": "[그라]시아스. 이 [꾸안]도 엔뜨레[나이스]?",
+       "m": "고마워. 연습은 언제 해?"
+      },
+      {
+       "s": "me",
+       "t": "Martes y viernes por la noche, dos horas. Nada de jugar hasta las tantas, que hay clase.",
+       "p": "[마르]떼스 이 [비에르]네스 뽀르 라 [노]체, 도스 [오]라스. [나]다 데 후[가르] [아스]따 라스 [딴]따스, 께 아이 [끌라]세.",
+       "m": "화요일이랑 금요일 밤에 두 시간. 다음 날 수업 있으니까 늦게까지는 안 해.",
+       "x": [
+        [
+         "Martes y viernes por la mañana, en el mercado. Nada de comprar fruta verde, que no madura.",
+         "[마르]떼스 이 [비에르]네스 뽀르 라 마[냐]나, 엔 엘 메르[까]도. [나]다 데 꼼[쁘라르] [프루]따 [베르]데, 께 노 마[두]라.",
+         "화요일이랑 금요일 아침에 시장에서. 덜 익은 과일은 사지 마. 안 익어."
+        ],
+        [
+         "Martes y viernes por la tarde, en la piscina. Nada de tirarse de cabeza, que está prohibido.",
+         "[마르]떼스 이 [비에르]네스 뽀르 라 [따르]데, 엔 라 삐스[시]나. [나]다 데 띠[라르]세 데 까[베]사, 께 에스[따] 쁘로이[비]도.",
+         "화요일이랑 금요일 오후에 수영장에서. 머리부터 뛰어들지 마. 금지야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "지원자",
+       "t": "Perfecto, me apunto.",
+       "p": "뻬르[펙]또, 메 아[뿐]또.",
+       "m": "좋아, 할게."
+      }
+     ]
+    },
+    {
+     "title": "역할 정하기",
+     "sit": "첫 연습 전에 팀 역할을 정해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "룸메이트",
+       "t": "Yo de francotirador, eso está claro. ¿Quién da las órdenes?",
+       "p": "요 데 프랑꼬띠라[도르], [에]소 에스[따] [끌라]로. 끼엔 다 라스 [오르]데네스?",
+       "m": "나는 저격수, 그건 확실하고. 오더는 누가 해?"
+      },
+      {
+       "s": "me",
+       "t": "Si os parece bien, las doy yo. Decido dónde caemos y cuándo rotamos.",
+       "p": "시 오스 빠[레]세 비엔, 라스 도이 요. 데[시]도 [돈]데 까[에]모스 이 [꾸안]도 로[따]모스.",
+       "m": "괜찮으면 내가 할게. 어디 내릴지, 언제 이동할지 정할게.",
+       "x": [
+        [
+         "Si os parece bien, friego yo. Dejo los platos secándose en la ventana.",
+         "시 오스 빠[레]세 비엔, [프리에]고 요. [데]호 로스 [쁠라]또스 세[깐]도세 엔 라 벤[따]나.",
+         "괜찮으면 내가 설거지할게. 접시는 창가에 말려 둘게."
+        ],
+        [
+         "Si os parece bien, cuelgo yo el cuadro. Queda mejor encima del sofá.",
+         "시 오스 빠[레]세 비엔, [꾸엘]고 요 엘 [꾸아]드로. [께]다 메[호르] 엔[시]마 델 소[파].",
+         "괜찮으면 내가 그림 걸게. 소파 위에 거는 게 더 예뻐."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Vale, y yo voy de entrada, el primero en entrar en las casas.",
+       "p": "[발]레, 이 요 보이 데 엔[뜨라]다, 엘 쁘리[메]로 엔 엔[뜨라르] 엔 라스 [까]사스.",
+       "m": "좋아, 나는 돌격. 건물에 제일 먼저 들어갈게."
+      },
+      {
+       "s": "me",
+       "t": "Perfecto. Y nuestro cuarto miembro hace de apoyo con humo y botiquines.",
+       "p": "뻬르[펙]또. 이 [누에스]뜨로 [꾸아르]또 [미엠]브로 [아]세 데 아[뽀]요 꼰 [우]모 이 보띠[끼]네스.",
+       "m": "좋아. 그리고 네 번째 멤버는 연막이랑 구급상자로 서포트하고.",
+       "x": [
+        [
+         "Perfecto. Y nuestro vecino del cuarto riega las plantas del portal.",
+         "뻬르[펙]또. 이 [누에스]뜨로 베[시]노 델 [꾸아르]또 [리에]가 라스 [쁠란]따스 델 뽀르[딸].",
+         "좋아. 그리고 4층 이웃은 현관 화분에 물 주고."
+        ],
+        [
+         "Perfecto. Y nuestro perro hace de alarma cuando llega el cartero.",
+         "뻬르[펙]또. 이 [누에스]뜨로 [뻬]로 [아]세 데 알[라르]마 [꾸안]도 [예]가 엘 까르[떼]로.",
+         "좋아. 그리고 우리 개는 집배원이 오면 알람 역할을 하고."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "룸메이트",
+       "t": "Suena a equipo de verdad. ¡A por la liga!",
+       "p": "[수에]나 아 에[끼]뽀 데 베르[다드]. 아 뽀르 라 [리]가!",
+       "m": "진짜 팀 같다. 리그 가 보자!"
+      }
+     ]
+    },
+    {
+     "title": "첫 연습 경기",
+     "sit": "연습 경기 중에 오더를 내려요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "¡La zona se está cerrando! ¿Rotamos ya o esperamos?",
+       "p": "라 [소]나 세 에스[따] 세[란]도! 로[따]모스 야 오 에스뻬[라]모스?",
+       "m": "자기장 줄어든다! 지금 이동해, 기다려?"
+      },
+      {
+       "s": "me",
+       "t": "Rotamos ya por el norte, pegados a las rocas. No corráis por campo abierto.",
+       "p": "로[따]모스 야 뽀르 엘 [노르]떼, 뻬[가]도스 아 라스 [로]까스. 노 꼬[라이스] 뽀르 [깜]뽀 아[비에르]또.",
+       "m": "지금 북쪽으로 이동해, 바위에 붙어서. 개활지로 뛰지 마.",
+       "x": [
+        [
+         "Damos la vuelta al colchón cada mes, así no se hunde. No saltéis encima.",
+         "[다]모스 라 [부엘]따 알 꼴[촌] [까]다 메스, 아[시] 노 세 [운]데. 노 살[떼이스] 엔[시]마.",
+         "매트리스는 매달 뒤집자. 그래야 안 꺼져. 위에서 뛰지 마."
+        ],
+        [
+         "Giramos a la derecha en la rotonda y cogemos la autopista. No toméis la salida dos.",
+         "히[라]모스 아 라 데[레]차 엔 라 로[똔]다 이 꼬[헤]모스 라 아우또[삐스]따. 노 또[메이스] 라 살[리]다 도스.",
+         "로터리에서 오른쪽으로 돌아서 고속도로 타자. 2번 출구로 나가지 마."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "룸메이트",
+       "t": "¡Squad enemigo en la casa de dos pisos, a las tres!",
+       "p": "스[꽈드] 에네[미]고 엔 라 [까]사 데 도스 [삐]소스, 아 라스 뜨레스!",
+       "m": "3시 방향 2층집에 적 스쿼드!"
+      },
+      {
+       "s": "me",
+       "t": "Humo delante de la casa y rodeamos por la izquierda. ¡Que nadie se separe!",
+       "p": "[우]모 델[란]떼 데 라 [까]사 이 로데[아]모스 뽀르 라 이스[끼에르]다. 께 [나]디에 세 세[빠]레!",
+       "m": "집 앞에 연막 치고 왼쪽으로 돌아가. 아무도 떨어지지 마!",
+       "x": [
+        [
+         "Humo en la cocina y abrimos la ventana. ¡Se ha quemado la pizza!",
+         "[우]모 엔 라 꼬[시]나 이 아[브리]모스 라 벤[따]나. 세 아 께[마]도 라 [삐]차!",
+         "부엌에 연기가 나, 창문 열자. 피자 탔어!"
+        ],
+        [
+         "Flores delante de la casa y las regamos por la tarde. ¡Qué bonito queda!",
+         "[플로]레스 델[란]떼 데 라 [까]사 이 라스 레[가]모스 뽀르 라 [따르]데. 께 보[니]또 [께]다!",
+         "집 앞에 꽃 심고 오후에 물 주자. 정말 예쁘다!"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "¡Bien jugado! Último squad y ganamos.",
+       "p": "비엔 후[가]도! [울]띠모 스[꽈드] 이 가[나]모스.",
+       "m": "잘했어! 마지막 스쿼드만 잡으면 이긴다."
+      }
+     ]
+    },
+    {
+     "title": "리그 등록",
+     "sit": "리그 운영자에게 팀 등록 방법을 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "리그 운영자",
+       "t": "Para inscribiros necesito el nombre del equipo y los cuatro jugadores.",
+       "p": "[빠]라 인스끄리[비]로스 네세[시]또 엘 [놈]브레 델 에[끼]뽀 이 로스 [꾸아]뜨로 후가[도]레스.",
+       "m": "등록하려면 팀 이름이랑 선수 네 명이 필요해요."
+      },
+      {
+       "s": "me",
+       "t": "El equipo se llama \"Los Galácticos del Campus\". Ahora le paso los nombres.",
+       "p": "엘 에[끼]뽀 세 [야]마 \"로스 갈[락]띠꼬스 델 [깜]뿌스\". 아[오]라 레 [빠]소 로스 [놈]브레스.",
+       "m": "팀 이름은 '캠퍼스 갈락티코스'예요. 지금 이름들 보내 드릴게요.",
+       "x": [
+        [
+         "El pastel se llama \"Selva Negra\". Ahora le paso la receta.",
+         "엘 빠스[뗄] 세 [야]마 \"[셀]바 [네]그라\". 아[오]라 레 [빠]소 라 레[세]따.",
+         "그 케이크 이름은 '블랙 포레스트'예요. 지금 레시피 보내 드릴게요."
+        ],
+        [
+         "El perro se llama Toby. Ahora le paso una foto.",
+         "엘 [뻬]로 세 [야]마 [또]비. 아[오]라 레 [빠]소 [우]나 [포]또.",
+         "개 이름은 토비예요. 지금 사진 보내 드릴게요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "리그 운영자",
+       "t": "Perfecto. Las partidas oficiales son los domingos por la tarde, en directo.",
+       "p": "뻬르[펙]또. 라스 빠르[띠]다스 오피[시알]레스 손 로스 도[밍]고스 뽀르 라 [따르]데, 엔 디[렉]또.",
+       "m": "좋아요. 공식 경기는 일요일 오후에 생중계로 해요."
+      },
+      {
+       "s": "me",
+       "t": "¿Podemos tener un suplente por si alguien se pone enfermo?",
+       "p": "뽀[데]모스 떼[네르] 운 수[쁠렌]떼 뽀르 시 [알]기엔 세 [뽀]네 엔[페르]모?",
+       "m": "누가 아플 때를 대비해서 교체 선수 한 명 둘 수 있나요?",
+       "x": [
+        [
+         "¿Podemos tener un perro por si alguien entra en casa?",
+         "뽀[데]모스 떼[네르] 운 [뻬]로 뽀르 시 [알]기엔 [엔]뜨라 엔 [까]사?",
+         "누가 집에 들어올 때를 대비해서 개를 키워도 되나요?"
+        ],
+        [
+         "¿Podemos llevar un paraguas por si llueve en la boda?",
+         "뽀[데]모스 예[바르] 운 빠[라]구아스 뽀르 시 [유에]베 엔 라 [보]다?",
+         "결혼식 때 비 올까 봐 우산 가져가도 되나요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "리그 운영자",
+       "t": "Sí, uno como máximo. Y recordad: respeto en el chat, o hay sanción.",
+       "p": "시, [우]노 [꼬]모 [막]시모. 이 레꼬르[다드]: 레스[뻬]또 엔 엘 찻, 오 아이 산[시온].",
+       "m": "네, 최대 한 명이요. 그리고 기억하세요. 채팅에서 예의 안 지키면 제재가 있어요."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 17,
+   "theme": "해외 축구 리그 비교 토론",
+   "scenes": [
+    {
+     "title": "프리미어리그 대 라리가",
+     "sit": "마테오와 어느 리그가 최고인지 토론해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Para mí la Premier es la mejor liga: cualquiera puede ganar a cualquiera.",
+       "p": "[빠]라 미 라 [쁘레]미에르 에스 라 메[호르] [리]가: 꾸알[끼에]라 [뿌에]데 가[나르] 아 꾸알[끼에]라.",
+       "m": "나한텐 프리미어리그가 최고야. 누구든 누구를 이길 수 있잖아."
+      },
+      {
+       "s": "me",
+       "t": "En la intensidad estoy de acuerdo, pero en LaLiga hay más técnica y más paciencia con el balón.",
+       "p": "엔 라 인뗀시[다드] 에스[또이] 데 아[꾸에르]도, [뻬]로 엔 라 [리]가 아이 마스 [떽]니까 이 마스 빠[시엔]시아 꼰 엘 발[론].",
+       "m": "강도는 동의해. 그런데 라리가는 기술이 더 좋고 공을 더 차분하게 다뤄.",
+       "x": [
+        [
+         "En la receta estoy de acuerdo, pero a la tortilla hay que ponerle más cebolla.",
+         "엔 라 레[세]따 에스[또이] 데 아[꾸에르]도, [뻬]로 아 라 또르[띠]야 아이 께 뽀[네르]레 마스 세[보]야.",
+         "레시피는 동의해. 그런데 토르티야엔 양파를 더 넣어야 해."
+        ],
+        [
+         "En la hora estoy de acuerdo, pero al cine hay que llegar antes.",
+         "엔 라 [오]라 에스[또이] 데 아[꾸에르]도, [뻬]로 알 [시]네 아이 께 예[가르] [안]떼스.",
+         "시간은 동의해. 그런데 영화관엔 더 일찍 가야 해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Ya, pero ¿cuántos equipos de LaLiga pueden ganar la liga de verdad?",
+       "p": "야, [뻬]로 [꾸안]또스 에[끼]뽀스 데 라 [리]가 [뿌에]덴 가[나르] 라 [리]가 데 베르[다드]?",
+       "m": "그래도 라리가에서 진짜 우승할 수 있는 팀이 몇이나 돼?"
+      },
+      {
+       "s": "me",
+       "t": "Pocos, eso es verdad. Es su punto débil, aunque el Madrid y el Barça siempre compiten en Europa.",
+       "p": "[뽀]꼬스, [에]소 에스 베르[다드]. 에스 수 [뿐]또 [데]빌, [아웅]께 엘 마[드리드] 이 엘 [바르]사 [시엠]쁘레 꼼[삐]뗀 엔 에우[로]빠.",
+       "m": "적지, 그건 맞아. 그게 약점이야. 그래도 레알이랑 바르사는 유럽에서 늘 경쟁력 있잖아.",
+       "x": [
+        [
+         "Pocos, eso es verdad. Es la parte cara del menú, aunque los postres son caseros.",
+         "[뽀]꼬스, [에]소 에스 베르[다드]. 에스 라 [빠르]떼 [까]라 델 메[누], [아웅]께 로스 [뽀스]뜨레스 손 까[세]로스.",
+         "적지, 그건 맞아. 그게 메뉴에서 비싼 부분이야. 그래도 디저트는 수제야."
+        ],
+        [
+         "Pocos, eso es verdad. Es la parte vieja de la ciudad, aunque las calles están limpias.",
+         "[뽀]꼬스, [에]소 에스 베르[다드]. 에스 라 [빠르]떼 [비에]하 데 라 시우[다드], [아웅]께 라스 [까]예스 에스[딴] [림]삐아스.",
+         "적지, 그건 맞아. 그게 도시의 구시가지야. 그래도 거리는 깨끗해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Vale, empate técnico. Pero los estadios ingleses suenan distinto.",
+       "p": "[발]레, 엠[빠]떼 [떽]니꼬. [뻬]로 로스 에스[따]디오스 잉[글레]세스 [수에]난 디스[띤]또.",
+       "m": "좋아, 무승부로 하자. 그래도 잉글랜드 경기장은 소리가 달라."
+      }
+     ]
+    },
+    {
+     "title": "분데스리가 분위기",
+     "sit": "독일에서 온 유학생과 분데스리가 이야기를 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "독일 유학생",
+       "t": "En Alemania las entradas son baratas y los estadios están siempre llenos.",
+       "p": "엔 알레[마]니아 라스 엔[뜨라]다스 손 바[라]따스 이 로스 에스[따]디오스 에스[딴] [시엠]쁘레 [예]노스.",
+       "m": "독일은 표가 싸고 경기장이 늘 꽉 차."
+      },
+      {
+       "s": "me",
+       "t": "Eso me encanta. Aquí algunas entradas cuestan tanto que muchos jóvenes no pueden ir.",
+       "p": "[에]소 메 엥[깐]따. 아[끼] 알[구]나스 엔[뜨라]다스 [꾸에스]딴 [딴]또 께 [무]초스 [호]베네스 노 [뿌에]덴 이르.",
+       "m": "그거 정말 좋다. 여기는 어떤 표는 너무 비싸서 젊은 사람들이 많이 못 가.",
+       "x": [
+        [
+         "Eso me encanta. Aquí algunas tiendas cierran tan pronto que no da tiempo a comprar.",
+         "[에]소 메 엥[깐]따. 아[끼] 알[구]나스 [띠엔]다스 [시에]란 딴 [쁘론]또 께 노 다 [띠엠]뽀 아 꼼[쁘라르].",
+         "그거 정말 좋다. 여기는 어떤 가게는 너무 일찍 닫아서 살 시간이 없어."
+        ],
+        [
+         "Eso me encanta. Aquí algunos pisos son tan pequeños que no cabe ni una mesa.",
+         "[에]소 메 엥[깐]따. 아[끼] 알[구]노스 [삐]소스 손 딴 뻬[께]뇨스 께 노 [까]베 니 [우]나 [메]사.",
+         "그거 정말 좋다. 여기는 어떤 집은 너무 좁아서 식탁 하나도 안 들어가."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "독일 유학생",
+       "t": "Además, allí han salido muchos talentos jóvenes, como Wirtz.",
+       "p": "아데[마스], 아[이] 안 살[리]도 [무]초스 딸[렌]또스 [호]베네스, [꼬]모 비르츠.",
+       "m": "게다가 거기서 젊은 재능이 많이 나왔어. 비르츠처럼."
+      },
+      {
+       "s": "me",
+       "t": "Wirtz es mi jugador favorito. Ve pases que nadie más ve.",
+       "p": "비르츠 에스 미 후가[도르] 파보[리]또. 베 [빠]세스 께 [나]디에 마스 베.",
+       "m": "비르츠는 내가 제일 좋아하는 선수야. 아무도 못 보는 패스를 봐.",
+       "x": [
+        [
+         "El martes es mi día favorito. Tengo clases que nadie más tiene.",
+         "엘 [마르]떼스 에스 미 [디]아 파보[리]또. [뗑]고 [끌라]세스 께 [나]디에 마스 [띠에]네.",
+         "화요일은 내가 제일 좋아하는 요일이야. 나만 듣는 수업이 있어."
+        ],
+        [
+         "El azul es mi color favorito. Tengo camisetas que nadie más tiene.",
+         "엘 아[술] 에스 미 꼴[로르] 파보[리]또. [뗑]고 까미[세]따스 께 [나]디에 마스 [띠에]네.",
+         "파란색은 내가 제일 좋아하는 색이야. 나만 가진 티셔츠가 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "독일 유학생",
+       "t": "Y Bellingham también se hizo grande en la Bundesliga antes de dar el salto.",
+       "p": "이 [벨]링암 땀[비엔] 세 [이]소 [그란]데 엔 라 분데스[리]가 [안]떼스 데 다르 엘 [살]또.",
+       "m": "벨링엄도 더 큰 무대로 가기 전에 분데스리가에서 성장했지."
+      }
+     ]
+    },
+    {
+     "title": "수업 토론",
+     "sit": "스포츠 경영 수업에서 리그 수입에 대해 의견을 말해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "교수님",
+       "t": "¿Por qué creen que la Premier ingresa mucho más que otras ligas?",
+       "p": "뽀르 께 [끄레]엔 께 라 [쁘레]미에르 잉[그레]사 [무]초 마스 께 [오]뜨라스 [리]가스?",
+       "m": "왜 프리미어리그가 다른 리그보다 수입이 훨씬 많다고 생각해요?"
+      },
+      {
+       "s": "me",
+       "t": "En mi opinión, por los derechos de televisión. Se ve en todo el mundo, también en Asia.",
+       "p": "엔 미 오삐[니온], 뽀르 로스 데[레]초스 데 뗄레비[시온]. 세 베 엔 [또]도 엘 [문]도, 땀[비엔] 엔 [아]시아.",
+       "m": "제 생각엔 중계권 때문이에요. 전 세계에서, 아시아에서도 봐요.",
+       "x": [
+        [
+         "En mi opinión, por la sopa de verduras. Se hace en todo el país, también en verano.",
+         "엔 미 오삐[니온], 뽀르 라 [소]빠 데 베르[두]라스. 세 [아]세 엔 [또]도 엘 빠[이스], 땀[비엔] 엔 베[라]노.",
+         "제 생각엔 채소 수프 때문이에요. 전국에서, 여름에도 만들어요."
+        ],
+        [
+         "En mi opinión, por el tráfico del centro. Hay atascos todo el día, también los domingos.",
+         "엔 미 오삐[니온], 뽀르 엘 [뜨라]피꼬 델 [센]뜨로. 아이 아[따스]꼬스 [또]도 엘 [디]아, 땀[비엔] 로스 도[밍]고스.",
+         "제 생각엔 시내 교통 때문이에요. 하루 종일, 일요일에도 막혀요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "교수님",
+       "t": "Bien. ¿Y qué consecuencias tiene eso para las demás ligas?",
+       "p": "비엔. 이 께 꼰세[꾸엔]시아스 [띠에]네 [에]소 [빠]라 라스 데[마스] [리]가스?",
+       "m": "좋아요. 그게 다른 리그에는 어떤 결과를 가져오죠?"
+      },
+      {
+       "s": "me",
+       "t": "Que muchos jugadores se van a Inglaterra, porque los clubes pueden pagar más.",
+       "p": "께 [무]초스 후가[도]레스 세 반 아 잉글라[떼]라, [뽀르]께 로스 [끌루]베스 [뿌에]덴 빠[가르] 마스.",
+       "m": "많은 선수들이 잉글랜드로 가요. 구단들이 돈을 더 많이 줄 수 있으니까요.",
+       "x": [
+        [
+         "Que muchos turistas se van a la playa, porque en julio hace más calor.",
+         "께 [무]초스 뚜[리스]따스 세 반 아 라 [쁠라]야, [뽀르]께 엔 [훌]리오 [아]세 마스 깔[로르].",
+         "많은 관광객이 바다로 가요. 7월엔 더 더우니까요."
+        ],
+        [
+         "Que muchas tiendas abren más tarde, porque los dueños están de vacaciones.",
+         "께 [무]차스 [띠엔]다스 [아]브렌 마스 [따르]데, [뽀르]께 로스 [두에]뇨스 에스[딴] 데 바까[시오]네스.",
+         "많은 가게가 늦게 열어요. 주인들이 휴가 중이니까요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "교수님",
+       "t": "Exacto. Es un buen punto de partida para su ensayo.",
+       "p": "엑[삭]또. 에스 운 부엔 [뿐]또 데 빠르[띠]다 [빠]라 수 엔[사]요.",
+       "m": "정확해요. 에세이 출발점으로 좋네요."
+      }
+     ]
+    },
+    {
+     "title": "꿈의 리그",
+     "sit": "루시아와 어느 리그에서 뛰고 싶은지 이야기해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Si fueras profesional, ¿en qué liga te gustaría jugar?",
+       "p": "시 [푸에]라스 쁘로페시오[날], 엔 께 [리]가 떼 구스따[리]아 후[가르]?",
+       "m": "네가 프로라면 어느 리그에서 뛰고 싶어?"
+      },
+      {
+       "s": "me",
+       "t": "En LaLiga, sin duda. El juego de toque encaja más con mi forma de jugar.",
+       "p": "엔 라 [리]가, 신 [두]다. 엘 [후에]고 데 [또]께 엥[까]하 마스 꼰 미 [포르]마 데 후[가르].",
+       "m": "당연히 라리가. 패스 위주 축구가 내 플레이 방식이랑 더 맞아.",
+       "x": [
+        [
+         "En la cocina, sin duda. El horno nuevo calienta más rápido.",
+         "엔 라 꼬[시]나, 신 [두]다. 엘 [오르]노 [누에]보 깔[리엔]따 마스 [라]삐도.",
+         "당연히 부엌. 새 오븐이 더 빨리 데워져."
+        ],
+        [
+         "En el sofá, sin duda. La manta nueva abriga más.",
+         "엔 엘 소[파], 신 [두]다. 라 [만]따 [누에]바 아[브리]가 마스.",
+         "당연히 소파. 새 담요가 더 따뜻해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¿Y no te tentaría la Premier, con tanto dinero y tanta afición?",
+       "p": "이 노 떼 뗀따[리]아 라 [쁘레]미에르, 꼰 [딴]또 디[네]로 이 [딴]따 아피[시온]?",
+       "m": "돈도 많고 팬도 많은 프리미어리그는 끌리지 않아?"
+      },
+      {
+       "s": "me",
+       "t": "Claro que sí, pero allí el ritmo es brutal. Tendría que ganar mucha fuerza.",
+       "p": "[끌라]로 께 시, [뻬]로 아[이] 엘 [릿]모 에스 브루[딸]. 뗀[드리]아 께 가[나르] [무]차 [푸에르]사.",
+       "m": "당연히 끌리지. 그런데 거기는 템포가 엄청나. 힘을 많이 길러야 할 거야.",
+       "x": [
+        [
+         "Claro que sí, pero allí el pan es caro. Tendría que comprarlo en el súper.",
+         "[끌라]로 께 시, [뻬]로 아[이] 엘 빤 에스 [까]로. 뗀[드리]아 께 꼼[쁘라르]로 엔 엘 [수]뻬르.",
+         "당연하지. 그런데 거기는 빵이 비싸. 마트에서 사야 할 거야."
+        ],
+        [
+         "Claro que sí, pero allí se va mucho la luz. Tendría que comprar velas.",
+         "[끌라]로 께 시, [뻬]로 아[이] 세 바 [무]초 라 루스. 뗀[드리]아 께 꼼[쁘라르] [벨]라스.",
+         "당연하지. 그런데 거기는 정전이 잦아. 초를 사야 할 거야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Pues al gimnasio, que soñar es gratis.",
+       "p": "뿌에스 알 힘[나]시오, 께 소[냐르] 에스 [그라]띠스.",
+       "m": "그럼 헬스장 가. 꿈꾸는 건 공짜잖아."
+      }
+     ]
+    },
+    {
+     "title": "토론 마무리",
+     "sit": "토론 동아리에서 자기 입장을 정리해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "사회자",
+       "t": "Para terminar, ¿puedes resumir tu postura en una frase?",
+       "p": "[빠]라 떼르미[나르], [뿌에]데스 레수[미르] 뚜 뽀스[뚜]라 엔 [우]나 [프라]세?",
+       "m": "마지막으로 네 입장을 한 문장으로 정리해 줄래?"
+      },
+      {
+       "s": "me",
+       "t": "No hay una liga mejor: cada una ofrece algo distinto, ya sea intensidad, técnica o ambiente.",
+       "p": "노 아이 [우]나 [리]가 메[호르]: [까]다 [우]나 오[프레]세 [알]고 디스[띤]또, 야 [세]아 인뗀시[다드], [떽]니까 오 암[비엔]떼.",
+       "m": "최고의 리그는 없어. 각자 다른 걸 줘. 강도든, 기술이든, 분위기든.",
+       "x": [
+        [
+         "No hay una sopa mejor: cada una lleva algo distinto, ya sean fideos, arroz o verduras.",
+         "노 아이 [우]나 [소]빠 메[호르]: [까]다 [우]나 [예]바 [알]고 디스[띤]또, 야 [세]안 피[데]오스, 아[로스] 오 베르[두]라스.",
+         "최고의 수프는 없어. 각자 다른 게 들어가. 면이든, 쌀이든, 채소든."
+        ],
+        [
+         "No hay un autobús mejor: cada uno para en un sitio distinto, ya sea el centro, la playa o la estación.",
+         "노 아이 운 아우또[부스] 메[호르]: [까]다 [우]노 [빠]라 엔 운 [시]띠오 디스[띤]또, 야 [세]아 엘 [센]뜨로, 라 [쁠라]야 오 라 에스따[시온].",
+         "최고의 버스는 없어. 각자 다른 곳에 서. 시내든, 바다든, 역이든."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "사회자",
+       "t": "Respuesta muy diplomática. Pero si tuvieras que elegir una para ver cada fin de semana...",
+       "p": "레스[뿌에스]따 무이 디쁠로[마]띠까. [뻬]로 시 뚜[비에]라스 께 엘레[히르] [우]나 [빠]라 베르 [까]다 핀 데 세[마]나...",
+       "m": "아주 외교적인 대답이네. 그래도 주말마다 볼 리그 하나를 골라야 한다면..."
+      },
+      {
+       "s": "me",
+       "t": "Entonces la Premier, por el ambiente. Pero que no se entere mi equipo de LaLiga.",
+       "p": "엔[똔]세스 라 [쁘레]미에르, 뽀르 엘 암[비엔]떼. [뻬]로 께 노 세 엔[떼]레 미 에[끼]뽀 데 라 [리]가.",
+       "m": "그럼 프리미어리그. 분위기 때문에. 그래도 내가 응원하는 라리가 팀한텐 비밀이야.",
+       "x": [
+        [
+         "Entonces el lunes, por la mañana. Pero que no se entere mi jefe de la oficina.",
+         "엔[똔]세스 엘 [루]네스, 뽀르 라 마[냐]나. [뻬]로 께 노 세 엔[떼]레 미 [헤]페 데 라 오피[시]나.",
+         "그럼 월요일 아침. 그래도 사무실 상사한텐 비밀이야."
+        ],
+        [
+         "Entonces la pizza, por el queso. Pero que no se entere mi médico de cabecera.",
+         "엔[똔]세스 라 [삐]차, 뽀르 엘 [께]소. [뻬]로 께 노 세 엔[떼]레 미 [메]디꼬 데 까베[세]라.",
+         "그럼 피자. 치즈 때문에. 그래도 주치의 선생님한텐 비밀이야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "사회자",
+       "t": "¡Jaja! Tu secreto está a salvo con nosotros.",
+       "p": "하[하]! 뚜 세[끄레]또 에스[따] 아 [살]보 꼰 노[소]뜨로스.",
+       "m": "하하! 네 비밀은 우리가 지켜 줄게."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 18,
+   "theme": "선수의 은퇴 이야기(아자르)",
+   "scenes": [
+    {
+     "title": "은퇴 소식 돌아보기",
+     "sit": "마테오와 아자르의 은퇴 영상을 보며 이야기해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "¿Te acuerdas de cuando Hazard anunció que se retiraba, en dos mil veintitrés?",
+       "p": "떼 아[꾸에르]다스 데 [꾸안]도 아[사]르 아눈[시오] 께 세 레띠[라]바, 엔 도스 밀 베인띠[뜨레스]?",
+       "m": "아자르가 2023년에 은퇴한다고 발표했던 거 기억나?"
+      },
+      {
+       "s": "me",
+       "t": "Claro. Solo tenía treinta y dos años. Me dio muchísima pena.",
+       "p": "[끌라]로. [솔]로 떼[니]아 [뜨레인]따 이 도스 [아]뇨스. 메 디오 무[치]시마 [뻬]나.",
+       "m": "당연하지. 겨우 서른두 살이었잖아. 너무 아쉬웠어.",
+       "x": [
+        [
+         "Claro. Solo tenía tres euros en el bolsillo. Me compré un zumo.",
+         "[끌라]로. [솔]로 떼[니]아 뜨레스 [에우]로스 엔 엘 볼[시]요. 메 꼼[쁘레] 운 [수]모.",
+         "당연하지. 주머니에 3유로밖에 없었어. 주스 하나 사 먹었어."
+        ],
+        [
+         "Claro. Solo tenía una camiseta limpia. Me la puse dos días.",
+         "[끌라]로. [솔]로 떼[니]아 [우]나 까미[세]따 [림]삐아. 메 라 [뿌]세 도스 [디]아스.",
+         "당연하지. 깨끗한 티셔츠가 하나밖에 없었어. 이틀 동안 입었어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "En el Chelsea era imparable. Regateaba a tres jugadores como si nada.",
+       "p": "엔 엘 [첼]시 [에]라 임빠[라]블레. 레가떼[아]바 아 뜨레스 후가[도]레스 [꼬]모 시 [나]다.",
+       "m": "첼시에서는 막을 수가 없었어. 세 명을 아무렇지 않게 제쳤지."
+      },
+      {
+       "s": "me",
+       "t": "Por eso es uno de mis jugadores favoritos. Tenía el centro de gravedad bajísimo.",
+       "p": "뽀르 [에]소 에스 [우]노 데 미스 후가[도]레스 파보[리]또스. 떼[니]아 엘 [센]뜨로 데 그라베[다드] 바[히]시모.",
+       "m": "그래서 내가 제일 좋아하는 선수 중 하나야. 무게 중심이 엄청 낮았어.",
+       "x": [
+        [
+         "Por eso es uno de mis platos favoritos. Tiene una salsa buenísima.",
+         "뽀르 [에]소 에스 [우]노 데 미스 [쁠라]또스 파보[리]또스. [띠에]네 [우]나 [살]사 부에[니]시마.",
+         "그래서 내가 제일 좋아하는 요리 중 하나야. 소스가 정말 맛있어."
+        ],
+        [
+         "Por eso es una de mis calles favoritas. Tiene tiendas muy bonitas.",
+         "뽀르 [에]소 에스 [우]나 데 미스 [까]예스 파보[리]따스. [띠에]네 [띠엔]다스 무이 보[니]따스.",
+         "그래서 내가 제일 좋아하는 거리 중 하나야. 예쁜 가게가 많아."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Y luego en el Madrid las lesiones no le dejaron brillar. Qué rabia.",
+       "p": "이 [루에]고 엔 엘 마[드리드] 라스 레[시오]네스 노 레 데[하]론 브리[야르]. 께 [라]비아.",
+       "m": "그런데 레알에서는 부상 때문에 빛나지 못했지. 너무 아까워."
+      }
+     ]
+    },
+    {
+     "title": "부상과 은퇴",
+     "sit": "스포츠 의학 수업 후 선배와 부상 이야기를 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "선배",
+       "t": "En clase hemos visto que muchas carreras terminan antes de tiempo por lesiones de tobillo.",
+       "p": "엔 [끌라]세 [에]모스 [비스]또 께 [무]차스 까[레]라스 떼르[미]난 [안]떼스 데 [띠엠]뽀 뽀르 레[시오]네스 데 또[비]요.",
+       "m": "수업에서 보니까 발목 부상 때문에 선수 생활이 일찍 끝나는 경우가 많대."
+      },
+      {
+       "s": "me",
+       "t": "Como la de Hazard. Se lesionó el tobillo varias veces y nunca volvió a ser el mismo.",
+       "p": "[꼬]모 라 데 아[사]르. 세 레시오[노] 엘 또[비]요 [바]리아스 [베]세스 이 [눙]까 볼[비오] 아 세르 엘 [미스]모.",
+       "m": "아자르처럼. 발목을 여러 번 다쳤고 예전 모습으로 돌아오지 못했어.",
+       "x": [
+        [
+         "Como la de mi abuela. Se compró un móvil y nunca aprendió a usarlo.",
+         "[꼬]모 라 데 미 아[부엘]라. 세 꼼[쁘로] 운 [모]빌 이 [눙]까 아쁘렌[디오] 아 우[사르]로.",
+         "우리 할머니처럼. 휴대폰을 사셨는데 끝내 쓰는 법을 못 익히셨어."
+        ],
+        [
+         "Como la de mi primo. Se cortó el pelo y nunca volvió a esa peluquería.",
+         "[꼬]모 라 데 미 [쁘리]모. 세 꼬르[또] 엘 [뻴]로 이 [눙]까 볼[비오] 아 [에]사 뻴루께[리]아.",
+         "내 사촌처럼. 머리를 자르고 다시는 그 미용실에 안 갔어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "선배",
+       "t": "Por eso la prevención es tan importante: fuerza, descanso y escuchar al cuerpo.",
+       "p": "뽀르 [에]소 라 쁘레벤[시온] 에스 딴 임뽀르[딴]떼: [푸에르]사, 데스[깐]소 이 에스꾸[차르] 알 [꾸에르]뽀.",
+       "m": "그래서 예방이 정말 중요해. 근력, 휴식, 그리고 몸의 신호 듣기."
+      },
+      {
+       "s": "me",
+       "t": "Yo a veces juego con molestias porque no quiero perderme partidos. Tendré que cambiar eso.",
+       "p": "요 아 [베]세스 [후에]고 꼰 몰[레스]띠아스 [뽀르]께 노 [끼에]로 뻬르[데르]메 빠르[띠]도스. 뗀[드레] 께 깜[비아르] [에]소.",
+       "m": "나는 경기 빠지기 싫어서 가끔 아파도 그냥 뛰어. 그거 고쳐야겠다.",
+       "x": [
+        [
+         "Yo a veces como con prisa porque no quiero perder el autobús. Tendré que madrugar más.",
+         "요 아 [베]세스 [꼬]모 꼰 [쁘리]사 [뽀르]께 노 [끼에]로 뻬르[데르] 엘 아우또[부스]. 뗀[드레] 께 마드루[가르] 마스.",
+         "나는 버스 놓치기 싫어서 가끔 급하게 먹어. 더 일찍 일어나야겠다."
+        ],
+        [
+         "Yo a veces leo con poca luz porque no quiero despertar a nadie. Tendré que comprar una lámpara.",
+         "요 아 [베]세스 [레]오 꼰 [뽀]까 루스 [뽀르]께 노 [끼에]로 데스뻬르[따르] 아 [나]디에. 뗀[드레] 께 꼼[쁘라르] [우]나 [람]빠라.",
+         "나는 아무도 안 깨우려고 가끔 어두운 데서 책을 읽어. 스탠드를 사야겠다."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "선배",
+       "t": "Exacto. Una semana de descanso es mejor que un año fuera.",
+       "p": "엑[삭]또. [우]나 세[마]나 데 데스[깐]소 에스 메[호르] 께 운 [아]뇨 [푸에]라.",
+       "m": "맞아. 일주일 쉬는 게 1년 빠지는 것보다 나아."
+      }
+     ]
+    },
+    {
+     "title": "최고의 순간",
+     "sit": "루시아와 아자르의 최고의 순간을 이야기해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¿Cuál es para ti el mejor momento de Hazard?",
+       "p": "꾸알 에스 [빠]라 띠 엘 메[호르] 모[멘]또 데 아[사]르?",
+       "m": "너한테 아자르 최고의 순간은 뭐야?"
+      },
+      {
+       "s": "me",
+       "t": "El Mundial de dos mil dieciocho con Bélgica. Quedaron terceros y él fue clave.",
+       "p": "엘 문[디알] 데 도스 밀 디에[시오]초 꼰 [벨]히까. 께[다]론 떼르[세]로스 이 엘 푸에 [끌라]베.",
+       "m": "벨기에와 함께한 2018 월드컵. 3위를 했고 아자르가 핵심이었어.",
+       "x": [
+        [
+         "El verano de dos mil dieciocho con mis primos. Fuimos a la playa y comimos helado.",
+         "엘 베[라]노 데 도스 밀 디에[시오]초 꼰 미스 [쁘리]모스. [푸이]모스 아 라 [쁠라]야 이 꼬[미]모스 엘[라]도.",
+         "2018년 여름에 사촌들이랑. 바다에 가서 아이스크림 먹었어."
+        ],
+        [
+         "El cumpleaños de mi abuela con toda la familia. Hicimos una paella gigante.",
+         "엘 꿈쁠레[아]뇨스 데 미 아[부엘]라 꼰 [또]다 라 파[밀]리아. 이[시]모스 [우]나 빠[에]야 히[간]떼.",
+         "온 가족이 모인 할머니 생신. 거대한 파에야를 만들었어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Yo me quedo con sus regates en la Premier. Parecía que jugaba en el patio del colegio.",
+       "p": "요 메 [께]도 꼰 수스 레[가]떼스 엔 라 [쁘레]미에르. 빠레[시]아 께 후[가]바 엔 엘 [빠]띠오 델 꼴[레]히오.",
+       "m": "나는 프리미어리그 시절 드리블. 학교 운동장에서 노는 것 같았어."
+      },
+      {
+       "s": "me",
+       "t": "Eso es lo que más echo de menos: jugaba con alegría, como si fuera un juego.",
+       "p": "[에]소 에스 로 께 마스 [에]초 데 [메]노스: 후[가]바 꼰 알레[그리]아, [꼬]모 시 [푸에]라 운 [후에]고.",
+       "m": "그게 제일 그리워. 놀이하듯이 즐겁게 축구했잖아.",
+       "x": [
+        [
+         "Eso es lo que más me molesta: la música alta, como si fuera una fiesta.",
+         "[에]소 에스 로 께 마스 메 몰[레스]따: 라 [무]시까 [알]따, [꼬]모 시 [푸에]라 [우]나 [피에스]따.",
+         "그게 제일 거슬려. 파티라도 하는 것처럼 음악을 크게 틀어."
+        ],
+        [
+         "Eso es lo que más me cuesta: madrugar, como si fuera lunes todos los días.",
+         "[에]소 에스 로 께 마스 메 [꾸에스]따: 마드루[가르], [꼬]모 시 [푸에]라 [루]네스 [또]도스 로스 [디]아스.",
+         "그게 제일 힘들어. 매일이 월요일인 것처럼 일찍 일어나는 거."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Y eso es lo más difícil de enseñar.",
+       "p": "이 [에]소 에스 로 마스 디[피]실 데 엔세[냐르].",
+       "m": "그리고 그게 제일 가르치기 어려운 거지."
+      }
+     ]
+    },
+    {
+     "title": "은퇴 후의 삶",
+     "sit": "수업 토론 주제는 '선수들은 은퇴 후를 어떻게 준비해야 할까?'예요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "교수님",
+       "t": "¿Qué deberían hacer los deportistas para preparar su retirada?",
+       "p": "께 데베[리]안 아[세르] 로스 데뽀르[띠스]따스 [빠]라 쁘레빠[라르] 수 레띠[라]다?",
+       "m": "운동선수들은 은퇴를 준비하기 위해 뭘 해야 할까요?"
+      },
+      {
+       "s": "me",
+       "t": "Creo que deberían estudiar algo mientras juegan, para tener un plan B.",
+       "p": "[끄레]오 께 데베[리]안 에스뚜[디아르] [알]고 [미엔]뜨라스 [후에]간, [빠]라 떼[네르] 운 쁠란 베.",
+       "m": "선수 생활을 하면서 뭔가 공부해서 플랜 B를 가져야 한다고 생각해요.",
+       "x": [
+        [
+         "Creo que deberían pintar la casa mientras llueve, para no aburrirse.",
+         "[끄레]오 께 데베[리]안 삔[따르] 라 [까]사 [미엔]뜨라스 [유에]베, [빠]라 노 아부[리르]세.",
+         "비 오는 동안 집을 칠하면 지루하지 않을 것 같아요."
+        ],
+        [
+         "Creo que deberían cerrar la ventana mientras duermen, para no resfriarse.",
+         "[끄레]오 께 데베[리]안 세[라르] 라 벤[따]나 [미엔]뜨라스 [두에르]멘, [빠]라 노 레스[프리아르]세.",
+         "자는 동안 창문을 닫아야 감기에 안 걸릴 것 같아요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "교수님",
+       "t": "¿Y qué papel tiene el club en esto?",
+       "p": "이 께 빠[뻴] [띠에]네 엘 끌룹 엔 [에스]또?",
+       "m": "거기서 구단은 어떤 역할을 해야 할까요?"
+      },
+      {
+       "s": "me",
+       "t": "El club debería ofrecer apoyo psicológico y formación. Dejar el fútbol de golpe es muy duro.",
+       "p": "엘 끌룹 데베[리]아 오프레[세르] 아[뽀]요 쁘시꼴[로]히꼬 이 포르마[시온]. 데[하르] 엘 [풋]볼 데 [골]뻬 에스 무이 [두]로.",
+       "m": "구단이 심리 지원과 교육을 제공해야 해요. 갑자기 축구를 그만두는 건 정말 힘드니까요.",
+       "x": [
+        [
+         "El club debería ofrecer bocadillos y refrescos. Los partidos de tarde son muy largos.",
+         "엘 끌룹 데베[리]아 오프레[세르] 보까[디]요스 이 레[프레스]꼬스. 로스 빠르[띠]도스 데 [따르]데 손 무이 [라르]고스.",
+         "구단이 샌드위치와 음료를 제공해야 해요. 오후 경기는 너무 기니까요."
+        ],
+        [
+         "El club debería cambiar las bombillas del vestuario. Están muy viejas.",
+         "엘 끌룹 데베[리]아 깜[비아르] 라스 봄[비]야스 델 베스[뚜아]리오. 에스[딴] 무이 [비에]하스.",
+         "구단이 탈의실 전구를 갈아야 해요. 너무 오래됐어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "교수님",
+       "t": "Buen argumento. Es un tema del que se habla cada vez más.",
+       "p": "부엔 아르구[멘]또. 에스 운 [떼]마 델 께 세 [아]블라 [까]다 베스 마스.",
+       "m": "좋은 논거예요. 점점 더 많이 이야기되는 주제죠."
+      }
+     ]
+    },
+    {
+     "title": "나의 마지막 경기",
+     "sit": "마테오와 '나의 은퇴 경기'를 상상해 봐요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Imagina tu último partido. ¿Dónde sería y contra quién?",
+       "p": "이마[히]나 뚜 [울]띠모 빠르[띠]도. [돈]데 세[리]아 이 [꼰]뜨라 끼엔?",
+       "m": "네 마지막 경기를 상상해 봐. 어디서, 누구랑?"
+      },
+      {
+       "s": "me",
+       "t": "En el campo de mi barrio, contra mis amigos de siempre. Allí empezó todo.",
+       "p": "엔 엘 [깜]뽀 데 미 [바]리오, [꼰]뜨라 미스 아[미]고스 데 [시엠]쁘레. 아[이] 엠뻬[소] [또]도.",
+       "m": "우리 동네 경기장에서, 오랜 친구들이랑. 모든 게 거기서 시작됐으니까.",
+       "x": [
+        [
+         "En la nevera de mi casa, junto al yogur de fresa. Allí se conserva todo.",
+         "엔 라 네[베]라 데 미 [까]사, [훈]또 알 요[구르] 데 [프레]사. 아[이] 세 꼰[세르]바 [또]도.",
+         "우리 집 냉장고 안, 딸기 요거트 옆에. 거기 두면 다 오래가."
+        ],
+        [
+         "En la estación de tren, con dos maletas. Allí espera todo el mundo.",
+         "엔 라 에스따[시온] 데 뜨렌, 꼰 도스 말[레]따스. 아[이] 에스[뻬]라 [또]도 엘 [문]도.",
+         "기차역에서, 여행 가방 두 개랑. 다들 거기서 기다려."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Qué bonito. Yo prefiero un estadio lleno y un gol en el último minuto.",
+       "p": "께 보[니]또. 요 쁘레[피에]로 운 에스[따]디오 [예]노 이 운 골 엔 엘 [울]띠모 미[누]또.",
+       "m": "멋지다. 나는 꽉 찬 경기장에서 마지막 1분에 골 넣는 거."
+      },
+      {
+       "s": "me",
+       "t": "Cada uno lo suyo. Pero para eso queda mucho: primero hay que disfrutar del camino.",
+       "p": "[까]다 [우]노 로 [수]요. [뻬]로 [빠]라 [에]소 [께]다 [무]초: 쁘리[메]로 아이 께 디스프루[따르] 델 까[미]노.",
+       "m": "사람마다 다르지. 그래도 아직 한참 남았어. 먼저 과정을 즐겨야지.",
+       "x": [
+        [
+         "Cada uno lo suyo. Pero para eso queda poco: el horno ya está caliente.",
+         "[까]다 [우]노 로 [수]요. [뻬]로 [빠]라 [에]소 [께]다 [뽀]꼬: 엘 [오르]노 야 에스[따] 깔[리엔]떼.",
+         "사람마다 다르지. 그래도 거의 다 됐어. 오븐이 벌써 뜨거워."
+        ],
+        [
+         "Cada uno lo suyo. Pero ahora hay mucho tráfico: mejor coger el metro.",
+         "[까]다 [우]노 로 [수]요. [뻬]로 아[오]라 아이 [무]초 [뜨라]피꼬: 메[호르] 꼬[헤르] 엘 [메]뜨로.",
+         "사람마다 다르지. 그래도 지금 차가 많이 막혀. 지하철 타는 게 나아."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Tienes razón. Como Hazard: disfrutar jugando.",
+       "p": "[띠에]네스 라[손]. [꼬]모 아[사]르: 디스프루[따르] 후[간]도.",
+       "m": "맞아. 아자르처럼, 즐기면서 뛰기."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 19,
+   "theme": "건강 관리와 식단",
+   "scenes": [
+    {
+     "title": "영양사 상담",
+     "sit": "대학 체육관 영양사와 식단 상담을 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "영양사",
+       "t": "Cuénteme, ¿cómo es un día normal de comidas para usted?",
+       "p": "[꾸엔]떼메, [꼬]모 에스 운 [디]아 노르[말] 데 꼬[미]다스 [빠]라 우스[떼드]?",
+       "m": "평소 하루 식사가 어떤지 말씀해 주세요."
+      },
+      {
+       "s": "me",
+       "t": "Desayuno poco, como en la cafetería de la facultad y ceno tarde, después de entrenar.",
+       "p": "데사[유]노 [뽀]꼬, [꼬]모 엔 라 까페떼[리]아 데 라 파꿀[따드] 이 [세]노 [따르]데, 데스[뿌에스] 데 엔뜨레[나르].",
+       "m": "아침은 조금 먹고, 점심은 단과대 식당에서 먹고, 저녁은 훈련 끝나고 늦게 먹어요.",
+       "x": [
+        [
+         "Vivo cerca, voy andando a clase y vuelvo en metro cuando llueve.",
+         "[비]보 [세르]까, 보이 안[단]도 아 [끌라]세 이 [부엘]보 엔 [메]뜨로 [꾸안]도 [유에]베.",
+         "가까이 살아서 수업엔 걸어가고 비 오면 지하철로 돌아와요."
+        ],
+        [
+         "Tengo dos hermanos, un perro y una tortuga que se llama Lenta.",
+         "[뗑]고 도스 에르[마]노스, 운 [뻬]로 이 [우]나 또르[뚜]가 께 세 [야]마 [렌]따.",
+         "형제가 둘이고, 개 한 마리랑 '느림보'라는 거북이가 있어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "영양사",
+       "t": "El desayuno es clave si entrena por la mañana. ¿Qué suele tomar?",
+       "p": "엘 데사[유]노 에스 [끌라]베 시 엔[뜨레]나 뽀르 라 마[냐]나. 께 [수엘]레 또[마르]?",
+       "m": "아침에 훈련하면 아침 식사가 핵심이에요. 보통 뭘 드세요?"
+      },
+      {
+       "s": "me",
+       "t": "Solo un café con leche. A veces ni eso, porque voy con prisa.",
+       "p": "[솔]로 운 까[페] 꼰 [레]체. 아 [베]세스 니 [에]소, [뽀르]께 보이 꼰 [쁘리]사.",
+       "m": "카페라테 한 잔만요. 바빠서 그것도 못 먹을 때도 있어요.",
+       "x": [
+        [
+         "Solo los martes. A veces ni eso, porque llueve mucho.",
+         "[솔]로 로스 [마르]떼스. 아 [베]세스 니 [에]소, [뽀르]께 [유에]베 [무]초.",
+         "화요일에만요. 비가 많이 와서 그것도 못 할 때가 있어요."
+        ],
+        [
+         "Solo en verano. A veces ni eso, porque cierran la piscina.",
+         "[솔]로 엔 베[라]노. 아 [베]세스 니 [에]소, [뽀르]께 [시에]란 라 삐스[시]나.",
+         "여름에만요. 수영장이 문을 닫아서 그것도 못 할 때가 있어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "영양사",
+       "t": "Añada fruta y algo de proteína, como yogur o huevos. Notará la diferencia en una semana.",
+       "p": "아[냐]다 [프루]따 이 [알]고 데 쁘로떼[이]나, [꼬]모 요[구르] 오 [우에]보스. 노따[라] 라 디페[렌]시아 엔 [우]나 세[마]나.",
+       "m": "과일이랑 요거트나 달걀 같은 단백질을 추가하세요. 일주일이면 차이를 느낄 거예요."
+      }
+     ]
+    },
+    {
+     "title": "학생 식당 메뉴",
+     "sit": "학생 식당에서 루시아와 메뉴를 골라요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Hoy hay macarrones con tomate o pescado a la plancha con ensalada. ¿Qué vas a pedir?",
+       "p": "오이 아이 마까[로]네스 꼰 또[마]떼 오 뻬스[까]도 아 라 [쁠란]차 꼰 엔살[라]다. 께 바스 아 뻬[디르]?",
+       "m": "오늘은 토마토 마카로니나 샐러드 곁들인 생선구이 있어. 뭐 먹을래?"
+      },
+      {
+       "s": "me",
+       "t": "El pescado. Mañana tengo partido y quiero algo ligero.",
+       "p": "엘 뻬스[까]도. 마[냐]나 [뗑]고 빠르[띠]도 이 [끼에]로 [알]고 리[헤]로.",
+       "m": "생선. 내일 경기 있어서 가벼운 걸 먹고 싶어.",
+       "x": [
+        [
+         "El autobús. Mañana tengo médico y quiero llegar pronto.",
+         "엘 아우또[부스]. 마[냐]나 [뗑]고 [메]디꼬 이 [끼에]로 예[가르] [쁘론]또.",
+         "버스. 내일 병원 가야 해서 일찍 도착하고 싶어."
+        ],
+        [
+         "El azul. Mañana hay una boda y quiero ir elegante.",
+         "엘 아[술]. 마[냐]나 아이 [우]나 [보]다 이 [끼에]로 이르 엘레[간]떼.",
+         "파란 거. 내일 결혼식이 있어서 멋지게 입고 가고 싶어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¿No dicen que antes de un partido hay que comer pasta?",
+       "p": "노 [디]센 께 [안]떼스 데 운 빠르[띠]도 아이 께 꼬[메르] [빠스]따?",
+       "m": "경기 전엔 파스타 먹어야 한다고 하지 않아?"
+      },
+      {
+       "s": "me",
+       "t": "Sí, pero la noche antes. Hoy toca proteína para recuperarse del entrenamiento.",
+       "p": "시, [뻬]로 라 [노]체 [안]떼스. 오이 [또]까 쁘로떼[이]나 [빠]라 레꾸뻬[라르]세 델 엔뜨레나[미엔]또.",
+       "m": "응, 근데 그건 전날 밤에. 오늘은 훈련 회복하려면 단백질 먹을 차례야.",
+       "x": [
+        [
+         "Sí, pero la semana que viene. Hoy toca limpiar el baño y la cocina.",
+         "시, [뻬]로 라 세[마]나 께 [비에]네. 오이 [또]까 림[삐아르] 엘 [바]뇨 이 라 꼬[시]나.",
+         "응, 근데 다음 주에. 오늘은 욕실이랑 부엌 청소할 차례야."
+        ],
+        [
+         "Sí, pero en otra tienda. Hoy toca ir al banco a sacar dinero.",
+         "시, [뻬]로 엔 [오]뜨라 [띠엔]다. 오이 [또]까 이르 알 [방]꼬 아 사[까르] 디[네]로.",
+         "응, 근데 다른 가게에서. 오늘은 은행 가서 돈 찾을 차례야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Hablas igual que la nutricionista del club.",
+       "p": "[아]블라스 이[구알] 께 라 누뜨리시오[니스]따 델 끌룹.",
+       "m": "너 꼭 동아리 영양사 선생님처럼 말한다."
+      }
+     ]
+    },
+    {
+     "title": "잠과 회복",
+     "sit": "룸메이트와 수면 습관에 대해 이야기해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "룸메이트",
+       "t": "¿Todavía con la luz encendida a las dos de la mañana?",
+       "p": "또다[비]아 꼰 라 루스 엔센[디]다 아 라스 도스 데 라 마[냐]나?",
+       "m": "새벽 2시인데 아직 불 켜 놨어?"
+      },
+      {
+       "s": "me",
+       "t": "Es que no consigo dormirme. Creo que es por mirar el móvil en la cama.",
+       "p": "에스 께 노 꼰[시]고 도르[미르]메. [끄레]오 께 에스 뽀르 미[라르] 엘 [모]빌 엔 라 [까]마.",
+       "m": "잠이 안 와. 침대에서 휴대폰 봐서 그런 것 같아.",
+       "x": [
+        [
+         "Es que no consigo abrirla. Creo que la tapa está muy apretada.",
+         "에스 께 노 꼰[시]고 아[브리르]라. [끄레]오 께 라 [따]빠 에스[따] 무이 아쁘레[따]다.",
+         "이게 안 열려. 뚜껑이 너무 꽉 닫힌 것 같아."
+        ],
+        [
+         "Es que no consigo encontrarlo. Creo que el mando está debajo del sofá.",
+         "에스 께 노 꼰[시]고 엥꼰[뜨라르]로. [끄레]오 께 엘 [만]도 에스[따] 데[바]호 델 소[파].",
+         "그게 안 보여. 리모컨이 소파 밑에 있는 것 같아."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "룸메이트",
+       "t": "Prueba a dejarlo cargando lejos de la cama. A mí me funcionó.",
+       "p": "[쁘루에]바 아 데[하르]로 까르[간]도 [레]호스 데 라 [까]마. 아 미 메 푼시오[노].",
+       "m": "침대에서 멀리 두고 충전해 봐. 나는 효과 있었어."
+      },
+      {
+       "s": "me",
+       "t": "Lo haré. Si no duermo bien, al día siguiente rindo fatal en el entrenamiento.",
+       "p": "로 아[레]. 시 노 [두에르]모 비엔, 알 [디]아 시[기엔]떼 [린]도 파[딸] 엔 엘 엔뜨레나[미엔]또.",
+       "m": "그럴게. 잠을 잘 못 자면 다음 날 훈련 때 완전 엉망이야.",
+       "x": [
+        [
+         "Lo haré. Si no riego bien, al día siguiente las hojas están amarillas.",
+         "로 아[레]. 시 노 [리에]고 비엔, 알 [디]아 시[기엔]떼 라스 [오]하스 에스[딴] 아마[리]야스.",
+         "그럴게. 물을 제대로 안 주면 다음 날 잎이 노래져."
+        ],
+        [
+         "Lo haré. Si no plancho bien, al día siguiente la camisa tiene arrugas.",
+         "로 아[레]. 시 노 [쁠란]초 비엔, 알 [디]아 시[기엔]떼 라 까[미]사 [띠에]네 아[루]가스.",
+         "그럴게. 제대로 안 다리면 다음 날 셔츠가 구겨져 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "룸메이트",
+       "t": "Pues apaga la luz, que dormir también es entrenar.",
+       "p": "뿌에스 아[빠]가 라 루스, 께 도르[미르] 땀[비엔] 에스 엔뜨레[나르].",
+       "m": "그럼 불 꺼. 자는 것도 훈련이야."
+      }
+     ]
+    },
+    {
+     "title": "물 마시기",
+     "sit": "훈련 중에 트레이너가 물 마시는 습관을 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "트레이너",
+       "t": "¿Cuánta agua bebes al día? Te noto la boca seca.",
+       "p": "[꾸안]따 [아]구아 [베]베스 알 [디]아? 떼 [노]또 라 [보]까 [세]까.",
+       "m": "하루에 물 얼마나 마셔? 입이 말라 보이네."
+      },
+      {
+       "s": "me",
+       "t": "Menos de un litro, la verdad. Se me olvida beber cuando estoy en clase.",
+       "p": "[메]노스 데 운 [리]뜨로, 라 베르[다드]. 세 메 올[비]다 베[베르] [꾸안]도 에스[또이] 엔 [끌라]세.",
+       "m": "솔직히 1리터도 안 돼요. 수업 중엔 물 마시는 걸 잊어버려요.",
+       "x": [
+        [
+         "Menos de un euro, la verdad. Se me olvida pagar cuando estoy en la tienda.",
+         "[메]노스 데 운 [에우]로, 라 베르[다드]. 세 메 올[비]다 빠[가르] [꾸안]도 에스[또이] 엔 라 [띠엔]다.",
+         "솔직히 1유로도 안 돼요. 가게에서 계산하는 걸 잊어버려요."
+        ],
+        [
+         "Menos de una hora, la verdad. Se me olvida apagar la tele cuando me duermo.",
+         "[메]노스 데 [우]나 [오]라, 라 베르[다드]. 세 메 올[비]다 아빠[가르] 라 [뗄]레 [꾸안]도 메 [두에르]모.",
+         "솔직히 한 시간도 안 돼요. 잠들 때 TV 끄는 걸 잊어버려요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "트레이너",
+       "t": "Con lo que entrenas, deberías beber al menos dos litros. Lleva siempre una botella.",
+       "p": "꼰 로 께 엔[뜨레]나스, 데베[리]아스 베[베르] 알 [메]노스 도스 [리]뜨로스. [예]바 [시엠]쁘레 [우]나 보[떼]야.",
+       "m": "그렇게 훈련하면 최소 2리터는 마셔야 해. 물병을 항상 들고 다녀."
+      },
+      {
+       "s": "me",
+       "t": "Buena idea. Me pondré una alarma en el móvil cada hora para acordarme.",
+       "p": "[부에]나 이[데]아. 메 뽄[드레] [우]나 알[라르]마 엔 엘 [모]빌 [까]다 [오]라 [빠]라 아꼬르[다르]메.",
+       "m": "좋은 생각이에요. 잊지 않게 휴대폰에 매시간 알람 맞출게요.",
+       "x": [
+        [
+         "Buena idea. Me pondré una bufanda cada mañana para no pasar frío.",
+         "[부에]나 이[데]아. 메 뽄[드레] [우]나 부[판]다 [까]다 마[냐]나 [빠]라 노 빠[사르] [프리]오.",
+         "좋은 생각이에요. 춥지 않게 매일 아침 머플러를 할게요."
+        ],
+        [
+         "Buena idea. Me pondré gafas de sol en la playa para leer mejor.",
+         "[부에]나 이[데]아. 메 뽄[드레] [가]파스 데 솔 엔 라 [쁠라]야 [빠]라 레[에르] 메[호르].",
+         "좋은 생각이에요. 바닷가에서 책이 잘 보이게 선글라스를 낄게요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "트레이너",
+       "t": "Perfecto. Y en los partidos, bebe un poco en cada pausa.",
+       "p": "뻬르[펙]또. 이 엔 로스 빠르[띠]도스, [베]베 운 [뽀]꼬 엔 [까]다 [빠우]사.",
+       "m": "좋아. 그리고 경기 중엔 쉴 때마다 조금씩 마셔."
+      }
+     ]
+    },
+    {
+     "title": "훈련 후 간식",
+     "sit": "편의점에서 마테오와 훈련 후 간식을 골라요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Voy a coger unas patatas fritas y un refresco. ¿Tú qué quieres?",
+       "p": "보이 아 꼬[헤르] [우]나스 빠[따]따스 [프리]따스 이 운 레[프레스]꼬. 뚜 께 [끼에]레스?",
+       "m": "나는 감자칩이랑 탄산음료 살래. 넌 뭐 먹을래?"
+      },
+      {
+       "s": "me",
+       "t": "Yo, un plátano y un batido de proteínas. Después de entrenar me sienta mejor.",
+       "p": "요, 운 [쁠라]따노 이 운 바[띠]도 데 쁘로떼[이]나스. 데스[뿌에스] 데 엔뜨레[나르] 메 [시엔]따 메[호르].",
+       "m": "나는 바나나랑 단백질 셰이크. 훈련 끝나고는 그게 더 잘 맞아.",
+       "x": [
+        [
+         "Yo, cinta adhesiva y un sobre grande. Tengo que enviar un paquete.",
+         "요, [신]따 아데[시]바 이 운 [소]브레 [그란]데. [뗑]고 께 엔[비아르] 운 빠[께]떼.",
+         "나는 테이프랑 큰 봉투. 소포 보내야 해."
+        ],
+        [
+         "Yo, una maceta y tierra para plantas. Quiero plantar albahaca.",
+         "요, [우]나 마[세]따 이 [띠에]라 [빠]라 [쁠란]따스. [끼에]로 쁠란[따르] 알바[아]까.",
+         "나는 화분이랑 화분용 흙. 바질 심고 싶어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Qué disciplina. Bueno, lo cambio por unos frutos secos y agua.",
+       "p": "께 디스시[쁠리]나. [부에]노, 로 [깜]비오 뽀르 [우]노스 [프루]또스 [세]꼬스 이 [아]구아.",
+       "m": "대단한 절제력이다. 좋아, 나도 견과류랑 물로 바꿀게."
+      },
+      {
+       "s": "me",
+       "t": "Tampoco hay que pasarse: un capricho de vez en cuando no hace daño.",
+       "p": "땀[뽀]꼬 아이 께 빠[사르]세: 운 까[쁘리]초 데 베스 엔 [꾸안]도 노 [아]세 [다]뇨.",
+       "m": "그렇다고 너무 빡빡할 필요는 없어. 가끔 먹고 싶은 거 먹는 건 괜찮아.",
+       "x": [
+        [
+         "Tampoco hay que pasarse: una manta de vez en cuando se lava a mano.",
+         "땀[뽀]꼬 아이 께 빠[사르]세: [우]나 [만]따 데 베스 엔 [꾸안]도 세 [라]바 아 [마]노.",
+         "그렇다고 너무 할 필요는 없어. 담요는 가끔 손빨래하면 돼."
+        ],
+        [
+         "Tampoco hay que pasarse: un paraguas de vez en cuando se pierde.",
+         "땀[뽀]꼬 아이 께 빠[사르]세: 운 빠[라]구아스 데 베스 엔 [꾸안]도 세 [삐에르]데.",
+         "그렇다고 너무 할 필요는 없어. 우산은 가끔 잃어버리기 마련이야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Entonces me llevo también una chocolatina pequeña. Para compartir.",
+       "p": "엔[똔]세스 메 [예]보 땀[비엔] [우]나 초꼴라[띠]나 뻬[께]냐. [빠]라 꼼빠르[띠르].",
+       "m": "그럼 작은 초콜릿도 하나 살게. 나눠 먹자."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 20,
+   "theme": "아르바이트 면접",
+   "scenes": [
+    {
+     "title": "지원 전화",
+     "sit": "카페 구인 공고를 보고 전화해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Cafetería La Esquina, buenas tardes.",
+       "p": "까페떼[리]아 라 에스[끼]나, [부에]나스 [따르]데스.",
+       "m": "카페 라 에스키나입니다. 안녕하세요."
+      },
+      {
+       "s": "me",
+       "t": "Buenas tardes. Llamo por el anuncio de trabajo para los fines de semana.",
+       "p": "[부에]나스 [따르]데스. [야]모 뽀르 엘 아[눈]시오 데 뜨라[바]호 [빠]라 로스 [피]네스 데 세[마]나.",
+       "m": "안녕하세요. 주말 아르바이트 공고 보고 전화드렸어요.",
+       "x": [
+        [
+         "Buenas tardes. Llamo por el ruido de la obra de enfrente.",
+         "[부에]나스 [따르]데스. [야]모 뽀르 엘 [루이]도 데 라 [오]브라 데 엔[프렌]떼.",
+         "안녕하세요. 맞은편 공사 소음 때문에 전화드렸어요."
+        ],
+        [
+         "Buenas tardes. Llamo porque me he dejado el paraguas en el autobús.",
+         "[부에]나스 [따르]데스. [야]모 [뽀르]께 메 에 데[하]도 엘 빠[라]구아스 엔 엘 아우또[부스].",
+         "안녕하세요. 버스에 우산을 두고 내려서 전화드렸어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Ah, sí. ¿Tiene experiencia atendiendo al público?",
+       "p": "아, 시. [띠에]네 엑스뻬[리엔]시아 아뗀[디엔]도 알 [뿌]블리꼬?",
+       "m": "아, 네. 손님 응대 경험 있으세요?"
+      },
+      {
+       "s": "me",
+       "t": "Ayudé dos veranos en la tienda de mis tíos, así que el trato con clientes se me da bien.",
+       "p": "아유[데] 도스 베[라]노스 엔 라 [띠엔]다 데 미스 [띠]오스, 아[시] 께 엘 [뜨라]또 꼰 [끌리엔]떼스 세 메 다 비엔.",
+       "m": "두 번의 여름 동안 삼촌네 가게를 도와서 손님 응대는 자신 있어요.",
+       "x": [
+        [
+         "Pinté dos veranos la casa de mis tíos, así que me sobra pintura blanca.",
+         "삔[떼] 도스 베[라]노스 라 [까]사 데 미스 [띠]오스, 아[시] 께 메 [소]브라 삔[뚜]라 [블랑]까.",
+         "두 번의 여름 동안 삼촌네 집을 칠해서 흰 페인트가 남아요."
+        ],
+        [
+         "Fui dos veranos a la playa con mis tíos, así que nado bastante bien.",
+         "푸이 도스 베[라]노스 아 라 [쁠라]야 꼰 미스 [띠]오스, 아[시] 께 [나]도 바스[딴]떼 비엔.",
+         "두 번의 여름 동안 삼촌이랑 바다에 가서 수영을 꽤 잘해요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Muy bien. ¿Puede venir mañana a las cinco para una entrevista?",
+       "p": "무이 비엔. [뿌에]데 베[니르] 마[냐]나 아 라스 [싱]꼬 [빠]라 [우]나 엔뜨레[비스]따?",
+       "m": "좋아요. 내일 5시에 면접 보러 오실 수 있어요?"
+      },
+      {
+       "s": "me",
+       "t": "Mañana a las cinco tengo entrenamiento. ¿Le vendría bien a las cuatro?",
+       "p": "마[냐]나 아 라스 [싱]꼬 [뗑]고 엔뜨레나[미엔]또. 레 벤[드리]아 비엔 아 라스 [꾸아]뜨로?",
+       "m": "내일 5시엔 훈련이 있어요. 4시도 괜찮으실까요?",
+       "x": [
+        [
+         "Mañana a las cinco cierra la farmacia. ¿Le compro algo?",
+         "마[냐]나 아 라스 [싱]꼬 [시에]라 라 파르[마]시아. 레 [꼼]쁘로 [알]고?",
+         "내일 5시엔 약국이 문 닫아요. 뭐 사다 드릴까요?"
+        ],
+        [
+         "Mañana a las cinco llega mi abuela. ¿Le gusta el café?",
+         "마[냐]나 아 라스 [싱]꼬 [예]가 미 아[부엘]라. 레 [구스]따 엘 까[페]?",
+         "내일 5시에 할머니가 오세요. 커피 좋아하세요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "면접 질문",
+     "sit": "면접에서 점장이 지원 동기와 가능한 시간을 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Siéntese. ¿Por qué quiere trabajar con nosotros?",
+       "p": "[시엔]떼세. 뽀르 께 [끼에]레 뜨라바[하르] 꼰 노[소]뜨로스?",
+       "m": "앉으세요. 왜 저희 가게에서 일하고 싶으세요?"
+      },
+      {
+       "s": "me",
+       "t": "Porque está cerca de la universidad y me gusta tratar con gente. Además, quiero ahorrar para un viaje.",
+       "p": "[뽀르]께 에스[따] [세르]까 데 라 우니베르시[다드] 이 메 [구스]따 뜨라[따르] 꼰 [헨]떼. 아데[마스], [끼에]로 아오[라르] [빠]라 운 [비아]헤.",
+       "m": "대학이랑 가깝고 사람 만나는 걸 좋아해서요. 그리고 여행 경비를 모으고 싶어요.",
+       "x": [
+        [
+         "Porque está lloviendo y me he dejado el paraguas. Además, tengo frío.",
+         "[뽀르]께 에스[따] 요[비엔]도 이 메 에 데[하]도 엘 빠[라]구아스. 아데[마스], [뗑]고 [프리]오.",
+         "비가 오는데 우산을 두고 와서요. 그리고 추워요."
+        ],
+        [
+         "Porque está muy rica la tarta de queso. Además, me han dicho que es casera.",
+         "[뽀르]께 에스[따] 무이 [리]까 라 [따르]따 데 [께]소. 아데[마스], 메 안 [디]초 께 에스 까[세]라.",
+         "치즈케이크가 정말 맛있어서요. 그리고 수제라고 들었어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Me gusta la sinceridad. ¿Qué disponibilidad tiene?",
+       "p": "메 [구스]따 라 신세리[다드]. 께 디스뽀니빌리[다드] [띠에]네?",
+       "m": "솔직해서 좋네요. 언제 일할 수 있어요?"
+      },
+      {
+       "s": "me",
+       "t": "Los fines de semana completos y alguna tarde entre semana, menos martes y jueves.",
+       "p": "로스 [피]네스 데 세[마]나 꼼[쁠레]또스 이 알[구]나 [따르]데 [엔]뜨레 세[마]나, [메]노스 [마르]떼스 이 [후에]베스.",
+       "m": "주말은 종일 되고, 평일엔 화요일과 목요일 빼고 오후에 가끔 돼요.",
+       "x": [
+        [
+         "La talla mediana y algún color oscuro, menos marrón y gris.",
+         "라 [따]야 메[디아]나 이 알[군] 꼴[로르] 오스[꾸]로, [메]노스 마[론] 이 그리스.",
+         "M 사이즈에 어두운 색으로요. 갈색이랑 회색만 빼고요."
+        ],
+        [
+         "Los domingos duermo hasta tarde y desayuno churros con chocolate.",
+         "로스 도[밍]고스 [두에르]모 [아스]따 [따르]데 이 데사[유]노 [추]로스 꼰 초꼴[라]떼.",
+         "일요일엔 늦잠 자고 아침으로 추로스에 초콜릿을 먹어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Perfecto, es justo lo que buscamos.",
+       "p": "뻬르[펙]또, 에스 [후스]또 로 께 부스[까]모스.",
+       "m": "좋네요. 저희가 딱 찾는 거예요."
+      }
+     ]
+    },
+    {
+     "title": "곤란한 상황 질문",
+     "sit": "점장이 곤란한 상황에서 어떻게 할지 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Imagine que un cliente se queja porque su café está frío y le habla mal. ¿Qué haría?",
+       "p": "이마[히]네 께 운 [끌리엔]떼 세 [께]하 [뽀르]께 수 까[페] 에스[따] [프리]오 이 레 [아]블라 말. 께 아[리]아?",
+       "m": "손님이 커피가 식었다고 화를 내며 무례하게 말한다면 어떻게 하시겠어요?"
+      },
+      {
+       "s": "me",
+       "t": "Mantendría la calma, le pediría disculpas y le prepararía otro café en el momento.",
+       "p": "만뗀[드리]아 라 [깔]마, 레 뻬디[리]아 디스[꿀]빠스 이 레 쁘레빠라[리]아 [오]뜨로 까[페] 엔 엘 모[멘]또.",
+       "m": "침착하게 사과드리고 바로 새 커피를 만들어 드릴 거예요.",
+       "x": [
+        [
+         "Lo plancharía con cuidado, lo doblaría y lo guardaría en el armario.",
+         "로 쁠란차[리]아 꼰 꾸이[다]도, 로 도블라[리]아 이 로 구아르다[리]아 엔 엘 아르[마]리오.",
+         "조심스럽게 다리고 개서 옷장에 넣어 둘 거예요."
+        ],
+        [
+         "Regaría las plantas, abriría las ventanas y pondría música tranquila.",
+         "레가[리]아 라스 [쁠란]따스, 아브리[리]아 라스 벤[따]나스 이 뽄[드리]아 [무]시까 뜨랑[낄]라.",
+         "화분에 물을 주고 창문을 열고 잔잔한 음악을 틀 거예요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "¿Y si sigue enfadado?",
+       "p": "이 시 [시]게 엔파[다]도?",
+       "m": "그래도 계속 화가 나 있으면요?"
+      },
+      {
+       "s": "me",
+       "t": "Llamaría a la persona encargada. No es bueno discutir delante de otros clientes.",
+       "p": "야마[리]아 아 라 뻬르[소]나 엥까르[가]다. 노 에스 [부에]노 디스꾸[띠르] 델[란]떼 데 [오]뜨로스 [끌리엔]떼스.",
+       "m": "책임자를 부를 거예요. 다른 손님들 앞에서 말다툼하는 건 좋지 않으니까요.",
+       "x": [
+        [
+         "Llamaría a la peluquería. No es bueno cortarse el pelo en casa.",
+         "야마[리]아 아 라 뻴루께[리]아. 노 에스 [부에]노 꼬르[따르]세 엘 [뻴]로 엔 [까]사.",
+         "미용실에 전화할 거예요. 집에서 머리 자르는 건 좋지 않으니까요."
+        ],
+        [
+         "Llamaría a mi abuela. No es bueno olvidar su cumpleaños.",
+         "야마[리]아 아 미 아[부엘]라. 노 에스 [부에]노 올비[다르] 수 꿈쁠레[아]뇨스.",
+         "할머니께 전화할 거예요. 생신을 잊으면 안 되니까요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Muy buena respuesta. Se nota que lo ha pensado.",
+       "p": "무이 [부에]나 레스[뿌에스]따. 세 [노]따 께 로 아 뻰[사]도.",
+       "m": "아주 좋은 대답이에요. 생각해 본 게 느껴지네요."
+      }
+     ]
+    },
+    {
+     "title": "마지막 질문",
+     "sit": "면접 마지막에 점장에게 궁금한 걸 물어요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "¿Tiene alguna pregunta para mí?",
+       "p": "[띠에]네 알[구]나 쁘레[군]따 [빠]라 미?",
+       "m": "저한테 궁금한 거 있으세요?"
+      },
+      {
+       "s": "me",
+       "t": "Sí. ¿Hay formación al principio o se aprende sobre la marcha?",
+       "p": "시. 아이 포르마[시온] 알 쁘린[시]삐오 오 세 아[쁘렌]데 [소]브레 라 [마르]차?",
+       "m": "네. 처음에 교육이 있나요, 아니면 일하면서 배우나요?",
+       "x": [
+        [
+         "Sí. ¿Le gustan más los gatos o los perros?",
+         "시. 레 [구스]딴 마스 로스 [가]또스 오 로스 [뻬]로스?",
+         "네. 고양이가 더 좋으세요, 개가 더 좋으세요?"
+        ],
+        [
+         "Sí. ¿Sabe si mañana va a llover por la tarde?",
+         "시. [사]베 시 마[냐]나 바 아 요[베르] 뽀르 라 [따르]데?",
+         "네. 내일 오후에 비가 올지 아세요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Los dos primeros días trabaja con una compañera que le enseña todo.",
+       "p": "로스 도스 쁘리[메]로스 [디]아스 뜨라[바]하 꼰 [우]나 꼼빠[녜]라 께 레 엔[세]냐 [또]도.",
+       "m": "처음 이틀은 모든 걸 알려 줄 동료와 같이 일해요."
+      },
+      {
+       "s": "me",
+       "t": "Me parece genial. ¿Y cuándo podría saber si me han elegido?",
+       "p": "메 빠[레]세 헤[니알]. 이 [꾸안]도 뽀[드리]아 사[베르] 시 메 안 엘레[히]도?",
+       "m": "좋네요. 제가 뽑혔는지는 언제 알 수 있을까요?",
+       "x": [
+        [
+         "Me parece genial. ¿Y cuándo podría probar la tarta de zanahoria?",
+         "메 빠[레]세 헤[니알]. 이 [꾸안]도 뽀[드리]아 쁘로[바르] 라 [따르]따 데 사나[오]리아?",
+         "좋네요. 당근 케이크는 언제 먹어 볼 수 있을까요?"
+        ],
+        [
+         "Me parece genial. ¿Y cuándo cierran el parque por la noche?",
+         "메 빠[레]세 헤[니알]. 이 [꾸안]도 [시에]란 엘 [빠르]께 뽀르 라 [노]체?",
+         "좋네요. 밤에는 공원을 언제 닫아요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Esta semana le llamo, sin falta.",
+       "p": "[에스]따 세[마]나 레 [야]모, 신 [팔]따.",
+       "m": "이번 주 안에 꼭 연락드릴게요."
+      }
+     ]
+    },
+    {
+     "title": "합격 전화",
+     "sit": "점장에게서 합격 전화가 와요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Hola, le llamo de La Esquina. Nos gustaría que empezara este sábado.",
+       "p": "[올]라, 레 [야]모 데 라 에스[끼]나. 노스 구스따[리]아 께 엠뻬[사]라 [에스]떼 [사]바도.",
+       "m": "안녕하세요, 라 에스키나입니다. 이번 토요일부터 일해 주셨으면 해요."
+      },
+      {
+       "s": "me",
+       "t": "¡Qué buena noticia! Muchas gracias por la oportunidad. ¿A qué hora tengo que estar?",
+       "p": "께 [부에]나 노[띠]시아! [무]차스 [그라]시아스 뽀르 라 오뽀르뚜니[다드]. 아 께 [오]라 [뗑]고 께 에스[따르]?",
+       "m": "좋은 소식이네요! 기회 주셔서 감사합니다. 몇 시까지 가면 될까요?",
+       "x": [
+        [
+         "¡Qué mala suerte! Muchas gracias por avisar. ¿A qué hora pasa el siguiente tren?",
+         "께 [말]라 [수에르]떼! [무]차스 [그라]시아스 뽀르 아비[사르]. 아 께 [오]라 [빠]사 엘 시[기엔]떼 뜨렌?",
+         "운이 나쁘네요! 알려 주셔서 감사합니다. 다음 기차는 몇 시에 와요?"
+        ],
+        [
+         "¡Qué frío hace! Muchas gracias por la manta. ¿Dónde la dejo luego?",
+         "께 [프리]오 [아]세! [무]차스 [그라]시아스 뽀르 라 [만]따. [돈]데 라 [데]호 [루에]고?",
+         "정말 춥네요! 담요 감사합니다. 나중에 어디 둘까요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "A las ocho menos cuarto, para abrir a las ocho. Traiga pantalón negro.",
+       "p": "아 라스 [오]초 [메]노스 [꾸아르]또, [빠]라 아[브리르] 아 라스 [오]초. [뜨라이]가 빤딸[론] [네]그로.",
+       "m": "8시에 문 여니까 7시 45분까지요. 검은 바지 입고 오세요."
+      },
+      {
+       "s": "me",
+       "t": "Allí estaré, puntual y con pantalón negro. ¡Hasta el sábado!",
+       "p": "아[이] 에스따[레], 뿐[뚜알] 이 꼰 빤딸[론] [네]그로. [아스]따 엘 [사]바도!",
+       "m": "시간 맞춰 검은 바지 입고 갈게요. 토요일에 뵙겠습니다!",
+       "x": [
+        [
+         "Allí estaré, en la playa y con crema solar. ¡Hasta el verano!",
+         "아[이] 에스따[레], 엔 라 [쁠라]야 이 꼰 [끄레]마 솔[라르]. [아스]따 엘 베[라]노!",
+         "바닷가에 선크림 바르고 있을게요. 여름에 봐요!"
+        ],
+        [
+         "Allí estaré, en el museo y con la entrada impresa. ¡Hasta el domingo!",
+         "아[이] 에스따[레], 엔 엘 무[세]오 이 꼰 라 엔[뜨라]다 임[쁘레]사. [아스]따 엘 도[밍]고!",
+         "박물관에 표 출력해서 가 있을게요. 일요일에 봐요!"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Perfecto. Le esperamos el sábado. ¡Que tenga buena semana!",
+       "p": "뻬르[펙]또. 레 에스뻬[라]모스 엘 [사]바도. 께 [뗑]가 [부에]나 세[마]나!",
+       "m": "좋아요. 토요일에 기다릴게요. 좋은 한 주 보내세요!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 21,
+   "theme": "카페 아르바이트 실전",
+   "scenes": [
+    {
+     "title": "첫 주문 받기",
+     "sit": "카페 첫 근무 날, 손님 주문을 받아요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "손님",
+       "t": "Buenos días. Un café con leche y una tostada con tomate, por favor.",
+       "p": "[부에]노스 [디]아스. 운 까[페] 꼰 [레]체 이 [우]나 또스[따]다 꼰 또[마]떼, 뽀르 파[보르].",
+       "m": "안녕하세요. 카페라테 하나랑 토마토 토스트 하나 주세요."
+      },
+      {
+       "s": "me",
+       "t": "Muy bien. ¿El café con leche de vaca o con bebida vegetal?",
+       "p": "무이 비엔. 엘 까[페] 꼰 [레]체 데 [바]까 오 꼰 베[비]다 베헤[딸]?",
+       "m": "네. 카페라테는 우유로 드릴까요, 식물성 음료로 드릴까요?",
+       "x": [
+        [
+         "Muy bien. ¿El autobús de las diez o el de las once?",
+         "무이 비엔. 엘 아우또[부스] 데 라스 디에스 오 엘 데 라스 [온]세?",
+         "네. 10시 버스요, 11시 버스요?"
+        ],
+        [
+         "Muy bien. ¿La camiseta de manga corta o de manga larga?",
+         "무이 비엔. 라 까미[세]따 데 [망]가 [꼬르]따 오 데 [망]가 [라르]가?",
+         "네. 반팔 티셔츠요, 긴팔 티셔츠요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "손님",
+       "t": "De avena, si tienes. Y la tostada, solo con aceite, sin sal.",
+       "p": "데 아[베]나, 시 [띠에]네스. 이 라 또스[따]다, [솔]로 꼰 아[세이]떼, 신 살.",
+       "m": "있으면 귀리 음료로요. 토스트는 올리브유만 뿌리고 소금은 빼 주세요."
+      },
+      {
+       "s": "me",
+       "t": "Perfecto. Son cuatro euros con cincuenta. ¿Para tomar aquí o para llevar?",
+       "p": "뻬르[펙]또. 손 [꾸아]뜨로 [에우]로스 꼰 싱[꾸엔]따. [빠]라 또[마르] 아[끼] 오 [빠]라 예[바르]?",
+       "m": "알겠습니다. 4유로 50센트입니다. 드시고 가세요, 가져가세요?",
+       "x": [
+        [
+         "Perfecto. Son cuatro grados bajo cero. ¿Le presto un abrigo?",
+         "뻬르[펙]또. 손 [꾸아]뜨로 [그라]도스 [바]호 [세]로. 레 [쁘레스]또 운 아[브리]고?",
+         "알겠습니다. 영하 4도예요. 코트 빌려드릴까요?"
+        ],
+        [
+         "Perfecto. Son cuatro paradas de metro. ¿Le dibujo un mapa?",
+         "뻬르[펙]또. 손 [꾸아]뜨로 빠[라]다스 데 [메]뜨로. 레 디[부]호 운 [마]빠?",
+         "알겠습니다. 지하철로 네 정거장이에요. 지도 그려 드릴까요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "손님",
+       "t": "Para tomar aquí, en la terraza.",
+       "p": "[빠]라 또[마르] 아[끼], 엔 라 떼[라]사.",
+       "m": "여기서 먹을게요. 테라스에서요."
+      }
+     ]
+    },
+    {
+     "title": "주문 실수",
+     "sit": "주문을 잘못 가져가서 손님에게 사과해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "손님",
+       "t": "Perdona, yo pedí un cortado, no un café solo.",
+       "p": "뻬르[도]나, 요 뻬[디] 운 꼬르[따]도, 노 운 까[페] [솔]로.",
+       "m": "저기요, 저는 블랙커피가 아니라 코르타도 시켰는데요."
+      },
+      {
+       "s": "me",
+       "t": "Disculpe, ha sido culpa mía. Se lo cambio ahora mismo.",
+       "p": "디스[꿀]뻬, 아 [시]도 [꿀]빠 [미]아. 세 로 [깜]비오 아[오]라 [미스]모.",
+       "m": "죄송합니다, 제 실수예요. 지금 바로 바꿔 드릴게요.",
+       "x": [
+        [
+         "Disculpe, ha sido el viento. Le cierro la ventana ahora mismo.",
+         "디스[꿀]뻬, 아 [시]도 엘 [비엔]또. 레 [시에]로 라 벤[따]나 아[오]라 [미스]모.",
+         "죄송합니다, 바람 때문이에요. 지금 바로 창문 닫아 드릴게요."
+        ],
+        [
+         "Disculpe, ha sido el perro. Le limpio el suelo ahora mismo.",
+         "디스[꿀]뻬, 아 [시]도 엘 [뻬]로. 레 [림]삐오 엘 [수엘]로 아[오]라 [미스]모.",
+         "죄송합니다, 개 때문이에요. 지금 바로 바닥 닦아 드릴게요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "손님",
+       "t": "No pasa nada, hoy hay mucha gente.",
+       "p": "노 [빠]사 [나]다, 오이 아이 [무]차 [헨]떼.",
+       "m": "괜찮아요. 오늘 사람이 많네요."
+      },
+      {
+       "s": "me",
+       "t": "Gracias por su paciencia. Para compensar, le invito a una galleta de la casa.",
+       "p": "[그라]시아스 뽀르 수 빠[시엔]시아. [빠]라 꼼뻰[사르], 레 인[비]또 아 [우]나 가[예]따 데 라 [까]사.",
+       "m": "기다려 주셔서 감사합니다. 죄송한 마음에 쿠키 하나 서비스로 드릴게요.",
+       "x": [
+        [
+         "Gracias por su visita. Para compensar, le devuelvo el libro mañana.",
+         "[그라]시아스 뽀르 수 비[시]따. [빠]라 꼼뻰[사르], 레 데[부엘]보 엘 [리]브로 마[냐]나.",
+         "와 주셔서 감사합니다. 대신 내일 책 돌려드릴게요."
+        ],
+        [
+         "Gracias por la llamada. Para compensar, le envío las fotos esta noche.",
+         "[그라]시아스 뽀르 라 야[마]다. [빠]라 꼼뻰[사르], 레 엔[비]오 라스 [포]또스 [에스]따 [노]체.",
+         "전화 주셔서 감사합니다. 대신 오늘 밤에 사진 보내 드릴게요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "손님",
+       "t": "¡Qué detalle! Así da gusto volver.",
+       "p": "께 데[따]예! 아[시] 다 [구스]또 볼[베르].",
+       "m": "센스 있네요! 이러니 또 오고 싶죠."
+      }
+     ]
+    },
+    {
+     "title": "우유 거품 배우기",
+     "sit": "선배 직원이 우유 거품 내는 법을 가르쳐 줘요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "동료",
+       "t": "Mira, para la espuma metes la boquilla justo debajo de la superficie de la leche.",
+       "p": "[미]라, [빠]라 라 에스[뿌]마 [메]떼스 라 보[끼]야 [후스]또 데[바]호 데 라 수뻬르[피]시에 데 라 [레]체.",
+       "m": "봐, 거품 낼 때는 스팀 노즐을 우유 표면 바로 아래에 넣어."
+      },
+      {
+       "s": "me",
+       "t": "¿Así? Hace un ruido raro, como si silbara.",
+       "p": "아[시]? [아]세 운 [루이]도 [라]로, [꼬]모 시 실[바]라.",
+       "m": "이렇게? 휘파람 부는 것 같은 이상한 소리가 나.",
+       "x": [
+        [
+         "¿Así? Me queda un poco largo, como si fuera de otra talla.",
+         "아[시]? 메 [께]다 운 [뽀]꼬 [라르]고, [꼬]모 시 [푸에]라 데 [오]뜨라 [따]야.",
+         "이렇게? 좀 길어. 다른 사이즈 같아."
+        ],
+        [
+         "¿Así? Sabe un poco a sal, como si fuera agua de mar.",
+         "아[시]? [사]베 운 [뽀]꼬 아 살, [꼬]모 시 [푸에]라 [아]구아 데 마르.",
+         "이렇게? 좀 짜. 바닷물 같아."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "동료",
+       "t": "Bájala un poco más. Ese ruido es bueno, significa que está entrando aire.",
+       "p": "[바]할라 운 [뽀]꼬 마스. [에]세 [루이]도 에스 [부에]노, 시그니[피]까 께 에스[따] 엔[뜨란]도 [아이]레.",
+       "m": "조금 더 내려. 그 소리는 좋은 거야. 공기가 들어간다는 뜻이야."
+      },
+      {
+       "s": "me",
+       "t": "¡Ahora sí! Ha quedado cremosa. ¿Luego me enseñas a dibujar un corazón?",
+       "p": "아[오]라 시! 아 께[다]도 끄레[모]사. [루에]고 메 엔[세]냐스 아 디부[하르] 운 꼬라[손]?",
+       "m": "이제 됐다! 크리미해졌어. 이따 하트 그리는 것도 알려 줄래?",
+       "x": [
+        [
+         "¡Ahora sí! Ha dejado de llover. ¿Luego me prestas tu bicicleta?",
+         "아[오]라 시! 아 데[하]도 데 요[베르]. [루에]고 메 [쁘레스]따스 뚜 비시[끌레]따?",
+         "이제 됐다! 비가 그쳤어. 이따 자전거 빌려줄래?"
+        ],
+        [
+         "¡Ahora sí! Ha empezado la película. ¿Luego me pasas las palomitas?",
+         "아[오]라 시! 아 엠뻬[사]도 라 뻴[리]꿀라. [루에]고 메 [빠]사스 라스 빨로[미]따스?",
+         "이제 됐다! 영화 시작했어. 이따 팝콘 좀 줄래?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "동료",
+       "t": "Claro, cuando baje la gente. Vas muy rápido para ser tu primer día.",
+       "p": "[끌라]로, [꾸안]도 [바]헤 라 [헨]떼. 바스 무이 [라]삐도 [빠]라 세르 뚜 쁘리[메르] [디]아.",
+       "m": "물론, 손님 좀 빠지면. 첫날치고 엄청 빨리 배운다."
+      }
+     ]
+    },
+    {
+     "title": "축구팬 손님",
+     "sit": "단골손님이 어젯밤 경기 이야기를 꺼내요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "손님",
+       "t": "¿Viste el partido de anoche? ¡Qué golazo de Bellingham!",
+       "p": "[비스]떼 엘 빠르[띠]도 데 아[노]체? 께 골[라]소 데 [벨]링암!",
+       "m": "어젯밤 경기 봤어요? 벨링엄 골 대박이었죠!"
+      },
+      {
+       "s": "me",
+       "t": "¡Sí! Llegó desde atrás, como siempre. Es increíble cómo pisa el área.",
+       "p": "시! 예[고] [데스]데 아[뜨라스], [꼬]모 [시엠]쁘레. 에스 잉끄레[이]블레 [꼬]모 [삐]사 엘 [아]레아.",
+       "m": "네! 늘 그렇듯 뒤에서 침투했죠. 페널티 박스에 들어가는 타이밍이 정말 대단해요.",
+       "x": [
+        [
+         "¡Sí! Llovió desde la tarde, como siempre. Es increíble cómo cambia el tiempo.",
+         "시! 요[비오] [데스]데 라 [따르]데, [꼬]모 [시엠]쁘레. 에스 잉끄레[이]블레 [꼬]모 [깜]비아 엘 [띠엠]뽀.",
+         "네! 늘 그렇듯 오후부터 비가 왔죠. 날씨가 어떻게 이렇게 바뀌는지 놀라워요."
+        ],
+        [
+         "¡Sí! Llegó desde Japón, como siempre. Es increíble lo rápido que pasa el tiempo.",
+         "시! 예[고] [데스]데 하[뽄], [꼬]모 [시엠]쁘레. 에스 잉끄레[이]블레 로 [라]삐도 께 [빠]사 엘 [띠엠]뽀.",
+         "네! 늘 그렇듯 일본에서 왔죠. 시간이 정말 빨리 가네요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "손님",
+       "t": "Veo que sabes de fútbol. ¿Juegas?",
+       "p": "[베]오 께 [사]베스 데 [풋]볼. [후에]가스?",
+       "m": "축구 좀 아시네요. 직접 해요?"
+      },
+      {
+       "s": "me",
+       "t": "Sí, en el equipo de la universidad. Ahora le traigo su café, que hoy hay mucha cola.",
+       "p": "시, 엔 엘 에[끼]뽀 데 라 우니베르시[다드]. 아[오]라 레 [뜨라이]고 수 까[페], 께 오이 아이 [무]차 [꼴]라.",
+       "m": "네, 대학 팀에서요. 지금 커피 가져다드릴게요. 오늘 줄이 길어서요.",
+       "x": [
+        [
+         "Sí, en el coro de mi pueblo. Ahora le traigo la partitura, que hoy hay ensayo.",
+         "시, 엔 엘 [꼬]로 데 미 [뿌에]블로. 아[오]라 레 [뜨라이]고 라 빠르띠[뚜]라, 께 오이 아이 엔[사]요.",
+         "네, 우리 동네 합창단에서요. 지금 악보 가져다드릴게요. 오늘 연습이 있어서요."
+        ],
+        [
+         "Sí, en el tercer piso a la izquierda. Ahora le traigo las llaves, que hoy no estoy.",
+         "시, 엔 엘 떼르[세르] [삐]소 아 라 이스[끼에르]다. 아[오]라 레 [뜨라이]고 라스 [야]베스, 께 오이 노 에스[또이].",
+         "네, 3층 왼쪽 집이에요. 지금 열쇠 가져다드릴게요. 오늘 제가 집에 없어서요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "손님",
+       "t": "Claro, claro, no te entretengo más.",
+       "p": "[끌라]로, [끌라]로, 노 떼 엔뜨레[뗑]고 마스.",
+       "m": "그래요, 그래요. 더 붙잡지 않을게요."
+      }
+     ]
+    },
+    {
+     "title": "마감 후",
+     "sit": "마감 후 점장과 첫날을 돌아봐요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "¿Qué tal tu primer día? Has aguantado muy bien la hora punta.",
+       "p": "께 딸 뚜 쁘리[메르] [디]아? 아스 아구안[따]도 무이 비엔 라 [오]라 [뿐]따.",
+       "m": "첫날 어땠어요? 피크 시간 아주 잘 버텼어요."
+      },
+      {
+       "s": "me",
+       "t": "Ha sido intenso, pero me ha gustado. Lo que más me ha costado es acordarme de todos los tipos de café.",
+       "p": "아 [시]도 인[뗀]소, [뻬]로 메 아 구스[따]도. 로 께 마스 메 아 꼬스[따]도 에스 아꼬르[다르]메 데 [또]도스 로스 [띠]뽀스 데 까[페].",
+       "m": "정신없었지만 좋았어요. 커피 종류를 다 기억하는 게 제일 어려웠어요.",
+       "x": [
+        [
+         "Ha sido una tarta enorme, pero me la he comido. Lo que más me ha gustado es la nata.",
+         "아 [시]도 [우]나 [따르]따 에[노르]메, [뻬]로 메 라 에 꼬[미]도. 로 께 마스 메 아 구스[따]도 에스 라 [나]따.",
+         "엄청 큰 케이크였는데 다 먹었어요. 생크림이 제일 좋았어요."
+        ],
+        [
+         "Ha sido un viaje largo, pero ya he llegado. Lo que más me ha costado es dormir en el tren.",
+         "아 [시]도 운 [비아]헤 [라르]고, [뻬]로 야 에 예[가]도. 로 께 마스 메 아 꼬스[따]도 에스 도르[미르] 엔 엘 뜨렌.",
+         "긴 여행이었는데 이제 도착했어요. 기차에서 자는 게 제일 힘들었어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Eso se aprende en una semana. Lo importante es cómo tratas a los clientes.",
+       "p": "[에]소 세 아[쁘렌]데 엔 [우]나 세[마]나. 로 임뽀르[딴]떼 에스 [꼬]모 [뜨라]따스 아 로스 [끌리엔]떼스.",
+       "m": "그건 일주일이면 익혀요. 중요한 건 손님을 어떻게 대하느냐죠."
+      },
+      {
+       "s": "me",
+       "t": "Gracias. Mañana vengo con la lista de cafés estudiada.",
+       "p": "[그라]시아스. 마[냐]나 [벵]고 꼰 라 [리스]따 데 까[페스] 에스뚜[디아]다.",
+       "m": "감사합니다. 내일은 커피 목록을 외워서 올게요.",
+       "x": [
+        [
+         "Gracias. Mañana vengo con la bicicleta arreglada.",
+         "[그라]시아스. 마[냐]나 [벵]고 꼰 라 비시[끌레]따 아레[글라]다.",
+         "감사합니다. 내일은 자전거 고쳐서 올게요."
+        ],
+        [
+         "Gracias. Mañana vengo con el pelo más corto.",
+         "[그라]시아스. 마[냐]나 [벵]고 꼰 엘 [뻴]로 마스 [꼬르]또.",
+         "감사합니다. 내일은 머리 더 짧게 자르고 올게요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "카페 점장",
+       "t": "Así me gusta. Hasta mañana, y descansa.",
+       "p": "아[시] 메 [구스]따. [아스]따 마[냐]나, 이 데스[깐]사.",
+       "m": "좋아요. 내일 봐요, 푹 쉬고."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 22,
+   "theme": "시간 관리 고민",
+   "scenes": [
+    {
+     "title": "너무 바쁜 일주일",
+     "sit": "루시아에게 일정이 너무 많다고 털어놔요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Tienes mala cara. ¿Qué te pasa?",
+       "p": "[띠에]네스 [말]라 [까]라. 께 떼 [빠]사?",
+       "m": "얼굴이 안 좋아 보여. 무슨 일이야?"
+      },
+      {
+       "s": "me",
+       "t": "Entre clases, entrenamientos y la cafetería, no tengo ni un minuto libre.",
+       "p": "[엔]뜨레 [끌라]세스, 엔뜨레나[미엔]또스 이 라 까페떼[리]아, 노 [뗑]고 니 운 미[누]또 [리]브레.",
+       "m": "수업, 훈련, 카페 일까지 하다 보니 1분도 여유가 없어.",
+       "x": [
+        [
+         "Entre tú y yo, el pastel de ayer estaba un poco seco.",
+         "[엔]뜨레 뚜 이 요, 엘 빠스[뗄] 데 아[예르] 에스[따]바 운 [뽀]꼬 [세]꼬.",
+         "우리끼리 얘긴데, 어제 케이크 좀 퍽퍽했어."
+        ],
+        [
+         "Entre la tienda y el banco hay una fuente muy bonita.",
+         "[엔]뜨레 라 [띠엔]다 이 엘 [방]꼬 아이 [우]나 [푸엔]떼 무이 보[니]따.",
+         "가게랑 은행 사이에 정말 예쁜 분수가 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¿Y has pensado en dejar algo?",
+       "p": "이 아스 뻰[사]도 엔 데[하르] [알]고?",
+       "m": "뭔가 그만둘 생각은 해 봤어?"
+      },
+      {
+       "s": "me",
+       "t": "No quiero dejar nada, pero sí organizarme mejor. No sé por dónde empezar.",
+       "p": "노 [끼에]로 데[하르] [나]다, [뻬]로 시 오르가니[사르]메 메[호르]. 노 세 뽀르 [돈]데 엠뻬[사르].",
+       "m": "아무것도 그만두고 싶진 않아. 대신 더 잘 계획하고 싶어. 어디서부터 시작해야 할지 모르겠어.",
+       "x": [
+        [
+         "No quiero comprar nada, pero sí mirar escaparates. No sé a qué hora cierran.",
+         "노 [끼에]로 꼼[쁘라르] [나]다, [뻬]로 시 미[라르] 에스까빠[라]떼스. 노 세 아 께 [오]라 [시에]란.",
+         "아무것도 사고 싶진 않아. 대신 진열장 구경은 하고 싶어. 몇 시에 닫는지 모르겠어."
+        ],
+        [
+         "No quiero comer nada, pero sí beber agua. No sé dónde está la botella.",
+         "노 [끼에]로 꼬[메르] [나]다, [뻬]로 시 베[베르] [아]구아. 노 세 [돈]데 에스[따] 라 보[떼]야.",
+         "아무것도 먹고 싶진 않아. 대신 물은 마시고 싶어. 물병이 어디 있는지 모르겠어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Yo uso una agenda por bloques. Te la enseño esta tarde.",
+       "p": "요 [우]소 [우]나 아[헨]다 뽀르 [블로]께스. 떼 라 엔[세]뇨 [에스]따 [따르]데.",
+       "m": "나는 블록 단위 다이어리 써. 오늘 오후에 보여 줄게."
+      }
+     ]
+    },
+    {
+     "title": "블록 계획표",
+     "sit": "루시아가 시간 관리 방법을 보여 줘요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Mira: cada tarea tiene un bloque de color. Rojo para clases, verde para deporte.",
+       "p": "[미]라: [까]다 따[레]아 [띠에]네 운 [블로]께 데 꼴[로르]. [로]호 [빠]라 [끌라]세스, [베르]데 [빠]라 데[뽀르]떼.",
+       "m": "봐. 할 일마다 색깔 블록이 있어. 수업은 빨강, 운동은 초록."
+      },
+      {
+       "s": "me",
+       "t": "¿Y dónde pones el descanso? Porque yo nunca lo apunto y al final no descanso.",
+       "p": "이 [돈]데 [뽀]네스 엘 데스[깐]소? [뽀르]께 요 [눙]까 로 아[뿐]또 이 알 피[날] 노 데스[깐]소.",
+       "m": "휴식은 어디에 넣어? 나는 한 번도 안 적어서 결국 못 쉬거든.",
+       "x": [
+        [
+         "¿Y dónde pones el abrigo? Porque yo nunca lo cuelgo y al final se arruga.",
+         "이 [돈]데 [뽀]네스 엘 아[브리]고? [뽀르]께 요 [눙]까 로 [꾸엘]고 이 알 피[날] 세 아[루]가.",
+         "코트는 어디에 둬? 나는 한 번도 안 걸어서 결국 구겨지거든."
+        ],
+        [
+         "¿Y dónde pones la sal? Porque yo nunca la encuentro y al final como sin sal.",
+         "이 [돈]데 [뽀]네스 라 살? [뽀르]께 요 [눙]까 라 엥[꾸엔]뜨로 이 알 피[날] [꼬]모 신 살.",
+         "소금은 어디에 둬? 나는 매번 못 찾아서 결국 싱겁게 먹거든."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "En azul, y es sagrado. Si no descansas, rindes menos en todo.",
+       "p": "엔 아[술], 이 에스 사[그라]도. 시 노 데스[깐]사스, [린]데스 [메]노스 엔 [또]도.",
+       "m": "파랑으로. 그리고 그건 절대 안 건드려. 안 쉬면 모든 게 덜 돼."
+      },
+      {
+       "s": "me",
+       "t": "Tiene sentido. Voy a probarlo esta semana y te cuento el domingo.",
+       "p": "[띠에]네 센[띠]도. 보이 아 쁘로[바르]로 [에스]따 세[마]나 이 떼 [꾸엔]또 엘 도[밍]고.",
+       "m": "말이 되네. 이번 주에 해 보고 일요일에 말해 줄게.",
+       "x": [
+        [
+         "Tiene sentido. Voy a pintarlo esta semana y te enseño el resultado.",
+         "[띠에]네 센[띠]도. 보이 아 삔[따르]로 [에스]따 세[마]나 이 떼 엔[세]뇨 엘 레술[따]도.",
+         "말이 되네. 이번 주에 칠하고 결과 보여 줄게."
+        ],
+        [
+         "Tiene sentido. Voy a lavarlo esta semana y te lo devuelvo el domingo.",
+         "[띠에]네 센[띠]도. 보이 아 라[바르]로 [에스]따 세[마]나 이 떼 로 데[부엘]보 엘 도[밍]고.",
+         "말이 되네. 이번 주에 빨아서 일요일에 돌려줄게."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¡Trato hecho! Y nada de mirar el móvil en los bloques de estudio.",
+       "p": "[뜨라]또 [에]초! 이 [나]다 데 미[라르] 엘 [모]빌 엔 로스 [블로]께스 데 에스[뚜]디오.",
+       "m": "약속! 그리고 공부 블록엔 휴대폰 보기 금지."
+      }
+     ]
+    },
+    {
+     "title": "게임 시간 조절",
+     "sit": "마테오가 게임하자고 하지만 시험 기간이에요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "¿Una partida rápida esta noche?",
+       "p": "[우]나 빠르[띠]다 [라]삐다 [에스]따 [노]체?",
+       "m": "오늘 밤 빠르게 한 판?"
+      },
+      {
+       "s": "me",
+       "t": "Hoy no puedo. Esta semana solo juego viernes y sábado, que tengo parciales.",
+       "p": "오이 노 [뿌에]도. [에스]따 세[마]나 [솔]로 [후에]고 [비에르]네스 이 [사]바도, 께 [뗑]고 빠르[시알]레스.",
+       "m": "오늘은 안 돼. 이번 주는 중간고사가 있어서 금요일이랑 토요일만 게임해.",
+       "x": [
+        [
+         "Hoy no hay. Esta semana solo abren la panadería por la mañana.",
+         "오이 노 아이. [에스]따 세[마]나 [솔]로 [아]브렌 라 빠나데[리]아 뽀르 라 마[냐]나.",
+         "오늘은 없어. 이번 주는 빵집이 아침에만 열어."
+        ],
+        [
+         "Hoy no puedo. Esta semana solo riego las plantas por la noche.",
+         "오이 노 [뿌에]도. [에스]따 세[마]나 [솔]로 [리에]고 라스 [쁠란]따스 뽀르 라 [노]체.",
+         "오늘은 안 돼. 이번 주는 밤에만 화분에 물 줘."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Vaya, qué disciplina. ¿No te cuesta?",
+       "p": "[바]야, 께 디스시[쁠리]나. 노 떼 [꾸에스]따?",
+       "m": "와, 절제력 대단하다. 힘들지 않아?"
+      },
+      {
+       "s": "me",
+       "t": "Un poco, pero así juego con la cabeza tranquila, sin pensar en los exámenes.",
+       "p": "운 [뽀]꼬, [뻬]로 아[시] [후에]고 꼰 라 까[베]사 뜨랑[낄]라, 신 뻰[사르] 엔 로스 엑[사]메네스.",
+       "m": "조금. 그래도 이렇게 하면 시험 생각 없이 마음 편하게 게임할 수 있어.",
+       "x": [
+        [
+         "Un poco, pero así como con la mesa limpia, sin migas por todas partes.",
+         "운 [뽀]꼬, [뻬]로 아[시] [꼬]모 꼰 라 [메]사 [림]삐아, 신 [미]가스 뽀르 [또]다스 [빠르]떼스.",
+         "조금. 그래도 이렇게 하면 부스러기 없이 깨끗한 식탁에서 먹을 수 있어."
+        ],
+        [
+         "Un poco, pero así duermo con la ventana abierta, sin pasar calor.",
+         "운 [뽀]꼬, [뻬]로 아[시] [두에르]모 꼰 라 벤[따]나 아[비에르]따, 신 빠[사르] 깔[로르].",
+         "조금. 그래도 이렇게 하면 창문 열고 덥지 않게 잘 수 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Me lo apunto. El viernes te espero en el lobby.",
+       "p": "메 로 아[뿐]또. 엘 [비에르]네스 떼 에스[뻬]로 엔 엘 [로]비.",
+       "m": "참고할게. 금요일에 로비에서 기다린다."
+      }
+     ]
+    },
+    {
+     "title": "학생 상담 센터",
+     "sit": "학생 상담 센터에서 스트레스에 대해 상담해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "상담사",
+       "t": "Me cuenta que últimamente le cuesta concentrarse. ¿Desde cuándo?",
+       "p": "메 [꾸엔]따 께 [울]띠마멘떼 레 [꾸에스]따 꼰센[뜨라르]세. [데스]데 [꾸안]도?",
+       "m": "요즘 집중하기 힘들다고 하셨죠. 언제부터 그랬어요?"
+      },
+      {
+       "s": "me",
+       "t": "Desde que empecé a trabajar los fines de semana. Siento que siempre voy con retraso.",
+       "p": "[데스]데 께 엠뻬[세] 아 뜨라바[하르] 로스 [피]네스 데 세[마]나. [시엔]또 께 [시엠]쁘레 보이 꼰 레[뜨라]소.",
+       "m": "주말에 일하기 시작한 뒤로요. 항상 뒤처지는 느낌이에요.",
+       "x": [
+        [
+         "Desde que compré la tele nueva. Siento que el salón es más pequeño.",
+         "[데스]데 께 꼼[쁘레] 라 [뗄]레 [누에]바. [시엔]또 께 엘 살[론] 에스 마스 뻬[께]뇨.",
+         "새 TV를 산 뒤로요. 거실이 더 좁아진 느낌이에요."
+        ],
+        [
+         "Desde que me corté el flequillo. Siento que me queda muy corto.",
+         "[데스]데 께 메 꼬르[떼] 엘 플레[끼]요. [시엔]또 께 메 [께]다 무이 [꼬르]또.",
+         "앞머리를 자른 뒤로요. 너무 짧은 느낌이에요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "상담사",
+       "t": "Es muy normal en primero. ¿Duerme bien?",
+       "p": "에스 무이 노르[말] 엔 쁘리[메]로. [두에르]메 비엔?",
+       "m": "1학년 때는 아주 흔한 일이에요. 잠은 잘 자요?"
+      },
+      {
+       "s": "me",
+       "t": "Seis horas como mucho. Me acuesto tarde repasando.",
+       "p": "세이스 [오]라스 [꼬]모 [무]초. 메 아[꾸에스]또 [따르]데 레빠[산]도.",
+       "m": "많아야 여섯 시간이요. 복습하느라 늦게 자요.",
+       "x": [
+        [
+         "Seis euros como mucho. Me lo compro en el mercado.",
+         "세이스 [에우]로스 [꼬]모 [무]초. 메 로 [꼼]쁘로 엔 엘 메르[까]도.",
+         "많아야 6유로요. 시장에서 사요."
+        ],
+        [
+         "Seis kilómetros como mucho. Los hago corriendo junto al río.",
+         "세이스 낄[로]메뜨로스 [꼬]모 [무]초. 로스 [아]고 꼬[리엔]도 [훈]또 알 [리]오.",
+         "많아야 6킬로미터요. 강가를 따라 뛰어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "상담사",
+       "t": "Le propongo un plan. Empezaremos por proteger las horas de sueño.",
+       "p": "레 쁘로[뽕]고 운 쁠란. 엠뻬사[레]모스 뽀르 쁘로떼[헤르] 라스 [오]라스 데 [수에]뇨.",
+       "m": "계획을 하나 제안할게요. 먼저 잠자는 시간을 지키는 것부터 시작해요."
+      }
+     ]
+    },
+    {
+     "title": "한 달 뒤",
+     "sit": "한 달 뒤, 루시아와 시간 관리 결과를 이야기해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¿Qué tal la agenda por bloques? ¿Te ha servido?",
+       "p": "께 딸 라 아[헨]다 뽀르 [블로]께스? 떼 아 세르[비]도?",
+       "m": "블록 다이어리 어때? 도움 됐어?"
+      },
+      {
+       "s": "me",
+       "t": "Muchísimo. He sacado un ocho en el parcial y no me he perdido ni un entrenamiento.",
+       "p": "무[치]시모. 에 사[까]도 운 [오]초 엔 엘 빠르[시알] 이 노 메 에 뻬르[디]도 니 운 엔뜨레나[미엔]또.",
+       "m": "엄청. 중간고사에서 8점 받았고 훈련도 한 번도 안 빠졌어.",
+       "x": [
+        [
+         "Muchísimo. He comprado ocho camisetas y no me ha sobrado ni un euro.",
+         "무[치]시모. 에 꼼[쁘라]도 [오]초 까미[세]따스 이 노 메 아 소[브라]도 니 운 [에우]로.",
+         "엄청. 티셔츠 여덟 장 샀더니 1유로도 안 남았어."
+        ],
+        [
+         "Muchísimo. He visto ocho películas y no me he dormido en ninguna.",
+         "무[치]시모. 에 [비스]또 [오]초 뻴[리]꿀라스 이 노 메 에 도르[미]도 엔 닝[구]나.",
+         "엄청. 영화 여덟 편 봤는데 한 번도 안 졸았어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¡Te lo dije! ¿Y los bloques azules los respetas?",
+       "p": "떼 로 [디]헤! 이 로스 [블로]께스 아[술]레스 로스 레스[뻬]따스?",
+       "m": "내가 말했지! 파란 블록은 지키고 있어?"
+      },
+      {
+       "s": "me",
+       "t": "Casi siempre. El domingo por la tarde no toco ni un libro.",
+       "p": "[까]시 [시엠]쁘레. 엘 도[밍]고 뽀르 라 [따르]데 노 [또]꼬 니 운 [리]브로.",
+       "m": "거의 항상. 일요일 오후엔 책 한 권도 안 건드려.",
+       "x": [
+        [
+         "Casi siempre. El domingo por la tarde no abre ni una tienda.",
+         "[까]시 [시엠]쁘레. 엘 도[밍]고 뽀르 라 [따르]데 노 [아]브레 니 [우]나 [띠엔]다.",
+         "거의 항상. 일요일 오후엔 문 여는 가게가 하나도 없어."
+        ],
+        [
+         "Casi siempre. El domingo por la tarde no pasa ni un autobús.",
+         "[까]시 [시엠]쁘레. 엘 도[밍]고 뽀르 라 [따르]데 노 [빠]사 니 운 아우또[부스].",
+         "거의 항상. 일요일 오후엔 버스가 한 대도 안 다녀."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Así se hace. Organizarse también es entrenar.",
+       "p": "아[시] 세 [아]세. 오르가니[사르]세 땀[비엔] 에스 엔뜨레[나르].",
+       "m": "그렇게 하는 거야. 계획 세우는 것도 훈련이야."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 23,
+   "theme": "친구 생일 파티 계획",
+   "scenes": [
+    {
+     "title": "깜짝 파티 제안",
+     "sit": "루시아와 마테오의 생일 깜짝 파티를 계획해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "El sábado es el cumpleaños de Mateo. ¿Le organizamos una fiesta sorpresa?",
+       "p": "엘 [사]바도 에스 엘 꿈쁠레[아]뇨스 데 마[떼]오. 레 오르가니[사]모스 [우]나 [피에스]따 소르[쁘레]사?",
+       "m": "토요일이 마테오 생일이야. 깜짝 파티 해 줄까?"
+      },
+      {
+       "s": "me",
+       "t": "¡Me encanta la idea! Podríamos hacerla en la sala común de la residencia.",
+       "p": "메 엥[깐]따 라 이[데]아! 뽀[드리]아모스 아[세르]라 엔 라 [살]라 꼬[문] 데 라 레시[덴]시아.",
+       "m": "좋은 생각이다! 기숙사 공용실에서 하면 되겠다.",
+       "x": [
+        [
+         "¡Me encanta el color! Podríamos pintar la valla con rayas blancas.",
+         "메 엥[깐]따 엘 꼴[로르]! 뽀[드리]아모스 삔[따르] 라 [바]야 꼰 [라]야스 [블랑]까스.",
+         "색 너무 예쁘다! 울타리에 흰 줄무늬를 칠하면 되겠다."
+        ],
+        [
+         "¡Me encanta el olor! Podríamos comprar otra vela de vainilla.",
+         "메 엥[깐]따 엘 올[로르]! 뽀[드리]아모스 꼼[쁘라르] [오]뜨라 [벨]라 데 바이[니]야.",
+         "향 너무 좋다! 바닐라 향초 하나 더 사면 되겠다."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¿Y cómo lo llevamos allí sin que sospeche?",
+       "p": "이 [꼬]모 로 예[바]모스 아[이] 신 께 소스[뻬]체?",
+       "m": "눈치 못 채게 어떻게 거기로 데려가지?"
+      },
+      {
+       "s": "me",
+       "t": "Le digo que hay una partida de PUBG en pantalla grande. Nunca dice que no.",
+       "p": "레 [디]고 께 아이 [우]나 빠르[띠]다 데 [뻡]지 엔 빤[따]야 [그란]데. [눙]까 [디]세 께 노.",
+       "m": "큰 화면으로 배그 한다고 할게. 절대 거절 안 해.",
+       "x": [
+        [
+         "Le digo que mañana hay huelga de autobuses. Nunca lleva paraguas.",
+         "레 [디]고 께 마[냐]나 아이 [우엘]가 데 아우또[부]세스. [눙]까 [예]바 빠[라]구아스.",
+         "내일 버스 파업이라고 할게. 우산을 절대 안 들고 다녀."
+        ],
+        [
+         "Le digo que hay ofertas en la frutería. Nunca compra melón.",
+         "레 [디]고 께 아이 오[페르]따스 엔 라 프루떼[리]아. [눙]까 [꼼]쁘라 멜[론].",
+         "과일 가게에서 할인한다고 할게. 멜론은 절대 안 사."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¡Perfecto! Tú te encargas de engañarle y yo, de la decoración.",
+       "p": "뻬르[펙]또! 뚜 떼 엥[까르]가스 데 엥가[냐르]레 이 요, 데 라 데꼬라[시온].",
+       "m": "완벽해! 넌 속이는 거 맡고, 난 장식 맡을게."
+      }
+     ]
+    },
+    {
+     "title": "공용실 빌리기",
+     "sit": "기숙사 관리인에게 공용실 사용을 부탁해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "관리인",
+       "t": "¿Quería algo?",
+       "p": "께[리]아 [알]고?",
+       "m": "무슨 일이세요?"
+      },
+      {
+       "s": "me",
+       "t": "Sí. ¿Sería posible usar la sala común el sábado por la tarde para un cumpleaños?",
+       "p": "시. 세[리]아 뽀[시]블레 우[사르] 라 [살]라 꼬[문] 엘 [사]바도 뽀르 라 [따르]데 [빠]라 운 꿈쁠레[아]뇨스?",
+       "m": "네. 토요일 오후에 생일 파티로 공용실을 쓸 수 있을까요?",
+       "x": [
+        [
+         "Sí. ¿Sería posible cambiar el color del coche antes del sábado?",
+         "시. 세[리]아 뽀[시]블레 깜[비아르] 엘 꼴[로르] 델 [꼬]체 [안]떼스 델 [사]바도?",
+         "네. 토요일 전에 차 색깔을 바꿀 수 있을까요?"
+        ],
+        [
+         "Sí. ¿Sería posible cortar el césped del vecino por la tarde?",
+         "시. 세[리]아 뽀[시]블레 꼬르[따르] 엘 [세스]뻬드 델 베[시]노 뽀르 라 [따르]데?",
+         "네. 오후에 이웃집 잔디를 깎아도 될까요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "관리인",
+       "t": "Sí, de cinco a nueve. Pero la música, baja, y todo recogido al terminar.",
+       "p": "시, 데 [싱]꼬 아 [누에]베. [뻬]로 라 [무]시까, [바]하, 이 [또]도 레꼬[히]도 알 떼르미[나르].",
+       "m": "네, 5시부터 9시까지요. 대신 음악은 작게, 끝나면 다 치워야 해요."
+      },
+      {
+       "s": "me",
+       "t": "Por supuesto. Nos comprometemos a dejarlo todo como estaba.",
+       "p": "뽀르 수[뿌에스]또. 노스 꼼쁘로메[떼]모스 아 데[하르]로 [또]도 [꼬]모 에스[따]바.",
+       "m": "물론이죠. 원래대로 다 정리해 놓겠다고 약속드려요.",
+       "x": [
+        [
+         "Por supuesto. Nos comprometemos a pintar la valla de verde.",
+         "뽀르 수[뿌에스]또. 노스 꼼쁘로메[떼]모스 아 삔[따르] 라 [바]야 데 [베르]데.",
+         "물론이죠. 울타리를 초록색으로 칠하겠다고 약속드려요."
+        ],
+        [
+         "Por supuesto. Nos comprometemos a cuidar del gato del vecino.",
+         "뽀르 수[뿌에스]또. 노스 꼼쁘로메[떼]모스 아 꾸이[다르] 델 [가]또 델 베[시]노.",
+         "물론이죠. 이웃집 고양이를 돌봐 주겠다고 약속드려요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "관리인",
+       "t": "Entonces se lo apunto. Y felicidades a su amigo de mi parte.",
+       "p": "엔[똔]세스 세 로 아[뿐]또. 이 펠리시[다]데스 아 수 아[미]고 데 미 [빠르]떼.",
+       "m": "그럼 적어 둘게요. 친구분께 생일 축하한다고 전해 주세요."
+      }
+     ]
+    },
+    {
+     "title": "준비물 나누기",
+     "sit": "다른 친구와 파티 준비물을 나눠요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "친구",
+       "t": "¿Qué traigo yo? Dime algo que no sea caro, que voy justo de dinero.",
+       "p": "께 [뜨라이]고 요? [디]메 [알]고 께 노 [세]아 [까]로, 께 보이 [후스]또 데 디[네]로.",
+       "m": "나는 뭐 가져가? 비싸지 않은 걸로 말해 줘. 돈이 좀 빠듯해."
+      },
+      {
+       "s": "me",
+       "t": "Trae vasos, platos y servilletas. Con eso ya nos ayudas un montón.",
+       "p": "[뜨라]에 [바]소스, [쁠라]또스 이 세르비[예]따스. 꼰 [에]소 야 노스 아[유]다스 운 몬[똔].",
+       "m": "컵이랑 접시, 냅킨 가져와. 그것만 해도 엄청 도움 돼.",
+       "x": [
+        [
+         "Trae chanclas, toalla y crema solar. Con eso ya puedes ir a la playa.",
+         "[뜨라]에 [창]끌라스, 또[아]야 이 [끄레]마 솔[라르]. 꼰 [에]소 야 [뿌에]데스 이르 아 라 [쁠라]야.",
+         "슬리퍼, 수건, 선크림 가져와. 그거면 바다 갈 수 있어."
+        ],
+        [
+         "Trae el pasaporte, el billete y la maleta. Con eso ya puedes embarcar.",
+         "[뜨라]에 엘 빠사[뽀르]떼, 엘 비[예]떼 이 라 말[레]따. 꼰 [에]소 야 [뿌에]데스 엠바르[까르].",
+         "여권, 표, 여행 가방 가져와. 그거면 탑승할 수 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "친구",
+       "t": "Hecho. ¿Y la tarta quién la hace?",
+       "p": "[에]초. 이 라 [따르]따 끼엔 라 [아]세?",
+       "m": "좋아. 케이크는 누가 만들어?"
+      },
+      {
+       "s": "me",
+       "t": "La encargo yo en la pastelería de al lado. De chocolate, su favorita.",
+       "p": "라 엥[까르]고 요 엔 라 빠스뗄레[리]아 데 알 [라]도. 데 초꼴[라]떼, 수 파보[리]따.",
+       "m": "내가 옆 제과점에 주문할게. 마테오가 제일 좋아하는 초콜릿으로.",
+       "x": [
+        [
+         "La plancho yo en la lavandería de al lado. De algodón, su favorita.",
+         "라 [쁠란]초 요 엔 라 라반데[리]아 데 알 [라]도. 데 알고[돈], 수 파보[리]따.",
+         "내가 옆 세탁소에서 다릴게. 그 애가 제일 좋아하는 면으로."
+        ],
+        [
+         "La aparco yo en el garaje de al lado. Es la moto de mi tío.",
+         "라 아[빠르]꼬 요 엔 엘 가[라]헤 데 알 [라]도. 에스 라 [모]또 데 미 [띠]오.",
+         "내가 옆 차고에 세워 둘게. 우리 삼촌 오토바이야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "친구",
+       "t": "¡Genial! Y yo me encargo de la lista de música.",
+       "p": "헤[니알]! 이 요 메 엥[까르]고 데 라 [리스]따 데 [무]시까.",
+       "m": "좋아! 그럼 나는 플레이리스트 맡을게."
+      }
+     ]
+    },
+    {
+     "title": "선물 고르기",
+     "sit": "가게에서 루시아와 선물을 골라요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¿Le regalamos una camiseta de fútbol? Le encantan las retro.",
+       "p": "레 레갈[라]모스 [우]나 까미[세]따 데 [풋]볼? 레 엥[깐]딴 라스 [레]뜨로.",
+       "m": "축구 유니폼 선물할까? 레트로 유니폼 엄청 좋아하잖아."
+      },
+      {
+       "s": "me",
+       "t": "¡Buena idea! Esa del Chelsea de la época de Hazard le va a encantar.",
+       "p": "[부에]나 이[데]아! [에]사 델 [첼]시 데 라 [에]뽀까 데 아[사]르 레 바 아 엥깐[따르].",
+       "m": "좋은 생각! 아자르 뛰던 시절 첼시 유니폼이면 완전 좋아할 거야.",
+       "x": [
+        [
+         "¡Buena idea! Esa sartén de la época de mi abuela ya está muy vieja.",
+         "[부에]나 이[데]아! [에]사 사르[뗀] 데 라 [에]뽀까 데 미 아[부엘]라 야 에스[따] 무이 [비에]하.",
+         "좋은 생각! 우리 할머니 때부터 쓰던 프라이팬은 이제 너무 낡았어."
+        ],
+        [
+         "¡Buena idea! Ese sofá de la época del piso del centro ocupa mucho.",
+         "[부에]나 이[데]아! [에]세 소[파] 데 라 [에]뽀까 델 [삐]소 델 [센]뜨로 오[꾸]빠 [무]초.",
+         "좋은 생각! 시내 집 살 때 쓰던 소파는 자리를 너무 차지해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Cuesta sesenta euros. ¿Lo pagamos entre todo el grupo?",
+       "p": "[꾸에스]따 세[센]따 [에우]로스. 로 빠[가]모스 [엔]뜨레 [또]도 엘 [그루]뽀?",
+       "m": "60유로네. 다 같이 나눠서 낼까?"
+      },
+      {
+       "s": "me",
+       "t": "Sí. Somos seis, así que sale a diez euros por persona.",
+       "p": "시. [소]모스 세이스, 아[시] 께 [살]레 아 디에스 [에우]로스 뽀르 뻬르[소]나.",
+       "m": "응. 우리 여섯 명이니까 한 사람당 10유로야.",
+       "x": [
+        [
+         "Sí. Son las seis, así que la tienda cierra en diez minutos.",
+         "시. 손 라스 세이스, 아[시] 께 라 [띠엔]다 [시에]라 엔 디에스 미[누]또스.",
+         "응. 6시니까 가게가 10분 뒤에 닫아."
+        ],
+        [
+         "Sí. Tiene seis bolsillos, así que caben diez bolígrafos.",
+         "시. [띠에]네 세이스 볼[시]요스, 아[시] 께 [까]벤 디에스 볼[리]그라포스.",
+         "응. 주머니가 여섯 개라서 볼펜 열 자루가 들어가."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Perfecto. Pido que nos lo envuelvan para regalo.",
+       "p": "뻬르[펙]또. [삐]도 께 노스 로 엔[부엘]반 [빠]라 레[갈]로.",
+       "m": "좋아. 선물 포장해 달라고 할게."
+      }
+     ]
+    },
+    {
+     "title": "파티 당일",
+     "sit": "마테오가 들어오고 모두가 깜짝 놀라게 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "¿Dónde está la pantalla grande? ¿Por qué está todo a oscuras?",
+       "p": "[돈]데 에스[따] 라 빤[따]야 [그란]데? 뽀르 께 에스[따] [또]도 아 오스[꾸]라스?",
+       "m": "큰 화면 어디 있어? 왜 이렇게 다 어두워?"
+      },
+      {
+       "s": "me",
+       "t": "¡Sorpresa! ¡Feliz cumpleaños! No hay partida, pero hay tarta de chocolate.",
+       "p": "소르[쁘레]사! 펠[리스] 꿈쁠레[아]뇨스! 노 아이 빠르[띠]다, [뻬]로 아이 [따르]따 데 초꼴[라]떼.",
+       "m": "서프라이즈! 생일 축하해! 게임은 없지만 초콜릿 케이크가 있어.",
+       "x": [
+        [
+         "¡Cuidado! ¡El suelo está mojado! No hay toallas, pero hay una fregona.",
+         "꾸이[다]도! 엘 [수엘]로 에스[따] 모[하]도! 노 아이 또[아]야스, [뻬]로 아이 [우]나 프레[고]나.",
+         "조심해! 바닥 젖었어! 수건은 없지만 대걸레는 있어."
+        ],
+        [
+         "¡Silencio! ¡Hay un examen! No se pueden usar móviles, pero sí calculadora.",
+         "실[렌]시오! 아이 운 엑[사]멘! 노 세 [뿌에]덴 우[사르] [모]빌레스, [뻬]로 시 깔꿀라[도]라.",
+         "조용! 시험 중이야! 휴대폰은 안 되지만 계산기는 돼."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "¡No me lo puedo creer! ¿Habéis organizado todo esto por mí?",
+       "p": "노 메 로 [뿌에]도 끄레[에르]! 아[베이스] 오르가니[사]도 [또]도 [에스]또 뽀르 미?",
+       "m": "믿을 수가 없어! 이거 다 나 때문에 준비한 거야?"
+      },
+      {
+       "s": "me",
+       "t": "Ha sido idea de Lucía, pero ha ayudado todo el grupo. Venga, abre el regalo.",
+       "p": "아 [시]도 이[데]아 데 루[시]아, [뻬]로 아 아유[다]도 [또]도 엘 [그루]뽀. [벵]가, [아]브레 엘 레[갈]로.",
+       "m": "루시아 아이디어였는데, 다 같이 도왔어. 어서 선물 열어 봐.",
+       "x": [
+        [
+         "Ha sido culpa del viento, pero ya hemos cerrado la ventana. Venga, siéntate.",
+         "아 [시]도 [꿀]빠 델 [비엔]또, [뻬]로 야 [에]모스 세[라]도 라 벤[따]나. [벵]가, [시엔]따떼.",
+         "바람 때문이었는데, 창문은 이미 닫았어. 어서 앉아."
+        ],
+        [
+         "Ha sido la lavadora, pero ya hemos secado el suelo. Venga, pasa.",
+         "아 [시]도 라 라바[도]라, [뻬]로 야 [에]모스 세[까]도 엘 [수엘]로. [벵]가, [빠]사.",
+         "세탁기 때문이었는데, 바닥은 이미 말렸어. 어서 들어와."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "¡La camiseta de Hazard! Sois lo mejor que me ha pasado este año.",
+       "p": "라 까미[세]따 데 아[사]르! 소이스 로 메[호르] 께 메 아 빠[사]도 [에스]떼 [아]뇨.",
+       "m": "아자르 유니폼! 너희가 올해 나한테 일어난 최고의 일이야."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 24,
+   "theme": "유럽 축구 투어 여행 계획",
+   "scenes": [
+    {
+     "title": "여행 코스 정하기",
+     "sit": "마테오와 축구 투어 여행 코스를 정해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Tenemos diez días y un presupuesto ajustado. ¿Qué estadios vemos?",
+       "p": "떼[네]모스 디에스 [디]아스 이 운 쁘레수[뿌에스]또 아후스[따]도. 께 에스[따]디오스 [베]모스?",
+       "m": "열흘이고 예산은 빠듯해. 어느 경기장 갈까?"
+      },
+      {
+       "s": "me",
+       "t": "Propongo Londres y Mánchester, y luego volamos a Múnich. Así vemos dos ligas.",
+       "p": "쁘로[뽕]고 [론]드레스 이 [만]체스떼르, 이 [루에]고 볼[라]모스 아 [무]닉. 아[시] [베]모스 도스 [리]가스.",
+       "m": "런던이랑 맨체스터, 그다음 뮌헨으로 날아가자. 그러면 두 리그를 볼 수 있어.",
+       "x": [
+        [
+         "Propongo pasta y ensalada, y luego helado de limón. Así comemos ligero.",
+         "쁘로[뽕]고 [빠스]따 이 엔살[라]다, 이 [루에]고 엘[라]도 데 리[몬]. 아[시] 꼬[메]모스 리[헤]로.",
+         "파스타랑 샐러드, 그다음 레몬 아이스크림. 그러면 가볍게 먹을 수 있어."
+        ],
+        [
+         "Propongo pintar el salón y luego el pasillo. Así aprovechamos la pintura.",
+         "쁘로[뽕]고 삔[따르] 엘 살[론] 이 [루에]고 엘 빠[시]요. 아[시] 아쁘로베[차]모스 라 삔[뚜]라.",
+         "거실 칠하고 그다음 복도도 칠하자. 그러면 페인트를 남김없이 쓸 수 있어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Pero en verano no hay liga. Solo podríamos hacer los tours de los estadios.",
+       "p": "[뻬]로 엔 베[라]노 노 아이 [리]가. [솔]로 뽀[드리]아모스 아[세르] 로스 또우르스 데 로스 에스[따]디오스.",
+       "m": "근데 여름엔 리그가 없잖아. 경기장 투어만 할 수 있을 거야."
+      },
+      {
+       "s": "me",
+       "t": "Es verdad. Entonces mejor en primavera, aunque tengamos menos días.",
+       "p": "에스 베르[다드]. 엔[똔]세스 메[호르] 엔 쁘리마[베]라, [아웅]께 뗑[가]모스 [메]노스 [디]아스.",
+       "m": "맞다. 그럼 날짜는 줄더라도 봄에 가는 게 낫겠다.",
+       "x": [
+        [
+         "Es verdad. Entonces mejor con limón, aunque esté más ácido.",
+         "에스 베르[다드]. 엔[똔]세스 메[호르] 꼰 리[몬], [아웅]께 에스[떼] 마스 [아]시도.",
+         "맞다. 그럼 좀 시더라도 레몬 넣는 게 낫겠다."
+        ],
+        [
+         "Es verdad. Entonces mejor en el armario, aunque ocupe más sitio.",
+         "에스 베르[다드]. 엔[똔]세스 메[호르] 엔 엘 아르[마]리오, [아웅]께 오[꾸]뻬 마스 [시]띠오.",
+         "맞다. 그럼 자리를 더 차지하더라도 옷장에 두는 게 낫겠다."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Vale. Miro el calendario de partidos y lo cuadramos.",
+       "p": "[발]레. [미]로 엘 깔렌[다]리오 데 빠르[띠]도스 이 로 꾸아[드라]모스.",
+       "m": "좋아. 경기 일정 보고 맞춰 보자."
+      }
+     ]
+    },
+    {
+     "title": "여행사 상담",
+     "sit": "학생 여행사에서 숙소와 교통편을 상담해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "여행사 직원",
+       "t": "¿Para cuántas personas sería el viaje?",
+       "p": "[빠]라 [꾸안]따스 뻬르[소]나스 세[리]아 엘 [비아]헤?",
+       "m": "여행은 몇 분이세요?"
+      },
+      {
+       "s": "me",
+       "t": "Para dos estudiantes. Buscamos albergues baratos y bien comunicados con los estadios.",
+       "p": "[빠]라 도스 에스뚜[디안]떼스. 부스[까]모스 알[베르]게스 바[라]또스 이 비엔 꼬무니[까]도스 꼰 로스 에스[따]디오스.",
+       "m": "학생 두 명이요. 저렴하고 경기장까지 교통이 편한 호스텔을 찾고 있어요.",
+       "x": [
+        [
+         "Para dos kilos. Buscamos naranjas dulces y sin pepitas.",
+         "[빠]라 도스 [낄]로스. 부스[까]모스 나[란]하스 [둘]세스 이 신 뻬[삐]따스.",
+         "2킬로요. 달고 씨 없는 오렌지를 찾고 있어요."
+        ],
+        [
+         "Para dos noches. Buscamos un perro que no ladre mucho.",
+         "[빠]라 도스 [노]체스. 부스[까]모스 운 [뻬]로 께 노 [라]드레 [무]초.",
+         "이틀 밤이요. 많이 안 짖는 개를 찾고 있어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "여행사 직원",
+       "t": "Con el carné joven tienen descuento en trenes y en algunos albergues.",
+       "p": "꼰 엘 까르[네] [호]벤 [띠에]넨 데스[꾸엔]또 엔 [뜨레]네스 이 엔 알[구]노스 알[베르]게스.",
+       "m": "청년 카드가 있으면 기차랑 일부 호스텔에서 할인돼요."
+      },
+      {
+       "s": "me",
+       "t": "¡Qué bien! ¿Y conviene reservar ya o podemos esperar un poco?",
+       "p": "께 비엔! 이 꼰[비에]네 레세르[바르] 야 오 뽀[데]모스 에스뻬[라르] 운 [뽀]꼬?",
+       "m": "잘됐네요! 지금 바로 예약하는 게 좋을까요, 좀 기다려도 될까요?",
+       "x": [
+        [
+         "¡Qué bien! ¿Y conviene regarlo ya o podemos esperar a la noche?",
+         "께 비엔! 이 꼰[비에]네 레[가르]로 야 오 뽀[데]모스 에스뻬[라르] 아 라 [노]체?",
+         "잘됐네요! 지금 물 주는 게 좋을까요, 밤까지 기다려도 될까요?"
+        ],
+        [
+         "¡Qué bien! ¿Y conviene pintarlo ya o esperamos a que se seque?",
+         "께 비엔! 이 꼰[비에]네 삔[따르]로 야 오 에스뻬[라]모스 아 께 세 [세]께?",
+         "잘됐네요! 지금 칠하는 게 좋을까요, 마를 때까지 기다릴까요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "여행사 직원",
+       "t": "Yo reservaría ya. Los días de partido los precios suben mucho.",
+       "p": "요 레세르바[리]아 야. 로스 [디]아스 데 빠르[띠]도 로스 [쁘레]시오스 [수]벤 [무]초.",
+       "m": "저라면 지금 예약하겠어요. 경기 있는 날은 가격이 많이 올라요."
+      }
+     ]
+    },
+    {
+     "title": "경기 티켓",
+     "sit": "루시아와 경기 티켓 구하는 방법을 이야기해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¿Y las entradas? Dicen que para ver al Arsenal es casi imposible conseguirlas.",
+       "p": "이 라스 엔[뜨라]다스? [디]센 께 [빠]라 베르 알 아르세[날] 에스 [까]시 임뽀[시]블레 꼰세[기르]라스.",
+       "m": "표는? 아스날 경기는 표 구하기가 거의 불가능하대."
+      },
+      {
+       "s": "me",
+       "t": "Hay que registrarse en la web oficial y comprarlas el día que salen. Nada de reventa.",
+       "p": "아이 께 레히스[뜨라르]세 엔 라 우엡 오피[시알] 이 꼼[쁘라르]라스 엘 [디]아 께 [살]렌. [나]다 데 레[벤]따.",
+       "m": "공식 홈페이지에 가입해서 표 풀리는 날 사야 해. 암표는 절대 안 돼.",
+       "x": [
+        [
+         "Hay que pelar las patatas y freírlas en aceite caliente. Nada de microondas.",
+         "아이 께 뻴[라르] 라스 빠[따]따스 이 프레[이르]라스 엔 아[세이]떼 깔[리엔]떼. [나]다 데 미끄로[온]다스.",
+         "감자 껍질을 벗기고 뜨거운 기름에 튀겨야 해. 전자레인지는 절대 안 돼."
+        ],
+        [
+         "Hay que doblar la ropa y meterla en la maleta. Nada de arrugas.",
+         "아이 께 도[블라르] 라 [로]빠 이 메[떼르]라 엔 라 말[레]따. [나]다 데 아[루]가스.",
+         "옷을 개서 여행 가방에 넣어야 해. 구김은 절대 안 돼."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¿Y si no las conseguís?",
+       "p": "이 시 노 라스 꼰세[기스]?",
+       "m": "못 구하면?"
+      },
+      {
+       "s": "me",
+       "t": "Pues hacemos el tour del estadio y vemos el partido en la tele del albergue.",
+       "p": "뿌에스 아[세]모스 엘 뚜르 델 에스[따]디오 이 [베]모스 엘 빠르[띠]도 엔 라 [뗄]레 델 알[베르]게.",
+       "m": "그럼 경기장 투어 하고 경기는 호스텔 TV로 보지 뭐.",
+       "x": [
+        [
+         "Pues llamamos al fontanero y que lo arregle mañana.",
+         "뿌에스 야[마]모스 알 폰따[네]로 이 께 로 아[레]글레 마[냐]나.",
+         "그럼 배관공 불러서 내일 고쳐 달라고 하지 뭐."
+        ],
+        [
+         "Pues cambiamos la bombilla y encendemos la lámpara.",
+         "뿌에스 깜[비아]모스 라 봄[비]야 이 엔센[데]모스 라 [람]빠라.",
+         "그럼 전구 갈고 스탠드 켜지 뭐."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "Muy sensato. Y mándame fotos de todo.",
+       "p": "무이 센[사]또. 이 [만]다메 [포]또스 데 [또]도.",
+       "m": "현명하네. 다 사진 찍어서 보내 줘."
+      }
+     ]
+    },
+    {
+     "title": "예산 짜기",
+     "sit": "마테오와 여행 예산을 계산해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Vuelos, albergues y tours... ya vamos por seiscientos euros cada uno.",
+       "p": "[부엘]로스, 알[베르]게스 이 또우르스... 야 [바]모스 뽀르 세이스[시엔]또스 [에우]로스 [까]다 [우]노.",
+       "m": "항공권, 호스텔, 투어... 벌써 한 사람당 600유로야."
+      },
+      {
+       "s": "me",
+       "t": "Con lo que he ahorrado en la cafetería me llega, pero hay que controlar las comidas.",
+       "p": "꼰 로 께 에 아오[라]도 엔 라 까페떼[리]아 메 [예]가, [뻬]로 아이 께 꼰뜨롤[라르] 라스 꼬[미]다스.",
+       "m": "카페에서 모은 돈이면 충분해. 그래도 식비는 아껴야 해.",
+       "x": [
+        [
+         "Con lo que he plantado en el huerto me llega, pero hay que regar más.",
+         "꼰 로 께 에 쁠란[따]도 엔 엘 [우에르]또 메 [예]가, [뻬]로 아이 께 레[가르] 마스.",
+         "텃밭에 심은 걸로 충분해. 그래도 물은 더 줘야 해."
+        ],
+        [
+         "Con la pintura que sobró del salón me llega, pero hay que abrir la ventana.",
+         "꼰 라 삔[뚜]라 께 소[브로] 델 살[론] 메 [예]가, [뻬]로 아이 께 아[브리르] 라 벤[따]나.",
+         "거실 칠하고 남은 페인트로 충분해. 그래도 창문은 열어야 해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Podemos desayunar en el albergue y hacer bocadillos para el mediodía.",
+       "p": "뽀[데]모스 데사유[나르] 엔 엘 알[베르]게 이 아[세르] 보까[디]요스 [빠]라 엘 메디오[디]아.",
+       "m": "아침은 호스텔에서 먹고 점심은 샌드위치 싸 가면 되지."
+      },
+      {
+       "s": "me",
+       "t": "Y una cena especial cerca del estadio el día del partido. Eso no lo negocio.",
+       "p": "이 [우]나 [세]나 에스뻬[시알] [세르]까 델 에스[따]디오 엘 [디]아 델 빠르[띠]도. [에]소 노 로 네[고]시오.",
+       "m": "그리고 경기 날엔 경기장 근처에서 특별한 저녁 한 번. 그건 양보 못 해.",
+       "x": [
+        [
+         "Y una siesta larga en el sofá el día de la mudanza. Eso no lo negocio.",
+         "이 [우]나 [시에스]따 [라르]가 엔 엘 소[파] 엘 [디]아 데 라 무[단]사. [에]소 노 로 네[고]시오.",
+         "그리고 이삿날엔 소파에서 긴 낮잠. 그건 양보 못 해."
+        ],
+        [
+         "Y un paraguas grande en la mochila el día de la boda. Eso no lo negocio.",
+         "이 운 빠[라]구아스 [그란]데 엔 라 모[칠]라 엘 [디]아 데 라 [보]다. [에]소 노 로 네[고]시오.",
+         "그리고 결혼식 날엔 가방에 큰 우산. 그건 양보 못 해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Trato hecho. Abro una hoja de cálculo y lo apuntamos todo.",
+       "p": "[뜨라]또 [에]초. [아]브로 [우]나 [오]하 데 [깔]꿀로 이 로 아뿐[따]모스 [또]도.",
+       "m": "좋아. 스프레드시트 열어서 다 적자."
+      }
+     ]
+    },
+    {
+     "title": "아빠 설득하기",
+     "sit": "아빠에게 여행 계획을 설명해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "아빠",
+       "t": "¿Diez días por Europa sin ningún adulto?",
+       "p": "디에스 [디]아스 뽀르 에우[로]빠 신 닝[군] 아[둘]또?",
+       "m": "어른 없이 열흘이나 유럽을?"
+      },
+      {
+       "s": "me",
+       "t": "Ya tengo dieciocho años, y lo tenemos todo planeado: vuelos, albergues y presupuesto.",
+       "p": "야 [뗑]고 디에[시오]초 [아]뇨스, 이 로 떼[네]모스 [또]도 쁠라네[아]도: [부엘]로스, 알[베르]게스 이 쁘레수[뿌에스]또.",
+       "m": "저 이제 열여덟 살이에요. 비행기, 숙소, 예산까지 다 계획해 놨어요.",
+       "x": [
+        [
+         "Ya tengo diecinueve camisetas, y las tengo todas dobladas en el armario.",
+         "야 [뗑]고 디에시[누에]베 까미[세]따스, 이 라스 [뗑]고 [또]다스 도[블라]다스 엔 엘 아르[마]리오.",
+         "저 이제 티셔츠가 열아홉 장이에요. 다 개서 옷장에 넣어 놨어요."
+        ],
+        [
+         "Ya tengo dieciocho plantas, y las riego todas los domingos.",
+         "야 [뗑]고 디에[시오]초 [쁠란]따스, 이 라스 [리에]고 [또]다스 로스 도[밍]고스.",
+         "저 이제 화분이 열여덟 개예요. 일요일마다 다 물 줘요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "아빠",
+       "t": "¿Y si pasa algo?",
+       "p": "이 시 [빠]사 [알]고?",
+       "m": "무슨 일 생기면?"
+      },
+      {
+       "s": "me",
+       "t": "Os mando la ubicación cada día y os llamo todas las noches. Además, llevo seguro de viaje.",
+       "p": "오스 [만]도 라 우비까[시온] [까]다 [디]아 이 오스 [야]모 [또]다스 라스 [노]체스. 아데[마스], [예]보 세[구]로 데 [비아]헤.",
+       "m": "매일 위치 보내고 매일 밤 전화할게요. 게다가 여행자 보험도 들었어요.",
+       "x": [
+        [
+         "Os mando una postal desde la playa y os traigo arena. Además, llevo gafas de sol.",
+         "오스 [만]도 [우]나 뽀스[딸] [데스]데 라 [쁠라]야 이 오스 [뜨라이]고 아[레]나. 아데[마스], [예]보 [가]파스 데 솔.",
+         "바닷가에서 엽서 보내고 모래 가져올게요. 게다가 선글라스도 챙겨요."
+        ],
+        [
+         "Os hago la cena cada día y friego los platos. Además, llevo delantal.",
+         "오스 [아]고 라 [세]나 [까]다 [디]아 이 [프리에]고 로스 [쁠라]또스. 아데[마스], [예]보 델란[딸].",
+         "매일 저녁 해 드리고 설거지할게요. 게다가 앞치마도 둘러요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "아빠",
+       "t": "Vale, me has convencido. Pero a la vuelta, nos invitas a cenar con lo que te sobre.",
+       "p": "[발]레, 메 아스 꼰벤[시]도. [뻬]로 아 라 [부엘]따, 노스 인[비]따스 아 세[나르] 꼰 로 께 떼 [소]브레.",
+       "m": "좋아, 설득됐다. 대신 돌아오면 남은 돈으로 저녁 한 번 사."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 25,
+   "theme": "리더로서 갈등 해결",
+   "scenes": [
+    {
+     "title": "훈련 중 다툼",
+     "sit": "훈련 중 두 팀원이 다퉈서 말려요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "팀원",
+       "t": "¡Siempre pierde el balón en el mismo sitio! ¡Así no se puede jugar!",
+       "p": "[시엠]쁘레 [삐에르]데 엘 발[론] 엔 엘 [미스]모 [시]띠오! 아[시] 노 세 [뿌에]데 후[가르]!",
+       "m": "쟤는 맨날 같은 곳에서 공을 뺏겨! 이러면 경기 못 해!"
+      },
+      {
+       "s": "me",
+       "t": "Para, para. Así no solucionamos nada. Lo hablamos con calma después del entrenamiento.",
+       "p": "[빠]라, [빠]라. 아[시] 노 솔루시오[나]모스 [나]다. 로 아[블라]모스 꼰 [깔]마 데스[뿌에스] 델 엔뜨레나[미엔]또.",
+       "m": "그만, 그만. 이러면 아무것도 해결 안 돼. 훈련 끝나고 차분하게 이야기하자.",
+       "x": [
+        [
+         "Para, para. Así no se cocina el arroz. Hay que echar más agua.",
+         "[빠]라, [빠]라. 아[시] 노 세 꼬[시]나 엘 아[로스]. 아이 께 에[차르] 마스 [아]구아.",
+         "그만, 그만. 그렇게 하면 밥이 안 돼. 물을 더 부어야 해."
+        ],
+        [
+         "Para, para. Así no se dobla la camisa. Primero van las mangas.",
+         "[빠]라, [빠]라. 아[시] 노 세 [도]블라 라 까[미]사. 쁘리[메]로 반 라스 [망]가스.",
+         "그만, 그만. 그렇게 하면 셔츠가 안 개져. 소매부터 해야 해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "팀원",
+       "t": "Vale, pero que conste que no es la primera vez.",
+       "p": "[발]레, [뻬]로 께 [꼰스]떼 께 노 에스 라 쁘리[메]라 베스.",
+       "m": "알았어. 근데 이번이 처음이 아니라는 건 알아 둬."
+      },
+      {
+       "s": "me",
+       "t": "Lo sé. Os escucho por separado, primero a ti y luego a él. Nadie va a quedar mal.",
+       "p": "로 세. 오스 에스[꾸]초 뽀르 세빠[라]도, 쁘리[메]로 아 띠 이 [루에]고 아 엘. [나]디에 바 아 께[다르] 말.",
+       "m": "알아. 따로따로 이야기 들을게. 너 먼저, 그다음에 쟤. 아무도 망신당하지 않게 할게.",
+       "x": [
+        [
+         "Lo sé. Os preparo dos bocadillos, uno de queso y otro de jamón. Nadie va a pasar hambre.",
+         "로 세. 오스 쁘레[빠]로 도스 보까[디]요스, [우]노 데 [께]소 이 [오]뜨로 데 하[몬]. [나]디에 바 아 빠[사르] [암]브레.",
+         "알아. 샌드위치 두 개 만들어 줄게. 하나는 치즈, 하나는 하몬. 아무도 배 안 고플 거야."
+        ],
+        [
+         "Lo sé. Os presto dos paraguas, uno rojo y otro azul. Nadie se va a mojar.",
+         "로 세. 오스 [쁘레스]또 도스 빠[라]구아스, [우]노 [로]호 이 [오]뜨로 아[술]. [나]디에 세 바 아 모[하르].",
+         "알아. 우산 두 개 빌려줄게. 하나는 빨강, 하나는 파랑. 아무도 안 젖을 거야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "팀원",
+       "t": "Está bien. Gracias por no dejarlo pasar.",
+       "p": "에스[따] 비엔. [그라]시아스 뽀르 노 데[하르]로 빠[사르].",
+       "m": "알았어. 그냥 넘기지 않아 줘서 고마워."
+      }
+     ]
+    },
+    {
+     "title": "한 명씩 이야기 듣기",
+     "sit": "훈련 후 자주 공을 뺏긴 팀원과 따로 이야기해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "다른 팀원",
+       "t": "Ya sé que me equivoco, pero me grita delante de todos y me bloqueo.",
+       "p": "야 세 께 메 에끼[보]꼬, [뻬]로 메 [그리]따 델[란]떼 데 [또]도스 이 메 블로[께]오.",
+       "m": "내가 실수하는 거 알아. 그런데 다들 앞에서 소리 지르니까 얼어붙어."
+      },
+      {
+       "s": "me",
+       "t": "Te entiendo. Gritar no ayuda a nadie. ¿Qué crees que te ayudaría en esos momentos?",
+       "p": "떼 엔[띠엔]도. 그리[따르] 노 아[유]다 아 [나]디에. 께 [끄레]에스 께 떼 아유다[리]아 엔 [에]소스 모[멘]또스?",
+       "m": "이해해. 소리 지르는 건 아무한테도 도움 안 돼. 그럴 때 뭐가 도움이 될 것 같아?",
+       "x": [
+        [
+         "Te entiendo. Madrugar no le gusta a nadie. ¿A qué hora te levantas los lunes?",
+         "떼 엔[띠엔]도. 마드루[가르] 노 레 [구스]따 아 [나]디에. 아 께 [오]라 떼 레[반]따스 로스 [루]네스?",
+         "이해해. 일찍 일어나는 거 좋아하는 사람 없지. 월요일엔 몇 시에 일어나?"
+        ],
+        [
+         "Te entiendo. Cocinar no es fácil para nadie. ¿Qué receta quieres probar?",
+         "떼 엔[띠엔]도. 꼬시[나르] 노 에스 [파]실 [빠]라 [나]디에. 께 레[세]따 [끼에]레스 쁘로[바르]?",
+         "이해해. 요리는 누구한테도 쉽지 않아. 무슨 레시피 해 보고 싶어?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "다른 팀원",
+       "t": "Que me diga las cosas con calma, o en el descanso.",
+       "p": "께 메 [디]가 라스 [꼬]사스 꼰 [깔]마, 오 엔 엘 데스[깐]소.",
+       "m": "차분하게 말해 주거나, 쉬는 시간에 말해 줬으면 좋겠어."
+      },
+      {
+       "s": "me",
+       "t": "Me parece justo. Y además, en el próximo entrenamiento trabajamos ese pase.",
+       "p": "메 빠[레]세 [후스]또. 이 아데[마스], 엔 엘 [쁘록]시모 엔뜨레나[미엔]또 뜨라바[하]모스 [에]세 [빠]세.",
+       "m": "그거 공평하다. 그리고 다음 훈련 때 그 패스 연습도 같이 하자.",
+       "x": [
+        [
+         "Me parece caro. Y además, la tienda cierra en un cuarto de hora.",
+         "메 빠[레]세 [까]로. 이 아데[마스], 라 [띠엔]다 [시에]라 엔 운 [꾸아르]또 데 [오]라.",
+         "비싼 것 같아. 그리고 가게가 15분 뒤에 닫아."
+        ],
+        [
+         "Me parece fría. Y además, el agua de la piscina no está climatizada.",
+         "메 빠[레]세 [프리]아. 이 아데[마스], 엘 [아]구아 데 라 삐스[시]나 노 에스[따] 끌리마띠[사]다.",
+         "차가운 것 같아. 그리고 수영장 물이 온수가 아니야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "다른 팀원",
+       "t": "Gracias. Contigo se puede hablar.",
+       "p": "[그라]시아스. 꼰[띠]고 세 [뿌에]데 아[블라르].",
+       "m": "고마워. 너랑은 말이 통한다."
+      }
+     ]
+    },
+    {
+     "title": "화해 자리",
+     "sit": "두 팀원을 함께 불러 화해시켜요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "팀원",
+       "t": "Bueno, ya estamos aquí. ¿Ahora qué?",
+       "p": "[부에]노, 야 에스[따]모스 아[끼]. 아[오]라 께?",
+       "m": "자, 다 모였어. 이제 뭐 해?"
+      },
+      {
+       "s": "me",
+       "t": "Cada uno dice qué necesita del otro, sin culpar a nadie. Empiezas tú.",
+       "p": "[까]다 [우]노 [디]세 께 네세[시]따 델 [오]뜨로, 신 꿀[빠르] 아 [나]디에. 엠[삐에]사스 뚜.",
+       "m": "각자 상대한테 뭐가 필요한지 말해. 누구 탓도 하지 말고. 너부터 해.",
+       "x": [
+        [
+         "Cada uno coge un plato y una servilleta, sin empujar. Empiezas tú.",
+         "[까]다 [우]노 [꼬]헤 운 [쁠라]또 이 [우]나 세르비[예]따, 신 엠뿌[하르]. 엠[삐에]사스 뚜.",
+         "각자 접시랑 냅킨 하나씩 가져가. 밀지 말고. 너부터 해."
+        ],
+        [
+         "Cada uno paga su entrada del cine, sin excepciones. Empiezas tú.",
+         "[까]다 [우]노 [빠]가 수 엔[뜨라]다 델 [시]네, 신 엑스셉[시오]네스. 엠[삐에]사스 뚜.",
+         "각자 영화표는 자기가 내. 예외 없이. 너부터 해."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "팀원",
+       "t": "Necesito que levante la cabeza antes de pasar. Y perdón por los gritos.",
+       "p": "네세[시]또 께 레[반]떼 라 까[베]사 [안]떼스 데 빠[사르]. 이 뻬르[돈] 뽀르 로스 [그리]또스.",
+       "m": "패스하기 전에 고개를 들어 줬으면 해. 그리고 소리 질러서 미안."
+      },
+      {
+       "s": "them",
+       "who": "다른 팀원",
+       "t": "Acepto las disculpas. Y yo necesito que me avise antes, no después.",
+       "p": "아[셉]또 라스 디스[꿀]빠스. 이 요 네세[시]또 께 메 아[비]세 [안]떼스, 노 데스[뿌에스].",
+       "m": "사과 받을게. 그리고 나는 실수하고 나서가 아니라 미리 말해 줬으면 해."
+      },
+      {
+       "s": "me",
+       "t": "Perfecto. Desde hoy, quien vea un problema lo dice en el descanso y con respeto.",
+       "p": "뻬르[펙]또. [데스]데 오이, 끼엔 [베]아 운 쁘로[블레]마 로 [디]세 엔 엘 데스[깐]소 이 꼰 레스[뻬]또.",
+       "m": "좋아. 오늘부터 문제가 보이면 쉬는 시간에 예의 있게 말하기.",
+       "x": [
+        [
+         "Perfecto. Desde hoy, quien llegue primero enciende la calefacción del salón.",
+         "뻬르[펙]또. [데스]데 오이, 끼엔 [예]게 쁘리[메]로 엔[시엔]데 라 깔레팍[시온] 델 살[론].",
+         "좋아. 오늘부터 먼저 오는 사람이 거실 난방 켜기."
+        ],
+        [
+         "Perfecto. Desde hoy, quien termine el café friega la cafetera.",
+         "뻬르[펙]또. [데스]데 오이, 끼엔 떼르[미]네 엘 까[페] [프리에]가 라 까페[떼]라.",
+         "좋아. 오늘부터 커피 다 마신 사람이 커피포트 설거지하기."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "코치에게 보고",
+     "sit": "코치에게 다툼과 해결 과정을 보고해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "코치",
+       "t": "Me han dicho que hubo un pique en el entrenamiento. ¿Qué pasó?",
+       "p": "메 안 [디]초 께 [우]보 운 [삐]께 엔 엘 엔뜨레나[미엔]또. 께 빠[소]?",
+       "m": "훈련 중에 다툼이 있었다고 들었어. 무슨 일이야?"
+      },
+      {
+       "s": "me",
+       "t": "Hubo tensión por unos pases fallados, pero lo hemos hablado y ya está resuelto.",
+       "p": "[우]보 뗀[시온] 뽀르 [우]노스 [빠]세스 파[야]도스, [뻬]로 로 [에]모스 아[블라]도 이 야 에스[따] 레[수엘]또.",
+       "m": "패스 실수 때문에 신경전이 있었는데, 이야기해서 이제 해결됐어요.",
+       "x": [
+        [
+         "Hubo tormenta por la noche, pero hemos recogido las sillas y ya está todo seco.",
+         "[우]보 또르[멘]따 뽀르 라 [노]체, [뻬]로 [에]모스 레꼬[히]도 라스 [시]야스 이 야 에스[따] [또]도 [세]꼬.",
+         "밤에 폭풍우가 쳤는데, 의자를 치워서 이제 다 말랐어요."
+        ],
+        [
+         "Hubo rebajas en la tienda, pero lo hemos comprado todo y ya está pagado.",
+         "[우]보 레[바]하스 엔 라 [띠엔]다, [뻬]로 로 [에]모스 꼼[쁘라]도 [또]도 이 야 에스[따] 빠[가]도.",
+         "가게에서 세일을 했는데, 다 사서 이제 계산까지 끝났어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "코치",
+       "t": "¿Y cómo lo has hecho?",
+       "p": "이 [꼬]모 로 아스 [에]초?",
+       "m": "어떻게 해결했어?"
+      },
+      {
+       "s": "me",
+       "t": "Primero escuché a cada uno por separado y luego los junté para llegar a un acuerdo.",
+       "p": "쁘리[메]로 에스꾸[체] 아 [까]다 [우]노 뽀르 세빠[라]도 이 [루에]고 로스 훈[떼] [빠]라 예[가르] 아 운 아[꾸에르]도.",
+       "m": "먼저 한 명씩 따로 이야기를 듣고, 그다음에 둘을 불러 합의하게 했어요.",
+       "x": [
+        [
+         "Primero lavé cada plato por separado y luego los sequé con un trapo.",
+         "쁘리[메]로 라[베] [까]다 [쁠라]또 뽀르 세빠[라]도 이 [루에]고 로스 세[께] 꼰 운 [뜨라]뽀.",
+         "먼저 접시를 하나씩 따로 씻고, 그다음에 행주로 닦았어요."
+        ],
+        [
+         "Primero probé cada salsa por separado y luego las mezclé en un bol.",
+         "쁘리[메]로 쁘로[베] [까]다 [살]사 뽀르 세빠[라]도 이 [루에]고 라스 메스[끌레] 엔 운 볼.",
+         "먼저 소스를 하나씩 따로 맛보고, 그다음에 그릇에 섞었어요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "코치",
+       "t": "Eso es liderar de verdad.",
+       "p": "[에]소 에스 리데[라르] 데 베르[다드].",
+       "m": "그게 진짜 리더십이야."
+      }
+     ]
+    },
+    {
+     "title": "팀 전체에게 한마디",
+     "sit": "다음 훈련 전에 팀 전체에게 한마디 해요.",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Antes de empezar, escuchad un momento, que hay algo importante.",
+       "p": "[안]떼스 데 엠뻬[사르], 에스꾸[차드] 운 모[멘]또, 께 아이 [알]고 임뽀르[딴]떼.",
+       "m": "시작하기 전에 잠깐 들어 봐. 중요한 얘기 있대."
+      },
+      {
+       "s": "me",
+       "t": "Solo una cosa: somos un equipo. Las críticas, en el descanso y con respeto.",
+       "p": "[솔]로 [우]나 [꼬]사: [소]모스 운 에[끼]뽀. 라스 [끄리]띠까스, 엔 엘 데스[깐]소 이 꼰 레스[뻬]또.",
+       "m": "한 가지만. 우리는 한 팀이야. 지적은 쉬는 시간에, 예의 있게.",
+       "x": [
+        [
+         "Solo una cosa: somos vecinos. Las bolsas de basura, abajo y por la noche.",
+         "[솔]로 [우]나 [꼬]사: [소]모스 베[시]노스. 라스 [볼]사스 데 바[수]라, 아[바]호 이 뽀르 라 [노]체.",
+         "한 가지만. 우리는 이웃이야. 쓰레기봉투는 밤에 아래층에 내놓기."
+        ],
+        [
+         "Solo una cosa: somos seis. Las pizzas, grandes y sin piña.",
+         "[솔]로 [우]나 [꼬]사: [소]모스 세이스. 라스 [삐스]사스, [그란]데스 이 신 [삐]냐.",
+         "한 가지만. 우리는 여섯 명이야. 피자는 큰 걸로, 파인애플 없이."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "팀원",
+       "t": "¿Y si alguien no lo cumple?",
+       "p": "이 시 [알]기엔 노 로 [꿈]쁠레?",
+       "m": "누가 안 지키면?"
+      },
+      {
+       "s": "me",
+       "t": "Lo hablamos en privado. Pero confío en que no hará falta.",
+       "p": "로 아[블라]모스 엔 쁘리[바]도. [뻬]로 꼰[피]오 엔 께 노 아[라] [팔]따.",
+       "m": "따로 이야기하자. 그래도 그럴 필요 없을 거라고 믿어.",
+       "x": [
+        [
+         "Lo freímos en aceite. Pero confío en que no se quemará.",
+         "로 프레[이]모스 엔 아[세이]떼. [뻬]로 꼰[피]오 엔 께 노 세 께마[라].",
+         "기름에 튀기자. 그래도 안 탈 거라고 믿어."
+        ],
+        [
+         "Lo pintamos de blanco. Pero confío en que no se notará.",
+         "로 삔[따]모스 데 [블랑]꼬. [뻬]로 꼰[피]오 엔 께 노 세 노따[라].",
+         "하얗게 칠하자. 그래도 티 안 날 거라고 믿어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "¡Venga, equipo! ¡A entrenar!",
+       "p": "[벵]가, 에[끼]뽀! 아 엔뜨레[나르]!",
+       "m": "자, 팀! 훈련하자!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": 26,
+   "theme": "5단계 총정리",
+   "scenes": [
+    {
+     "title": "복습: 후배 면접 연습",
+     "sit": "고등학생 후배의 장학금 면접 연습을 도와줘요. (1주차 복습)",
+     "turns": [
+      {
+       "s": "them",
+       "who": "고등학생 후배",
+       "t": "La semana que viene tengo la entrevista de la beca. ¿Me haces preguntas?",
+       "p": "라 세[마]나 께 [비에]네 [뗑]고 라 엔뜨레[비스]따 데 라 [베]까. 메 [아]세스 쁘레[군]따스?",
+       "m": "다음 주에 장학금 면접이 있어요. 질문 좀 해 줄래요?"
+      },
+      {
+       "s": "me",
+       "t": "Claro. Empecemos por lo típico: ¿por qué has elegido este grado?",
+       "p": "[끌라]로. 엠뻬[세]모스 뽀르 로 [띠]삐꼬: 뽀르 께 아스 엘레[히]도 [에스]떼 [그라]도?",
+       "m": "물론이지. 기본부터 하자. 왜 이 학과를 골랐어?",
+       "x": [
+        [
+         "Claro. Empecemos por la cocina: ¿dónde guardas las sartenes?",
+         "[끌라]로. 엠뻬[세]모스 뽀르 라 꼬[시]나: [돈]데 [구아르]다스 라스 사르[떼]네스?",
+         "물론이지. 부엌부터 하자. 프라이팬은 어디에 둬?"
+        ],
+        [
+         "Claro. Empecemos por el norte: ¿has estado alguna vez en Asturias?",
+         "[끌라]로. 엠뻬[세]모스 뽀르 엘 [노르]떼: 아스 에스[따]도 알[구]나 베스 엔 아스[뚜]리아스?",
+         "물론이지. 북쪽부터 하자. 아스투리아스 가 본 적 있어?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "고등학생 후배",
+       "t": "Porque quiero ser fisioterapeuta en un club de fútbol.",
+       "p": "[뽀르]께 [끼에]로 세르 피시오떼라[뻬우]따 엔 운 끌룹 데 [풋]볼.",
+       "m": "축구 구단 물리치료사가 되고 싶어서요."
+      },
+      {
+       "s": "me",
+       "t": "Bien, pero pon un ejemplo personal. Y habla despacio, que los nervios se notan.",
+       "p": "비엔, [뻬]로 뽄 운 에[헴]쁠로 뻬르소[날]. 이 [아]블라 데스[빠]시오, 께 로스 [네르]비오스 세 [노]딴.",
+       "m": "좋아. 그런데 개인적인 예를 들어. 그리고 천천히 말해. 긴장한 게 티 나.",
+       "x": [
+        [
+         "Bien, pero ponle más sal. Y remueve despacio, que la salsa se pega.",
+         "비엔, [뻬]로 [뽄]레 마스 살. 이 레[무에]베 데스[빠]시오, 께 라 [살]사 세 [뻬]가.",
+         "좋아. 그런데 소금을 더 넣어. 그리고 천천히 저어. 소스가 눌어붙어."
+        ],
+        [
+         "Bien, pero cierra la puerta. Y entra despacio, que el suelo está mojado.",
+         "비엔, [뻬]로 [시에]라 라 [뿌에르]따. 이 [엔]뜨라 데스[빠]시오, 께 엘 [수엘]로 에스[따] 모[하]도.",
+         "좋아. 그런데 문 닫아. 그리고 천천히 들어와. 바닥이 젖었어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "고등학생 후배",
+       "t": "Vale. Por cierto, ¿tú qué contestaste en tu entrevista?",
+       "p": "[발]레. 뽀르 [시에르]또, 뚜 께 꼰떼스[따스]떼 엔 뚜 엔뜨레[비스]따?",
+       "m": "알겠어요. 그런데 선배는 면접에서 뭐라고 대답했어요?"
+      },
+      {
+       "s": "me",
+       "t": "Hablé del torneo benéfico que organicé. Una historia real convence más que mil frases bonitas.",
+       "p": "아[블레] 델 또르[네]오 베[네]피꼬 께 오르가니[세]. [우]나 이스[또]리아 레[알] 꼰[벤]세 마스 께 밀 [프라]세스 보[니]따스.",
+       "m": "내가 열었던 자선 대회 이야기를 했어. 진짜 경험 하나가 멋진 말 천 마디보다 설득력 있어.",
+       "x": [
+        [
+         "Hablé con el fontanero que vino ayer. Una tubería nueva cuesta casi mil euros.",
+         "아[블레] 꼰 엘 폰따[네]로 께 [비]노 아[예르]. [우]나 뚜베[리]아 [누에]바 [꾸에스]따 [까]시 밀 [에우]로스.",
+         "어제 온 배관공이랑 이야기했어. 새 배관이 거의 천 유로래."
+        ],
+        [
+         "Hablé de la película que vi anoche. Un final triste se recuerda más que uno feliz.",
+         "아[블레] 데 라 뻴[리]꿀라 께 비 아[노]체. 운 피[날] [뜨리스]떼 세 레[꾸에르]다 마스 께 [우]노 펠[리스].",
+         "어젯밤에 본 영화 이야기를 했어. 슬픈 결말이 해피엔딩보다 더 기억에 남아."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "복습: 예약이 겹쳤을 때",
+     "sit": "경기장 예약이 겹쳐서 체육관에 전화해요. (8·10주차 복습)",
+     "turns": [
+      {
+       "s": "them",
+       "who": "체육관 직원",
+       "t": "Polideportivo, dígame.",
+       "p": "뽈리데뽀르[띠]보, [디]가메.",
+       "m": "체육관입니다. 말씀하세요."
+      },
+      {
+       "s": "me",
+       "t": "Buenas tardes. Teníamos el campo reservado a las seis, pero hay otro equipo entrenando.",
+       "p": "[부에]나스 [따르]데스. 떼[니]아모스 엘 [깜]뽀 레세르[바]도 아 라스 세이스, [뻬]로 아이 [오]뜨로 에[끼]뽀 엔뜨레[난]도.",
+       "m": "안녕하세요. 6시에 경기장을 예약했는데, 다른 팀이 훈련하고 있어요.",
+       "x": [
+        [
+         "Buenas tardes. Antes teníamos el pelo largo, pero ahora lo llevamos corto.",
+         "[부에]나스 [따르]데스. [안]떼스 떼[니]아모스 엘 [뻴]로 [라르]고, [뻬]로 아[오]라 로 예[바]모스 [꼬르]또.",
+         "안녕하세요. 예전엔 머리가 길었는데, 지금은 짧게 하고 다녀요."
+        ],
+        [
+         "Buenas tardes. Teníamos un gato naranja, pero ahora tenemos dos perros.",
+         "[부에]나스 [따르]데스. 떼[니]아모스 운 [가]또 나[란]하, [뻬]로 아[오]라 떼[네]모스 도스 [뻬]로스.",
+         "안녕하세요. 예전엔 주황색 고양이를 키웠는데, 지금은 개 두 마리를 키워요."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "체육관 직원",
+       "t": "Qué raro... A ver. Sí, aquí aparecen las dos reservas. Ha sido un error nuestro.",
+       "p": "께 [라]로... 아 베르. 시, 아[끼] 아빠[레]센 라스 도스 레[세르]바스. 아 [시]도 운 에[로르] [누에스]뜨로.",
+       "m": "이상하네요... 볼게요. 네, 예약이 두 개 다 들어가 있네요. 저희 실수예요."
+      },
+      {
+       "s": "me",
+       "t": "Entiendo, pero tenemos partido el sábado. ¿Qué solución nos puede ofrecer?",
+       "p": "엔[띠엔]도, [뻬]로 떼[네]모스 빠르[띠]도 엘 [사]바도. 께 솔루[시온] 노스 [뿌에]데 오프레[세르]?",
+       "m": "이해해요. 그런데 저희가 토요일에 경기가 있어요. 어떤 해결 방법을 주실 수 있나요?",
+       "x": [
+        [
+         "Entiendo, pero tenemos alergia al gluten. ¿Qué pan nos puede ofrecer?",
+         "엔[띠엔]도, [뻬]로 떼[네]모스 알[레르]히아 알 [글루]뗀. 께 빤 노스 [뿌에]데 오프레[세르]?",
+         "이해해요. 그런데 저희가 글루텐 알레르기가 있어요. 어떤 빵을 주실 수 있나요?"
+        ],
+        [
+         "Entiendo, pero tenemos un gato en casa. ¿Qué planta nos puede recomendar?",
+         "엔[띠엔]도, [뻬]로 떼[네]모스 운 [가]또 엔 [까]사. 께 [쁠란]따 노스 [뿌에]데 레꼬멘[다르]?",
+         "이해해요. 그런데 집에 고양이가 있어요. 어떤 식물을 추천해 주실 수 있나요?"
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "체육관 직원",
+       "t": "Les dejo el campo grande gratis mañana a la misma hora. ¿Le parece bien?",
+       "p": "레스 [데]호 엘 [깜]뽀 [그란]데 [그라]띠스 마[냐]나 아 라 [미스]마 [오]라. 레 빠[레]세 비엔?",
+       "m": "내일 같은 시간에 큰 경기장을 무료로 드릴게요. 괜찮으세요?"
+      },
+      {
+       "s": "me",
+       "t": "Me parece una solución justa. ¿Me lo confirma por correo, por favor?",
+       "p": "메 빠[레]세 [우]나 솔루[시온] [후스]따. 메 로 꼰[피르]마 뽀르 꼬[레]오, 뽀르 파[보르]?",
+       "m": "공정한 해결책이네요. 메일로 확인해 주시겠어요?",
+       "x": [
+        [
+         "Me parece una tarta enorme. ¿Me la corta en ocho trozos, por favor?",
+         "메 빠[레]세 [우]나 [따르]따 에[노르]메. 메 라 [꼬르]따 엔 [오]초 [뜨로]소스, 뽀르 파[보르]?",
+         "엄청 큰 케이크네요. 여덟 조각으로 잘라 주시겠어요?"
+        ],
+        [
+         "Me parece un color precioso. ¿Me lo envuelve para regalo, por favor?",
+         "메 빠[레]세 운 꼴[로르] 쁘레[시오]소. 메 로 엔[부엘]베 [빠]라 레[갈]로, 뽀르 파[보르]?",
+         "정말 예쁜 색이네요. 선물 포장해 주시겠어요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "복습: 첫 월급",
+     "sit": "카페 마감 후 동료가 첫 월급에 대해 물어요. (11·21주차 복습)",
+     "turns": [
+      {
+       "s": "them",
+       "who": "동료",
+       "t": "¿Ya te ha llegado la primera nómina?",
+       "p": "야 떼 아 예[가]도 라 쁘리[메]라 [노]미나?",
+       "m": "첫 월급 들어왔어?"
+      },
+      {
+       "s": "me",
+       "t": "Sí, esta mañana. Me ha llegado la notificación del banco al móvil.",
+       "p": "시, [에스]따 마[냐]나. 메 아 예[가]도 라 노띠피까[시온] 델 [방]꼬 알 [모]빌.",
+       "m": "응, 오늘 아침에. 은행 알림이 휴대폰으로 왔어.",
+       "x": [
+        [
+         "Sí, esta mañana. Me ha salido una tortilla perfecta sin romperla.",
+         "시, [에스]따 마[냐]나. 메 아 살[리]도 [우]나 또르[띠]야 뻬르[펙]따 신 롬[뻬르]라.",
+         "응, 오늘 아침에. 토르티야를 안 깨뜨리고 완벽하게 만들었어."
+        ],
+        [
+         "Sí, esta mañana. Me he cortado el pelo en la peluquería de la esquina.",
+         "시, [에스]따 마[냐]나. 메 에 꼬르[따]도 엘 [뻴]로 엔 라 뻴루께[리]아 데 라 에스[끼]나.",
+         "응, 오늘 아침에. 모퉁이 미용실에서 머리 잘랐어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "동료",
+       "t": "¿Y en qué te lo vas a gastar?",
+       "p": "이 엔 께 떼 로 바스 아 가스[따르]?",
+       "m": "어디에 쓸 거야?"
+      },
+      {
+       "s": "me",
+       "t": "La mitad, para el viaje de fútbol, y la otra mitad, para ahorrar. Lo controlo todo con la aplicación.",
+       "p": "라 미[따드], [빠]라 엘 [비아]헤 데 [풋]볼, 이 라 [오]뜨라 미[따드], [빠]라 아오[라르]. 로 꼰[뜨롤]로 [또]도 꼰 라 아쁠리까[시온].",
+       "m": "반은 축구 여행에, 나머지 반은 저금. 전부 앱으로 관리해.",
+       "x": [
+        [
+         "La mitad, de fresa, y la otra mitad, de limón. Lo pido todo en cucurucho.",
+         "라 미[따드], 데 [프레]사, 이 라 [오]뜨라 미[따드], 데 리[몬]. 로 [삐]도 [또]도 엔 꾸꾸[루]초.",
+         "반은 딸기 맛, 나머지 반은 레몬 맛. 전부 콘에 담아 달라고 해."
+        ],
+        [
+         "La mitad, al horno, y la otra mitad, a la nevera. Lo tapo todo con papel.",
+         "라 미[따드], 알 [오르]노, 이 라 [오]뜨라 미[따드], 아 라 네[베]라. 로 [따]뽀 [또]도 꼰 빠[뻴].",
+         "반은 오븐에, 나머지 반은 냉장고에. 전부 호일로 덮어."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "동료",
+       "t": "Qué organización. Debería copiarte.",
+       "p": "께 오르가니사[시온]. 데베[리]아 꼬[삐아르]떼.",
+       "m": "관리 대단하다. 나도 따라 해야겠다."
+      }
+     ]
+    },
+    {
+     "title": "복습: 1년 축구 토론",
+     "sit": "마테오와 1년 동안 본 축구를 돌아봐요. (17·18주차 복습)",
+     "turns": [
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Después de un año entero discutiendo, ¿has cambiado de opinión sobre las ligas?",
+       "p": "데스[뿌에스] 데 운 [아]뇨 엔[떼]로 디스꾸[띠엔]도, 아스 깜[비아]도 데 오삐[니온] [소]브레 라스 [리]가스?",
+       "m": "1년 내내 토론해 놓고, 리그에 대한 생각 바뀌었어?"
+      },
+      {
+       "s": "me",
+       "t": "Un poco. Para jugar sigo prefiriendo LaLiga, pero para ver, la Premier.",
+       "p": "운 [뽀]꼬. [빠]라 후[가르] [시]고 쁘레피[리엔]도 라 [리]가, [뻬]로 [빠]라 베르, 라 [쁘레]미에르.",
+       "m": "조금. 뛰는 건 여전히 라리가가 좋은데, 보는 건 프리미어리그가 좋아.",
+       "x": [
+        [
+         "Un poco. Para nadar sigo prefiriendo la playa, pero para caminar, la montaña.",
+         "운 [뽀]꼬. [빠]라 나[다르] [시]고 쁘레피[리엔]도 라 [쁠라]야, [뻬]로 [빠]라 까미[나르], 라 몬[따]냐.",
+         "조금. 수영은 여전히 바다가 좋은데, 걷는 건 산이 좋아."
+        ],
+        [
+         "Un poco. Para desayunar sigo prefiriendo el té, pero para merendar, el zumo.",
+         "운 [뽀]꼬. [빠]라 데사유[나르] [시]고 쁘레피[리엔]도 엘 떼, [뻬]로 [빠]라 메렌[다르], 엘 [수]모.",
+         "조금. 아침엔 여전히 차가 좋은데, 간식 땐 주스가 좋아."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "¿Y quién ha sido tu jugador del año?",
+       "p": "이 끼엔 아 [시]도 뚜 후가[도르] 델 [아]뇨?",
+       "m": "그럼 올해 너의 선수는 누구야?"
+      },
+      {
+       "s": "me",
+       "t": "Wirtz, por cómo ve los pases. Aunque Hazard siempre será mi favorito de toda la vida.",
+       "p": "비르츠, 뽀르 [꼬]모 베 로스 [빠]세스. [아웅]께 아[사]르 [시엠]쁘레 세[라] 미 파보[리]또 데 [또]다 라 [비]다.",
+       "m": "비르츠. 패스 보는 눈 때문에. 그래도 아자르는 평생 내 최애일 거야.",
+       "x": [
+        [
+         "El martes, por cómo me salió el examen. Aunque el viernes siempre será mi día favorito.",
+         "엘 [마르]떼스, 뽀르 [꼬]모 메 살[리오] 엘 엑[사]멘. [아웅]께 엘 [비에르]네스 [시엠]쁘레 세[라] 미 [디]아 파보[리]또.",
+         "화요일. 시험을 잘 봐서. 그래도 금요일은 언제나 내가 제일 좋아하는 요일일 거야."
+        ],
+        [
+         "La sopa, por lo bien que me sentó. Aunque la paella siempre será mi plato favorito.",
+         "라 [소]빠, 뽀르 로 비엔 께 메 센[또]. [아웅]께 라 빠[에]야 [시엠]쁘레 세[라] 미 [쁠라]또 파보[리]또.",
+         "수프. 속이 편해서. 그래도 파에야는 언제나 내가 제일 좋아하는 요리일 거야."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "Buen gusto. Y Messi ni lo cuento, que ese juega en otra dimensión.",
+       "p": "부엔 [구스]또. 이 [메]시 니 로 [꾸엔]또, 께 [에]세 [후에]가 엔 [오]뜨라 디멘[시온].",
+       "m": "취향 좋네. 메시는 아예 안 쳐. 차원이 다른 선수니까."
+      }
+     ]
+    },
+    {
+     "title": "복습: 1년 돌아보기",
+     "sit": "대학 1학년 마지막 날, 루시아·마테오와 한 해를 돌아봐요. (1·25주차 복습)",
+     "turns": [
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¿Os acordáis de la entrevista de la beca? Parece que fue hace siglos.",
+       "p": "오스 아꼬르[다이스] 데 라 엔뜨레[비스]따 데 라 [베]까? 빠[레]세 께 푸에 [아]세 [시]글로스.",
+       "m": "장학금 면접 기억나? 몇백 년 전 일 같아."
+      },
+      {
+       "s": "me",
+       "t": "¡Y tanto! Y ahora organizo reuniones y resuelvo conflictos en el equipo.",
+       "p": "이 [딴]또! 이 아[오]라 오르가[니]소 레우[니오]네스 이 레[수엘]보 꼰[플릭]또스 엔 엘 에[끼]뽀.",
+       "m": "당연하지! 그런데 지금은 팀 회의를 열고 갈등까지 해결하고 있어.",
+       "x": [
+        [
+         "¡Y tanto! Y ahora pinto la valla y corto el césped del jardín.",
+         "이 [딴]또! 이 아[오]라 [삔]또 라 [바]야 이 [꼬르]또 엘 [세스]뻬드 델 하르[딘].",
+         "당연하지! 그리고 지금은 울타리를 칠하고 정원 잔디를 깎아."
+        ],
+        [
+         "¡Y tanto! Y ahora aprendo a tejer y a hacer pan casero.",
+         "이 [딴]또! 이 아[오]라 아[쁘렌]도 아 떼[헤르] 이 아 아[세르] 빤 까[세]로.",
+         "당연하지! 그리고 지금은 뜨개질이랑 집에서 빵 굽는 걸 배워."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "마테오",
+       "t": "¿Qué es lo que más has aprendido este año?",
+       "p": "께 에스 로 께 마스 아스 아쁘렌[디]도 [에스]떼 [아]뇨?",
+       "m": "올해 제일 많이 배운 게 뭐야?"
+      },
+      {
+       "s": "me",
+       "t": "Que liderar es, sobre todo, escuchar. Y que hay que organizarse para poder disfrutarlo todo.",
+       "p": "께 리데[라르] 에스, [소]브레 [또]도, 에스꾸[차르]. 이 께 아이 께 오르가니[사르]세 [빠]라 뽀[데르] 디스프루[따르]로 [또]도.",
+       "m": "리더십은 무엇보다 듣는 거라는 거. 그리고 모든 걸 즐기려면 계획을 잘 세워야 한다는 거.",
+       "x": [
+        [
+         "Que cocinar es, sobre todo, probar. Y que hay que lavar la sartén antes de que se enfríe.",
+         "께 꼬시[나르] 에스, [소]브레 [또]도, 쁘로[바르]. 이 께 아이 께 라[바르] 라 사르[뗀] [안]떼스 데 께 세 엔[프리]에.",
+         "요리는 무엇보다 맛보는 거라는 거. 그리고 프라이팬은 식기 전에 씻어야 한다는 거."
+        ],
+        [
+         "Que nadar es, sobre todo, respirar. Y que hay que llevar gorro en la piscina.",
+         "께 나[다르] 에스, [소]브레 [또]도, 레스삐[라르]. 이 께 아이 께 예[바르] [고]로 엔 라 삐스[시]나.",
+         "수영은 무엇보다 숨 쉬는 거라는 거. 그리고 수영장에선 수영모를 써야 한다는 거."
+        ]
+       ]
+      },
+      {
+       "s": "them",
+       "who": "루시아",
+       "t": "¡Por un segundo curso todavía mejor!",
+       "p": "뽀르 운 세[군]도 [꾸르]소 또다[비]아 메[호르]!",
+       "m": "2학년은 더 멋지게!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
