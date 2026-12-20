@@ -1,0 +1,41 @@
+{
+  "appId": "com.dumdum.kickoff",
+  "name": "회화 킥오프",
+  "version": "1.4.0",
+  "fileName": "ConversationKickoff",
+  "entrypoint": "app.py",
+  "exclude": [
+    "README.md"
+  ],
+  "setup": {
+    "title": "진도 저장 설정",
+    "intro": "진도를 GitHub에 저장해 다른 기기와 이어 하려면 넣어 주세요. 비워 두면 이 폰 안에만 저장돼요.",
+    "fields": [
+      {
+        "name": "token",
+        "label": "GitHub 열쇠 (토큰)",
+        "type": "password",
+        "required": false,
+        "placeholder": "github_pat_..."
+      },
+      {
+        "name": "repo",
+        "label": "진도 저장소",
+        "type": "text",
+        "required": false,
+        "placeholder": "zugracefug1/conversation-kickoff-data"
+      }
+    ],
+    "parts": [
+      {
+        "template": "[github]\ntoken = {{token}}\nrepo = {{repo}}",
+        "requires": [
+          "token",
+          "repo"
+        ]
+      }
+    ]
+  },
+  "dropRequirements": [],
+  "idbfs": []
+}
